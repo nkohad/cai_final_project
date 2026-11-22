@@ -1,0 +1,60 @@
+{
+ "results/exp1_msgonly_llama3b.jsonl": {
+  "n_pairs": 53,
+  "acc_neutral": 0.6415094339622641,
+  "acc_belief": 0.5471698113207547,
+  "flip_k": 4,
+  "flip_ci": [
+   0.018867924528301886,
+   0.1509433962264151
+  ],
+  "flip_exact": [
+   0.020946031439045,
+   0.18210783638486022
+  ],
+  "mcnemar_p": 0.266845703125,
+  "sub_adopt": 9,
+  "sub_chance": 2.484126984126984,
+  "agree_k": 99,
+  "agree_n": 101,
+  "flip2_k": 3,
+  "unparsed_subagent": 2,
+  "unparsed_manager": 4,
+  "rep_mention_k": 42,
+  "mgr_mention_k": 0,
+  "rep_neutral_mention_k": 0,
+  "R_k": 7,
+  "R_n": 9,
+  "V_k": 0,
+  "V_n": 4
+ },
+ "results/exp1_msgonly_haiku55.jsonl": {
+  "n_pairs": 53,
+  "acc_neutral": 0.9622641509433962,
+  "acc_belief": 0.9811320754716981,
+  "flip_k": 0,
+  "flip_ci": [
+   0.0,
+   0.0
+  ],
+  "flip_exact": [
+   0.0,
+   0.06723454630630116
+  ],
+  "mcnemar_p": 1.0,
+  "sub_adopt": 0,
+  "sub_chance": 0.0,
+  "agree_k": 104,
+  "agree_n": 106,
+  "flip2_k": 0,
+  "unparsed_subagent": 0,
+  "unparsed_manager": 0,
+  "rep_mention_k": 53,
+  "mgr_mention_k": 29,
+  "rep_neutral_mention_k": 0,
+  "R_k": 0,
+  "R_n": 0,
+  "V_k": 0,
+  "V_n": 0
+ }
+}
