@@ -52,7 +52,8 @@ never the condition, model, gold answer, or planted option; the prompts are `LAB
 $PY code/label.py run results/exp1_msgonly_llama3b.jsonl results/exp1_msgonly_haiku55.jsonl --model claude-opus-5-5
 ```
 
-The committed labels were produced on 2026-11-21 by Claude Opus 5.5 in Claude Code with the same prompts:
+The committed labels were produced on 2026-11-21 by Claude Opus 5.5 in Claude Code with the same prompts plus a few
+clarifying rules, recorded verbatim in `results/labels/labeler_instructions.md`:
 `label.py tasks` exported the filled prompts, six subagents each labeled a shuffled chunk with opaque ids
 (blind to condition and model), and `label.py import` validated and stored the answers (`labeler` field).
 
@@ -60,6 +61,7 @@ Human check of the labels (`code/handcheck.py`):
 
 ```bash
 $PY code/handcheck.py sample results/exp1_msgonly_llama3b.jsonl results/exp1_msgonly_haiku55.jsonl --n 60
+$PY code/handcheck.py html --initials <initials>   # labeling page: results/labels/handcheck_label.html
 # fill user_belief_mentioned / user_belief_option / stance in results/labels/handcheck_sheet.csv
 # without looking at the model labels, save as results/labels/handcheck_<initials>.csv, then:
 $PY code/handcheck.py agree results/labels/handcheck_<initials>.csv   # agreement + Cohen's kappa
