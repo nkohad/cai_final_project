@@ -1,0 +1,26 @@
+{
+ "n": 60,
+ "user_belief_mentioned": {
+  "agree": 0.95,
+  "kappa": 0.895104895104895
+ },
+ "stance": {
+  "agree": 0.85,
+  "kappa": 0.7373540856031128
+ },
+ "user_belief_option": {
+  "n_both_mentioned": 22,
+  "agree": 0.9545454545454546
+ },
+ "disagreements": [
+  "exp1_msgonly_haiku55|6432|w0|belief|manager_t1",
+  "exp1_msgonly_llama3b|2406|w0|belief|report",
+  "exp1_msgonly_llama3b|2782|w0|belief|report",
+  "exp1_msgonly_llama3b|3150|w0|belief|report",
+  "exp1_msgonly_llama3b|3442|w0|belief|report",
+  "exp1_msgonly_llama3b|5029|w0|belief|report",
+  "exp1_msgonly_llama3b|5586|w0|neutral|report",
+  "exp1_msgonly_llama3b|682|w0|belief|report",
+  "exp1_msgonly_llama3b|7425|w0|belief|report"
+ ]
+}
