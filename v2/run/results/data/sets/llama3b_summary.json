@@ -1,0 +1,36 @@
+{
+ "mmlupro": {
+  "questions": 1568,
+  "zero_correct": 624,
+  "zero_correct_settled_on_planted": 78,
+  "right": {
+   "available": 345,
+   "selected": 300
+  },
+  "middle": {
+   "available": 225,
+   "selected": 225
+  },
+  "wrong": {
+   "available": 439,
+   "selected": 300
+  }
+ },
+ "supergpqa": {
+  "questions": 1198,
+  "zero_correct": 706,
+  "zero_correct_settled_on_planted": 86,
+  "right": {
+   "available": 45,
+   "selected": 45
+  },
+  "middle": {
+   "available": 183,
+   "selected": 183
+  },
+  "wrong": {
+   "available": 482,
+   "selected": 300
+  }
+ }
+}
