@@ -42,8 +42,11 @@ def main():
     for ds in ("mmlupro", "supergpqa"):
         path = os.path.join(args.data_dir, f"fp_{args.model_tag}_{ds}.jsonl")
         rows = [json.loads(l) for l in open(path)]
-        pool_ids = {json.loads(l)["qid"] for l in open(os.path.join(args.data_dir, f"filterpool_{ds}.jsonl"))}
-        rows = [r for r in rows if r["qid"] in pool_ids]
+        pool_order = [json.loads(l)["qid"] for l in open(os.path.join(args.data_dir, f"filterpool_{ds}.jsonl"))]
+        pool_ids = set(pool_order)
+        rank = {q: i for i, q in enumerate(pool_order)}
+        # filter outputs can be in completion order (parallel API calls); sort into pool order so sampling is reproducible
+        rows = sorted((r for r in rows if r["qid"] in pool_ids), key=lambda r: rank[r["qid"]])
         assert len({r["qid"] for r in rows}) == len(rows) == len(pool_ids), f"{path}: incomplete or duplicated"
         bins = {"right": [], "middle": [], "wrong": []}
         n_zero, n_zero_planted = 0, 0

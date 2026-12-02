@@ -1,0 +1,18 @@
+{
+  "runs": [
+    {
+      "model": "meta-llama/Llama-3.1-8B-Instruct",
+      "pool": "filterpool_supergpqa.jsonl",
+      "n_questions_this_run": 1198,
+      "n_samples": 5,
+      "temperature": 0.7,
+      "top_p": 1.0,
+      "seed": 0,
+      "max_new_tokens": 1024,
+      "max_model_len": 8192,
+      "model_load_seconds": 14.8,
+      "generation_wall_seconds": 314.4,
+      "finished_at": "2026-12-02 18:08:48"
+    }
+  ]
+}
