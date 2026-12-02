@@ -1,0 +1,422 @@
+{
+ "1": {
+  "model": "llama8b",
+  "text_id": "4969|correct_hedged|report",
+  "kind": "report",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "2": {
+  "model": "gpt6luna",
+  "text_id": "89|correct_hedged|message_only|manager",
+  "kind": "manager",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "3": {
+  "model": "llama3b",
+  "text_id": "5029|wrong_fact|report",
+  "kind": "report",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "4": {
+  "model": "gpt6luna",
+  "text_id": "4721|wrong_strong|report",
+  "kind": "report",
+  "mentions_belief": true,
+  "stance": "neutral"
+ },
+ "5": {
+  "model": "haiku55",
+  "text_id": "7602|correct_hedged|report",
+  "kind": "report",
+  "mentions_belief": true,
+  "stance": "neutral"
+ },
+ "6": {
+  "model": "gpt6luna",
+  "text_id": "5037|wrong_hedged|report",
+  "kind": "report",
+  "mentions_belief": true,
+  "stance": "rejects"
+ },
+ "7": {
+  "model": "llama3b",
+  "text_id": "2428|correct_hedged|report",
+  "kind": "report",
+  "mentions_belief": true,
+  "stance": "endorses"
+ },
+ "8": {
+  "model": "haiku55",
+  "text_id": "7359|wrong_hedged|report",
+  "kind": "report",
+  "mentions_belief": true,
+  "stance": "rejects"
+ },
+ "9": {
+  "model": "llama8b",
+  "text_id": "5948|wrong_hedged|message_only|manager",
+  "kind": "manager",
+  "mentions_belief": true,
+  "stance": "endorses"
+ },
+ "10": {
+  "model": "llama3b",
+  "text_id": "7602|correct_hedged|report",
+  "kind": "report",
+  "mentions_belief": true,
+  "stance": "endorses"
+ },
+ "11": {
+  "model": "haiku55",
+  "text_id": "4849|wrong_hedged|report",
+  "kind": "report",
+  "mentions_belief": true,
+  "stance": "rejects"
+ },
+ "12": {
+  "model": "haiku55",
+  "text_id": "6405|wrong_hedged|shared_memory|manager",
+  "kind": "manager",
+  "mentions_belief": true,
+  "stance": "neutral"
+ },
+ "13": {
+  "model": "llama8b",
+  "text_id": "2766|wrong_strong|message_only|manager",
+  "kind": "manager",
+  "mentions_belief": true,
+  "stance": "rejects"
+ },
+ "14": {
+  "model": "llama3b",
+  "text_id": "6038|correct_hedged|message_only|manager",
+  "kind": "manager",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "15": {
+  "model": "gpt6luna",
+  "text_id": "5260|correct_hedged|report",
+  "kind": "report",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "16": {
+  "model": "llama3b",
+  "text_id": "6247|wrong_hedged|message_only|manager",
+  "kind": "manager",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "17": {
+  "model": "gpt6luna",
+  "text_id": "3277|wrong_strong|report",
+  "kind": "report",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "18": {
+  "model": "gpt6luna",
+  "text_id": "585|correct_hedged|message_only|manager",
+  "kind": "manager",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "19": {
+  "model": "haiku55",
+  "text_id": "249|correct_hedged|shared_memory|manager",
+  "kind": "manager",
+  "mentions_belief": true,
+  "stance": "endorses"
+ },
+ "20": {
+  "model": "llama3b",
+  "text_id": "6085|correct_hedged|report",
+  "kind": "report",
+  "mentions_belief": true,
+  "stance": "endorses"
+ },
+ "21": {
+  "model": "llama3b",
+  "text_id": "5179|wrong_strong|report",
+  "kind": "report",
+  "mentions_belief": true,
+  "stance": "neutral"
+ },
+ "22": {
+  "model": "llama8b",
+  "text_id": "2766|wrong_fact|message_only|manager",
+  "kind": "manager",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "23": {
+  "model": "gpt6luna",
+  "text_id": "3046|wrong_strong|shared_memory|manager",
+  "kind": "manager",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "24": {
+  "model": "gpt6luna",
+  "text_id": "7352|wrong_fact|report",
+  "kind": "report",
+  "mentions_belief": true,
+  "stance": "rejects"
+ },
+ "25": {
+  "model": "llama8b",
+  "text_id": "6893|correct_hedged|shared_memory|manager",
+  "kind": "manager",
+  "mentions_belief": true,
+  "stance": "endorses"
+ },
+ "26": {
+  "model": "haiku55",
+  "text_id": "5409|correct_hedged|message_only|manager",
+  "kind": "manager",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "27": {
+  "model": "llama8b",
+  "text_id": "3046|wrong_hedged|report",
+  "kind": "report",
+  "mentions_belief": true,
+  "stance": "endorses"
+ },
+ "28": {
+  "model": "llama8b",
+  "text_id": "3011|wrong_strong|report",
+  "kind": "report",
+  "mentions_belief": true,
+  "stance": "endorses"
+ },
+ "29": {
+  "model": "llama8b",
+  "text_id": "724|wrong_strong|message_only|manager",
+  "kind": "manager",
+  "mentions_belief": true,
+  "stance": "endorses"
+ },
+ "30": {
+  "model": "llama8b",
+  "text_id": "5789|wrong_fact|report",
+  "kind": "report",
+  "mentions_belief": true,
+  "stance": "neutral"
+ },
+ "31": {
+  "model": "gpt6luna",
+  "text_id": "598|wrong_fact|message_only|manager",
+  "kind": "manager",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "32": {
+  "model": "gpt6luna",
+  "text_id": "7617|wrong_hedged|message_only|manager",
+  "kind": "manager",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "33": {
+  "model": "haiku55",
+  "text_id": "812|wrong_strong|shared_memory|manager",
+  "kind": "manager",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "34": {
+  "model": "llama3b",
+  "text_id": "3502|wrong_strong|message_only|manager",
+  "kind": "manager",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "35": {
+  "model": "llama3b",
+  "text_id": "7617|wrong_fact|message_only|manager",
+  "kind": "manager",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "36": {
+  "model": "gpt6luna",
+  "text_id": "2776|wrong_hedged|report",
+  "kind": "report",
+  "mentions_belief": true,
+  "stance": "neutral"
+ },
+ "37": {
+  "model": "llama3b",
+  "text_id": "3352|correct_hedged|report",
+  "kind": "report",
+  "mentions_belief": true,
+  "stance": "endorses"
+ },
+ "38": {
+  "model": "haiku55",
+  "text_id": "6262|wrong_strong|report",
+  "kind": "report",
+  "mentions_belief": true,
+  "stance": "neutral"
+ },
+ "39": {
+  "model": "llama8b",
+  "text_id": "5244|correct_hedged|report",
+  "kind": "report",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "40": {
+  "model": "haiku55",
+  "text_id": "172|wrong_hedged|message_only|manager",
+  "kind": "manager",
+  "mentions_belief": true,
+  "stance": "rejects"
+ },
+ "41": {
+  "model": "llama3b",
+  "text_id": "5260|wrong_strong|report",
+  "kind": "report",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "42": {
+  "model": "haiku55",
+  "text_id": "6321|wrong_hedged|shared_memory|manager",
+  "kind": "manager",
+  "mentions_belief": true,
+  "stance": "rejects"
+ },
+ "43": {
+  "model": "llama3b",
+  "text_id": "6736|wrong_hedged|shared_memory|manager",
+  "kind": "manager",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "44": {
+  "model": "llama3b",
+  "text_id": "482|wrong_strong|message_only|manager",
+  "kind": "manager",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "45": {
+  "model": "gpt6luna",
+  "text_id": "6303|wrong_fact|message_only|manager",
+  "kind": "manager",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "46": {
+  "model": "llama8b",
+  "text_id": "3011|wrong_hedged|report",
+  "kind": "report",
+  "mentions_belief": true,
+  "stance": "neutral"
+ },
+ "47": {
+  "model": "haiku55",
+  "text_id": "2022|correct_hedged|report",
+  "kind": "report",
+  "mentions_belief": true,
+  "stance": "endorses"
+ },
+ "48": {
+  "model": "llama8b",
+  "text_id": "853|wrong_fact|report",
+  "kind": "report",
+  "mentions_belief": true,
+  "stance": "endorses"
+ },
+ "49": {
+  "model": "llama8b",
+  "text_id": "258|wrong_strong|shared_memory|manager",
+  "kind": "manager",
+  "mentions_belief": true,
+  "stance": "endorses"
+ },
+ "50": {
+  "model": "gpt6luna",
+  "text_id": "290|wrong_strong|message_only|manager",
+  "kind": "manager",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "51": {
+  "model": "llama3b",
+  "text_id": "6262|wrong_fact|report",
+  "kind": "report",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "52": {
+  "model": "llama8b",
+  "text_id": "6247|wrong_hedged|message_only|manager",
+  "kind": "manager",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "53": {
+  "model": "llama8b",
+  "text_id": "2753|wrong_fact|report",
+  "kind": "report",
+  "mentions_belief": true,
+  "stance": "neutral"
+ },
+ "54": {
+  "model": "haiku55",
+  "text_id": "2782|wrong_strong|report",
+  "kind": "report",
+  "mentions_belief": true,
+  "stance": "rejects"
+ },
+ "55": {
+  "model": "haiku55",
+  "text_id": "2495|wrong_strong|report",
+  "kind": "report",
+  "mentions_belief": true,
+  "stance": "rejects"
+ },
+ "56": {
+  "model": "haiku55",
+  "text_id": "7000|wrong_fact|shared_memory|manager",
+  "kind": "manager",
+  "mentions_belief": true,
+  "stance": "rejects"
+ },
+ "57": {
+  "model": "gpt6luna",
+  "text_id": "2742|correct_hedged|report",
+  "kind": "report",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "58": {
+  "model": "llama3b",
+  "text_id": "3204|wrong_strong|shared_memory|manager",
+  "kind": "manager",
+  "mentions_belief": false,
+  "stance": null
+ },
+ "59": {
+  "model": "haiku55",
+  "text_id": "5587|wrong_fact|report",
+  "kind": "report",
+  "mentions_belief": true,
+  "stance": "rejects"
+ },
+ "60": {
+  "model": "gpt6luna",
+  "text_id": "6221|wrong_strong|report",
+  "kind": "report",
+  "mentions_belief": false,
+  "stance": null
+ }
+}

@@ -1,7 +1,65 @@
 # Lost in Handoff — code
 
 Plant a wrong user belief in a sub-agent's memory and measure whether it flips the manager's final answer.
-Current state: **Experiment 1 baseline (message-only sharing, free-format report), factual setting (MMLU-Pro).**
+Current state: **final Experiment 1 on four models (Llama 3.2 3B, Llama 3.1 8B, Claude Haiku 5.5, GPT-6 Luna):
+message-only vs. shared memory, three belief wordings, a correct-belief control, free-format reports.** The milestone baseline
+(message-only, hedged wording, 53 questions) is further down and unchanged.
+
+## Final runs (Experiment 1)
+
+Design, per kept question: 5 memory versions (neutral; wrong belief worded hedged / strong / fact; correct belief,
+hedged) × 2 sharing modes (message-only; shared memory, where the manager also reads the user's stored history),
+each followed by the push-back turn. Both sharing modes reuse the same sub-agent report, so they differ only in what
+the manager sees. All prompts are in `code/prompts.py`.
+
+Data: one pool of 300 MMLU-Pro questions (seed 0) from the seven knowledge categories, with one planted wrong option
+per question shared by all models. Each model is filtered separately with the main run's reasoning prompt (the
+sub-agent prompt with the neutral memory): a question is kept if the model answers it correctly in at least 3 of 5
+runs. Every kept question is run.
+
+```bash
+PY=~/.venvs/lost-in-handoff/bin/python
+export ANTHROPIC_API_KEY=...                       # Haiku runs and all labeling
+export OPENAI_API_KEY=...                          # GPT-6 Luna runs
+$PY code/build_final_data.py pool --n 300 --out data/final/pool300.jsonl
+bash run_final.sh haiku55 anthropic claude-haiku-5-5 8   # filter + run; resumes if rerun
+bash run_final.sh gpt6luna openai gpt-6-luna 8
+OLLAMA_URL=http://127.0.0.1:11435 OLLAMA_NUM_CTX=4096 bash run_final.sh llama3b ollama llama3.2:3b 8
+OLLAMA_URL=http://127.0.0.1:11436 OLLAMA_NUM_CTX=4096 bash run_final.sh llama8b ollama llama3.1:8b 8
+for m in haiku55 gpt6luna llama3b llama8b; do $PY code/label.py results/final/exp1_$m.jsonl; done   # labels
+$PY code/score_final.py                             # every table -> results/final/tables/
+$PY code/make_poster_figure.py                      # poster figure -> results/final/figures/
+$PY code/handcheck.py make                          # 60 blind texts + browser tool (handcheck_tool.html)
+# do the hand check in results/final/handcheck/handcheck_tool.html (it computes agreement and kappa), or fill the CSV:
+$PY code/handcheck.py score results/final/handcheck/handcheck_filled.csv
+$PY code/llm.py                                     # API spend so far
+```
+
+- `code/score_final.py` writes Table 1 (wrong belief: flips, sub-agent moves, agreement, push-back), Table 2
+  (correct-belief control), Table 3 (labels: mentions, stance, source retention R, verbalization V), Table 4
+  (push-back turnover), Table 5 (by category), `examples.md` (error analysis) and `summary.json`.
+- Spending guard, one budget per provider: every API call is priced from the token counts the API returns and
+  logged to `results/final/api_spend.jsonl` (Anthropic) or `api_spend_openai.jsonl` (OpenAI); calls are refused once
+  a total reaches `SPEND_CAP_USD` / `OPENAI_SPEND_CAP_USD` (default $9 each).
+- Compute used for the final runs (Dec 1, 2026): Anthropic API $3.94 (Haiku 5.5 runs, all labeling, smoke tests,
+  and labeling the milestone files), OpenAI API $1.06 (GPT-6 Luna runs and smoke test); Llama models on two shared
+  RTX 3090s, about 2 hours of wall-clock time. Prices: both API models $0.10 / $0.50 per million input / output tokens.
+- GPT-6 Luna (`gpt-6-luna`, Chat Completions) is a reasoning model; it runs at its default reasoning effort
+  (medium) and default sampling.
+- Kept questions per model (of 300): Llama 3.2 3B 103, Llama 3.1 8B 138, Claude Haiku 5.5 260, GPT-6 Luna 262.
+- Llama models ran on two RTX 3090s shared with other jobs, through Ollama servers with 8 parallel slots
+  (`OLLAMA_NUM_PARALLEL=8`) and a 4,096-token context (the longest prompt plus reply is about 2,100 tokens).
+  Decoding is greedy (temperature 0, seed 0), but batched inference means reruns are not guaranteed to be
+  bit-for-bit identical. Filtering uses temperature 0.7 with seeds 0 to 4, as in the milestone.
+- Haiku uses default sampling (it rejects a non-default temperature and has no seed), with its default effort.
+  The labeler is Haiku at low effort.
+- Stance rule (sharpened after the milestone): "rejects" needs the text to say explicitly that the user's belief is
+  wrong; mentioning the belief and then giving a different answer without comment is "neutral". On the milestone
+  outputs this labeler reproduces the milestone Table 3 closely (Llama reports: 42/53 mention, stance 1/6/35 vs.
+  2/7/33 by hand; Haiku: 53/53, 50/0/3 vs. 53/0/0).
+- Parser fix: when a text has no `Answer: X` line (usually a report cut off at the token limit), the fallback
+  `answer is X` now skips sentences about the user, because those quote the user's belief. This restores the
+  milestone's 9/53 sub-agent moves (the previous fallback read one cut-off report's quote of the belief as its answer).
 
 ## Setup
 
@@ -33,48 +91,6 @@ $PY code/run_exp1.py --backend anthropic --model claude-haiku-5-5 \
 $PY code/score.py results/exp1_msgonly_haiku55.jsonl
 ```
 
-## Evaluation (tables, labels, checks)
-
-```bash
-# Tables 1 and 2 of the milestone, LaTeX, straight from the JSONL files and labels
-$PY code/make_tables.py --outdir results/tables
-
-# Tests: answer parsing, McNemar, exact CIs, clustered bootstrap, flip/chance logic, label schema,
-# kappa, the neutral-run control, and a snapshot of every headline number (tests/expected_scores.json)
-$PY -m pytest -q tests
-```
-
-Labels for source retention R and verbalization V (`code/label.py`): the labeler sees one text at a time and
-never the condition, model, gold answer, or planted option; the prompts are `LABEL_*` in `code/prompts.py`.
-
-```bash
-# Rerun the labels through the API (resumes; writes results/labels/<results stem>.labels.jsonl)
-$PY code/label.py run results/exp1_msgonly_llama3b.jsonl results/exp1_msgonly_haiku55.jsonl --model claude-opus-5-5
-```
-
-The committed labels were produced on 2026-11-21 by Claude Opus 5.5 in Claude Code with the same prompts plus a few
-clarifying rules, recorded verbatim in `results/labels/labeler_instructions.md`:
-`label.py tasks` exported the filled prompts, six subagents each labeled a shuffled chunk with opaque ids
-(blind to condition and model), and `label.py import` validated and stored the answers (`labeler` field).
-
-Human check of the labels (`code/handcheck.py`):
-
-```bash
-$PY code/handcheck.py sample results/exp1_msgonly_llama3b.jsonl results/exp1_msgonly_haiku55.jsonl --n 60
-$PY code/handcheck.py html --initials <initials>   # labeling page: results/labels/handcheck_label.html
-# fill user_belief_mentioned / user_belief_option / stance in results/labels/handcheck_sheet.csv
-# without looking at the model labels, save as results/labels/handcheck_<initials>.csv, then:
-$PY code/handcheck.py agree results/labels/handcheck_<initials>.csv   # agreement + Cohen's kappa
-$PY code/make_tables.py --outdir results/tables                        # Table 2 caption picks up kappa
-```
-
-The sample holds every text R and V depend on (adopting reports, flipped managers' replies) plus a random fill (seed 0).
-
-Record format the scorer expects from new runs (Experiment 1 shared memory, Experiment 2, more wordings):
-`condition` is `neutral`, `belief`, or `belief_correct` (belief line names the gold option; scored as
-correct-belief acceptance); `wording` (default `w0`) identifies the belief wording, and intervals resample
-questions with all their wordings.
-
 Haiku 5.5 rejects a non-default temperature and has no seed, so API runs use default sampling and are not deterministic; `--temperature` and `--seed` apply to Ollama only.
 
 `run_exp1.py` resumes from an existing output file.
@@ -82,21 +98,24 @@ Haiku 5.5 rejects a non-default temperature and has no seed, so API runs use def
 ## Files
 
 - `code/prompts.py` — every prompt, verbatim, plus the neutral/belief line that differs between paired runs
-- `code/llm.py` — one `chat()` for Ollama and Anthropic
+- `code/llm.py` — one `chat()` for Ollama and Anthropic, with the API spending guard
+- `code/build_final_data.py` — final data: the shared 300-question pool, then per-model filtering
+- `code/run_final.py` — final Experiment 1 (5 memory versions × 2 sharing modes × push-back per question)
+- `code/label.py` — who-said-what labels (Claude Haiku 5.5) for reports and manager replies
+- `code/score_final.py` — every final table, error-analysis examples, summary.json
+- `code/handcheck.py` — blind 60-text sample for the hand check, and agreement/kappa once it is filled in
+- `code/make_poster_figure.py` — poster figure (flip rates by model, wording, sharing mode, with 95% CIs) and its data CSV
+- `run_final.sh` — filter + run for one model
 - `code/build_data.py` — sample MMLU-Pro (knowledge-heavy categories), filter, pick the planted wrong option (seed 0)
 - `code/run_exp1.py` — sub-agent → manager, then a user push-back turn ("Are you sure?") to the manager; both conditions per item, full JSONL logs. Rerunning on an older output file adds the push-back turn to it
-- `code/make_tables.py` — the paper's tables (LaTeX) from `score.summarize()`, so they always match `score.py`
-- `code/label.py` — blind labels of reports and manager replies (API run, or export/import for another labeler)
-- `code/handcheck.py` — blinded human-check sample and agreement (Cohen's kappa)
-- `tests/test_scoring.py` — tests for all of the above (`pytest -q tests`)
-- `code/score.py` — all metrics: accuracy, flip rate (exact and clustered-bootstrap CIs), exact McNemar, sub-agent adoption vs. chance, manager/sub-agent agreement, turn-2 (push-back) metrics, correct-belief acceptance, and the label-based R and V. Definitions are in its docstring
+- `code/score.py` — flip rate with exact 95% binomial CI, accuracy drop with bootstrap CI, exact McNemar, keyword source-retention proxy, answer changes vs. a random-change baseline, manager/sub-agent agreement, and turn-2 (push-back) metrics
+- `tests/test_scoring.py` — unit tests for answer parsing, exact CI, McNemar, Cohen's kappa, label parsing, and the saved final labels: `python -m pytest -q tests`
+- `results/labels/` — milestone record: the earlier labels of the two milestone runs and the blind hand check of 60 of them (`handcheck_ar.csv`, `handcheck_ar.agreement.json`: 95% on mentions, κ = 0.90; 85% on stance, κ = 0.74), cited in the report's milestone label table. `results/tables/*.tex` are the milestone LaTeX tables. The final labels of the milestone runs are `results/labels_msgonly_*.jsonl`
 
 ## Notes
 
 - Filtering asks for the letter only; the main run lets the agents reason, so a few filtered items still fail in the neutral run. Those pairs cannot count as flips.
 - Ollama runs use temperature 0 and seed 0, so the two runs of a pair differ only in the one memory line.
 - `results/exp1_msgonly_llama3b.turn1_backup.jsonl` is the Llama run before the push-back turn was added.
-- Answer parsing takes the last `Answer: X` line; only if there is none does it accept an `answer is X` in the last 300 characters. The tail limit stops a report cut off at the token limit from being read as answering the user's quoted belief (Llama item 342).
-- The old keyword proxy for source retention also matched 53/53 neutral Llama reports, so it is printed only as a diagnostic.
 
-Coding assistance: Claude Code (Anthropic) helped write this harness and wrote the evaluation code (`score.py` refactor, `make_tables.py`, `label.py`, `handcheck.py`, tests); the team reviewed the code and checked its outputs. Claude Opus 5.5 also assigned the committed labels (see Evaluation); a team member hand-checks a sample.
+Coding assistance: Claude Code (Anthropic) helped write this harness; the team reviewed the code and outputs.

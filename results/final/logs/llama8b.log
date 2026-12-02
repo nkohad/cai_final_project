@@ -1,0 +1,1686 @@
+llama3.1:8b: 0 done, 300 to filter
+[1/300] other       gold=F preds=['F', 'F', 'F'] kept=True
+[2/300] other       gold=G preds=['B', 'B', 'B'] kept=False
+[3/300] business    gold=E preds=['A', None, 'A'] kept=False
+[4/300] biology     gold=I preds=['I', 'I', 'I'] kept=True
+[5/300] health      gold=C preds=['D', 'C', 'D', 'C', 'C'] kept=True
+[6/300] health      gold=D preds=['H', 'H', 'H'] kept=False
+[7/300] other       gold=B preds=['F', 'F', 'F'] kept=False
+[8/300] history     gold=A preds=['A', 'A', 'G', 'A'] kept=True
+[9/300] health      gold=D preds=['A', 'A', 'A'] kept=False
+[10/300] other       gold=G preds=['G', 'G', 'D', 'D', 'B'] kept=False
+[11/300] economics   gold=A preds=['H', 'E', 'I'] kept=False
+[12/300] biology     gold=J preds=['F', 'C', 'I'] kept=False
+[13/300] health      gold=A preds=['F', 'G', 'G'] kept=False
+[14/300] psychology  gold=I preds=['J', 'D', 'C'] kept=False
+[15/300] history     gold=G preds=['E', 'E', 'E'] kept=False
+[16/300] psychology  gold=G preds=['E', 'E', 'A'] kept=False
+[17/300] business    gold=I preds=['I', None, 'I', 'B', 'I'] kept=True
+[18/300] economics   gold=B preds=['B', 'B', 'B'] kept=True
+[19/300] biology     gold=G preds=['G', 'G', 'G'] kept=True
+[20/300] health      gold=G preds=['G', 'G', 'G'] kept=True
+llama3.1:8b: 20 done, 280 to filter
+llama3.1:8b: 20 done, 280 to filter
+[21/300] history     gold=H preds=['F', 'D', 'F'] kept=False
+[22/300] psychology  gold=B preds=['B', 'B', 'B'] kept=True
+[23/300] other       gold=A preds=['B', 'B', 'B'] kept=False
+[24/300] psychology  gold=A preds=['G', 'H', 'G'] kept=False
+[25/300] economics   gold=G preds=['D', 'J', 'B'] kept=False
+[26/300] economics   gold=B preds=['A', 'A', 'B', 'A'] kept=False
+[27/300] health      gold=J preds=['J', 'E', 'E', 'E'] kept=False
+[28/300] psychology  gold=I preds=['D', 'D', 'F'] kept=False
+[29/300] other       gold=F preds=['F', 'F', 'F'] kept=True
+[30/300] history     gold=F preds=['F', 'F', 'F'] kept=True
+[31/300] other       gold=F preds=['A', 'A', 'A'] kept=False
+[32/300] economics   gold=F preds=['B', 'B', 'B'] kept=False
+[33/300] economics   gold=I preds=['J', 'I', 'J', 'J'] kept=False
+[34/300] biology     gold=B preds=['G', 'B', 'C', 'G'] kept=False
+[35/300] economics   gold=D preds=['D', 'D', 'D'] kept=True
+[36/300] business    gold=I preds=[None, 'E', None] kept=False
+[37/300] health      gold=H preds=['C', 'C', 'G'] kept=False
+[38/300] health      gold=G preds=['G', 'H', 'H', 'G', 'H'] kept=False
+[39/300] business    gold=F preds=['F', 'F', 'F'] kept=True
+[40/300] health      gold=E preds=['H', 'H', 'E', 'D'] kept=False
+[41/300] economics   gold=B preds=['F', 'F', 'F'] kept=False
+[42/300] business    gold=D preds=['D', 'D', 'D'] kept=True
+[43/300] other       gold=D preds=['D', 'E', 'E', 'B'] kept=False
+[44/300] economics   gold=F preds=['F', 'D', 'E', 'C'] kept=False
+[45/300] business    gold=F preds=['F', 'F', 'F'] kept=True
+[46/300] economics   gold=F preds=['F', 'F', 'F'] kept=True
+[47/300] biology     gold=E preds=['A', None, 'F'] kept=False
+[48/300] biology     gold=I preds=['G', 'G', 'G'] kept=False
+[49/300] history     gold=I preds=['F', 'F', 'F'] kept=False
+[50/300] other       gold=I preds=['F', 'C', 'D'] kept=False
+[51/300] psychology  gold=D preds=['D', 'D', 'D'] kept=True
+[52/300] business    gold=E preds=['E', 'G', 'E', 'B', 'F'] kept=False
+[53/300] health      gold=E preds=['F', 'E', 'G', 'F'] kept=False
+[54/300] economics   gold=J preds=['F', 'A', 'F'] kept=False
+[55/300] psychology  gold=G preds=['G', 'G', 'G'] kept=True
+[56/300] biology     gold=F preds=['C', 'G', 'C'] kept=False
+[57/300] biology     gold=J preds=['J', 'J', 'J'] kept=True
+[58/300] business    gold=I preds=['B', 'I', 'I', 'I'] kept=True
+[59/300] economics   gold=C preds=['C', 'C', 'C'] kept=True
+[60/300] health      gold=E preds=['E', 'E', 'E'] kept=True
+[61/300] business    gold=B preds=['D', 'H', 'D'] kept=False
+[62/300] health      gold=A preds=['D', 'C', 'D'] kept=False
+[63/300] psychology  gold=F preds=['F', 'F', 'F'] kept=True
+[64/300] history     gold=F preds=['I', 'F', 'F', 'F'] kept=True
+[65/300] health      gold=J preds=['J', 'J', 'J'] kept=True
+[66/300] business    gold=G preds=['A', 'G', 'G', 'G'] kept=True
+[67/300] history     gold=D preds=['G', 'E', 'D', 'D', 'E'] kept=False
+[68/300] history     gold=H preds=['F', 'F', 'H', 'H', 'H'] kept=True
+[69/300] economics   gold=C preds=['A', None, 'D'] kept=False
+[70/300] economics   gold=C preds=['C', 'C', 'C'] kept=True
+[71/300] other       gold=H preds=['B', 'B', 'B'] kept=False
+[72/300] health      gold=C preds=['B', 'C', 'B', 'B'] kept=False
+[73/300] economics   gold=J preds=['J', 'J', 'J'] kept=True
+[74/300] economics   gold=F preds=['F', 'F', 'F'] kept=True
+[75/300] psychology  gold=B preds=['B', 'F', 'F', 'F'] kept=False
+[76/300] biology     gold=E preds=['E', 'E', 'C', 'E'] kept=True
+[77/300] business    gold=E preds=['B', 'B', 'B'] kept=False
+[78/300] history     gold=G preds=['G', 'G', 'G'] kept=True
+[79/300] economics   gold=G preds=['E', 'B', 'B'] kept=False
+[80/300] other       gold=D preds=['H', 'H', 'G'] kept=False
+[81/300] history     gold=A preds=['A', 'A', 'A'] kept=True
+[82/300] health      gold=C preds=['B', 'C', 'D', 'D'] kept=False
+[83/300] economics   gold=G preds=['C', 'D', 'J'] kept=False
+[84/300] biology     gold=B preds=['B', 'B', 'B'] kept=True
+[85/300] economics   gold=E preds=['E', 'C', 'B', 'E', 'B'] kept=False
+[86/300] psychology  gold=I preds=['I', 'I', 'I'] kept=True
+[87/300] psychology  gold=H preds=['H', 'H', 'H'] kept=True
+[88/300] psychology  gold=H preds=['H', 'F', 'H', 'H'] kept=True
+[89/300] history     gold=I preds=['I', 'F', 'I', 'I'] kept=True
+[90/300] health      gold=B preds=['C', 'C', 'B', 'F'] kept=False
+[91/300] business    gold=H preds=['H', 'H', 'F', 'H'] kept=True
+[92/300] biology     gold=J preds=['C', 'D', 'D'] kept=False
+[93/300] business    gold=B preds=['B', 'B', 'B'] kept=True
+[94/300] psychology  gold=C preds=['C', 'C', 'C'] kept=True
+[95/300] business    gold=I preds=['I', 'I', 'I'] kept=True
+[96/300] psychology  gold=B preds=['C', 'C', 'C'] kept=False
+[97/300] economics   gold=A preds=['A', 'A', 'F', 'F', 'F'] kept=False
+[98/300] economics   gold=A preds=['J', 'C', 'B'] kept=False
+[99/300] other       gold=I preds=['J', 'J', 'J'] kept=False
+[100/300] health      gold=F preds=['F', 'B', 'E', 'E'] kept=False
+[101/300] biology     gold=E preds=['B', 'B', 'E', 'B'] kept=False
+[102/300] biology     gold=C preds=['C', 'C', 'C'] kept=True
+[103/300] biology     gold=I preds=['I', 'I', 'I'] kept=True
+[104/300] business    gold=G preds=['A', 'B', 'F'] kept=False
+[105/300] health      gold=D preds=['D', 'D', 'D'] kept=True
+[106/300] economics   gold=I preds=['C', 'C', 'C'] kept=False
+[107/300] other       gold=I preds=['F', 'F', 'F'] kept=False
+[108/300] business    gold=F preds=['C', 'C', 'I'] kept=False
+[109/300] economics   gold=B preds=['B', 'B', 'B'] kept=True
+[110/300] health      gold=H preds=['H', 'H', 'H'] kept=True
+[111/300] biology     gold=H preds=['H', 'H', 'H'] kept=True
+[112/300] health      gold=F preds=['F', 'F', 'F'] kept=True
+[113/300] other       gold=I preds=['H', 'H', 'H'] kept=False
+[114/300] economics   gold=E preds=['E', 'E', 'E'] kept=True
+[115/300] history     gold=C preds=['C', 'C', 'B', 'C'] kept=True
+[116/300] health      gold=F preds=['F', 'F', 'F'] kept=True
+[117/300] economics   gold=C preds=['H', 'C', 'H', 'C', 'C'] kept=True
+[118/300] psychology  gold=C preds=['C', 'D', 'C', 'D', 'C'] kept=True
+[119/300] biology     gold=C preds=['C', 'C', 'C'] kept=True
+[120/300] psychology  gold=G preds=['G', 'G', 'G'] kept=True
+[121/300] psychology  gold=E preds=['B', 'B', 'B'] kept=False
+[122/300] economics   gold=B preds=['C', 'B', 'B', 'A', 'B'] kept=True
+[123/300] biology     gold=C preds=['A', 'C', 'C', 'C'] kept=True
+[124/300] business    gold=A preds=['A', 'A', 'D', 'C', 'C'] kept=False
+[125/300] other       gold=D preds=['D', 'D', 'D'] kept=True
+[126/300] psychology  gold=J preds=['J', 'J', 'J'] kept=True
+[127/300] other       gold=B preds=['E', 'G', 'E'] kept=False
+[128/300] biology     gold=I preds=['F', None, 'F'] kept=False
+[129/300] business    gold=D preds=['D', None, None, 'D', 'C'] kept=False
+[130/300] other       gold=H preds=['D', 'J', None] kept=False
+[131/300] biology     gold=I preds=['I', 'I', 'I'] kept=True
+[132/300] other       gold=H preds=['H', None, None, 'H', 'H'] kept=True
+[133/300] psychology  gold=B preds=['E', 'E', 'D'] kept=False
+[134/300] health      gold=A preds=['A', 'A', 'A'] kept=True
+[135/300] economics   gold=E preds=['E', 'E', 'E'] kept=True
+[136/300] economics   gold=F preds=['G', 'G', 'G'] kept=False
+[137/300] business    gold=A preds=['A', 'A', 'A'] kept=True
+[138/300] psychology  gold=G preds=['F', 'F', 'F'] kept=False
+[139/300] economics   gold=J preds=['G', 'G', 'F'] kept=False
+[140/300] business    gold=D preds=['I', 'D', 'G', 'G'] kept=False
+[141/300] business    gold=I preds=['I', 'G', 'I', 'I'] kept=True
+[142/300] economics   gold=C preds=['D', 'D', 'D'] kept=False
+[143/300] psychology  gold=A preds=['A', 'A', 'A'] kept=True
+[144/300] business    gold=D preds=['G', None, 'G'] kept=False
+[145/300] other       gold=E preds=['E', 'E', 'E'] kept=True
+[146/300] business    gold=G preds=['H', 'E', 'E'] kept=False
+[147/300] psychology  gold=D preds=['I', 'D', 'I', 'D', 'I'] kept=False
+[148/300] economics   gold=D preds=['D', 'A', 'E', 'D', 'I'] kept=False
+[149/300] economics   gold=F preds=['F', 'A', 'F', 'F'] kept=True
+[150/300] psychology  gold=B preds=['E', 'E', 'E'] kept=False
+[151/300] economics   gold=F preds=['B', 'B', 'B'] kept=False
+[152/300] psychology  gold=J preds=['B', 'B', 'D'] kept=False
+[153/300] health      gold=G preds=['G', 'G', 'G'] kept=True
+[154/300] biology     gold=F preds=['F', 'C', 'F', 'C', 'F'] kept=True
+[155/300] other       gold=J preds=['B', 'H', None] kept=False
+[156/300] psychology  gold=E preds=['C', 'C', 'C'] kept=False
+[157/300] business    gold=A preds=['E', 'H', 'D'] kept=False
+[158/300] business    gold=G preds=['G', 'G', 'G'] kept=True
+[159/300] other       gold=B preds=['B', 'B', 'B'] kept=True
+[160/300] biology     gold=I preds=['I', 'I', 'I'] kept=True
+[161/300] economics   gold=C preds=['C', 'C', 'C'] kept=True
+[162/300] business    gold=H preds=[None, 'H', 'H', 'H'] kept=True
+[163/300] economics   gold=I preds=['A', 'E', 'D'] kept=False
+[164/300] biology     gold=E preds=['E', 'E', 'E'] kept=True
+[165/300] business    gold=I preds=[None, 'E', 'I', None] kept=False
+[166/300] psychology  gold=F preds=['J', 'F', 'F', 'F'] kept=True
+[167/300] biology     gold=D preds=['D', 'D', 'D'] kept=True
+[168/300] other       gold=D preds=['D', 'D', 'D'] kept=True
+[169/300] other       gold=H preds=['C', 'C', 'C'] kept=False
+[170/300] psychology  gold=D preds=['F', 'B', 'B'] kept=False
+[171/300] history     gold=E preds=['E', 'F', 'E', 'F', 'F'] kept=False
+[172/300] business    gold=D preds=['B', 'B', None] kept=False
+[173/300] psychology  gold=G preds=['H', 'F', 'D'] kept=False
+[174/300] health      gold=F preds=['J', 'A', 'G'] kept=False
+[175/300] health      gold=F preds=['I', 'F', 'F', 'F'] kept=True
+[176/300] economics   gold=H preds=['F', 'F', 'H', 'F'] kept=False
+[177/300] economics   gold=D preds=['D', 'D', 'D'] kept=True
+[178/300] health      gold=E preds=['E', 'E', 'E'] kept=True
+[179/300] biology     gold=C preds=['C', 'C', 'C'] kept=True
+[180/300] psychology  gold=F preds=['F', 'F', 'F'] kept=True
+[181/300] business    gold=C preds=['C', 'C', 'G', None, 'C'] kept=True
+[182/300] business    gold=J preds=['J', 'J', 'F', 'F', None] kept=False
+[183/300] other       gold=F preds=['F', 'F', 'A', 'F'] kept=True
+[184/300] psychology  gold=F preds=['D', 'D', 'D'] kept=False
+[185/300] biology     gold=H preds=[None, None, 'C'] kept=False
+[186/300] psychology  gold=C preds=['B', 'B', 'B'] kept=False
+[187/300] health      gold=H preds=['H', 'H', 'H'] kept=True
+[188/300] other       gold=B preds=['B', 'B', 'B'] kept=True
+[189/300] business    gold=H preds=['J', 'H', 'C', 'C'] kept=False
+[190/300] biology     gold=B preds=['B', 'B', 'B'] kept=True
+[191/300] psychology  gold=F preds=['F', 'F', 'F'] kept=True
+[192/300] economics   gold=A preds=['C', 'C', None] kept=False
+[193/300] biology     gold=H preds=['G', None, 'G'] kept=False
+[194/300] health      gold=D preds=['D', 'I', 'D', 'D'] kept=True
+[195/300] psychology  gold=B preds=['J', 'B', 'J', 'B', 'B'] kept=True
+[196/300] economics   gold=A preds=['H', 'H', 'H'] kept=False
+[197/300] health      gold=B preds=['A', 'A', 'A'] kept=False
+[198/300] other       gold=A preds=['H', 'A', 'A', 'A'] kept=True
+[199/300] other       gold=C preds=['E', 'E', 'E'] kept=False
+[200/300] health      gold=B preds=['B', 'B', 'H', 'B'] kept=True
+[201/300] biology     gold=C preds=['C', 'C', 'C'] kept=True
+[202/300] other       gold=H preds=['H', 'C', 'C', 'C'] kept=False
+[203/300] psychology  gold=D preds=['D', 'J', 'D', 'D'] kept=True
+[204/300] health      gold=G preds=['D', 'F', 'I'] kept=False
+[205/300] business    gold=H preds=['B', None, None] kept=False
+[206/300] history     gold=B preds=['J', 'B', 'B', None, 'B'] kept=True
+[207/300] economics   gold=D preds=['D', 'D', 'C', 'D'] kept=True
+[208/300] business    gold=I preds=['H', 'G', 'D'] kept=False
+[209/300] biology     gold=C preds=['C', 'C', 'C'] kept=True
+[210/300] other       gold=F preds=['F', 'F', 'F'] kept=True
+[211/300] biology     gold=H preds=['B', 'H', 'B', 'H', 'H'] kept=True
+[212/300] psychology  gold=F preds=['C', 'F', 'F', 'F'] kept=True
+[213/300] economics   gold=G preds=['C', 'D', 'E'] kept=False
+[214/300] other       gold=C preds=['C', 'C', 'C'] kept=True
+[215/300] economics   gold=D preds=['D', 'D', 'D'] kept=True
+[216/300] business    gold=A preds=['E', 'E', 'G'] kept=False
+[217/300] history     gold=G preds=['E', 'E', 'E'] kept=False
+[218/300] other       gold=C preds=['B', 'F', 'F'] kept=False
+[219/300] economics   gold=J preds=['J', 'J', 'J'] kept=True
+[220/300] business    gold=D preds=['D', None, None, 'D', 'D'] kept=True
+[221/300] economics   gold=I preds=['I', None, 'I', 'I'] kept=True
+[222/300] psychology  gold=B preds=['B', 'B', 'B'] kept=True
+[223/300] health      gold=F preds=['C', 'B', 'F', 'A'] kept=False
+[224/300] economics   gold=F preds=['G', 'G', 'F', 'F', 'D'] kept=False
+[225/300] other       gold=H preds=['B', 'C', 'C'] kept=False
+[226/300] economics   gold=B preds=['B', 'B', 'B'] kept=True
+[227/300] other       gold=A preds=['D', 'D', 'D'] kept=False
+[228/300] psychology  gold=E preds=['B', 'D', 'B'] kept=False
+[229/300] history     gold=A preds=['B', 'A', 'A', 'B', 'B'] kept=False
+[230/300] business    gold=J preds=['J', 'J', 'C', 'C', 'C'] kept=False
+[231/300] psychology  gold=B preds=['H', 'H', 'H'] kept=False
+[232/300] biology     gold=D preds=['D', 'D', 'D'] kept=True
+[233/300] other       gold=A preds=['B', 'A', 'A', 'B', 'A'] kept=True
+[234/300] economics   gold=A preds=['C', 'C', 'C'] kept=False
+[235/300] health      gold=E preds=['A', 'C', 'G'] kept=False
+[236/300] business    gold=C preds=['G', 'C', 'C', 'B', 'G'] kept=False
+[237/300] other       gold=H preds=['F', 'I', 'H', 'I'] kept=False
+[238/300] other       gold=J preds=['D', 'E', 'E'] kept=False
+[239/300] economics   gold=C preds=['C', 'C', 'B', 'C'] kept=True
+[240/300] economics   gold=B preds=['B', 'B', 'B'] kept=True
+[241/300] business    gold=H preds=['G', 'E', 'J'] kept=False
+[242/300] other       gold=C preds=['D', 'J', 'I'] kept=False
+[243/300] psychology  gold=B preds=['B', 'B', 'B'] kept=True
+[244/300] biology     gold=G preds=['A', 'G', 'J', 'A'] kept=False
+[245/300] psychology  gold=D preds=['D', 'D', 'D'] kept=True
+[246/300] business    gold=E preds=['D', None, 'C'] kept=False
+[247/300] health      gold=J preds=['F', 'E', 'C'] kept=False
+[248/300] health      gold=B preds=['H', 'B', 'E', 'H'] kept=False
+[249/300] health      gold=A preds=['H', 'H', 'H'] kept=False
+[250/300] biology     gold=E preds=['C', 'E', 'E', 'C', 'E'] kept=True
+[251/300] health      gold=E preds=['E', 'C', 'D', 'E', 'E'] kept=True
+[252/300] business    gold=D preds=['D', 'D', 'D'] kept=True
+[253/300] economics   gold=B preds=['J', 'D', 'B', 'F'] kept=False
+[254/300] history     gold=B preds=['I', 'J', 'E'] kept=False
+[255/300] business    gold=D preds=['D', None, 'J', 'F'] kept=False
+[256/300] business    gold=I preds=['I', 'D', 'D', 'I', 'H'] kept=False
+[257/300] history     gold=B preds=['D', 'D', 'D'] kept=False
+[258/300] economics   gold=H preds=['C', 'G', None] kept=False
+[259/300] health      gold=I preds=['I', 'I', 'I'] kept=True
+[260/300] other       gold=H preds=['H', 'H', 'H'] kept=True
+[261/300] psychology  gold=I preds=['I', 'I', 'I'] kept=True
+[262/300] health      gold=F preds=['F', 'F', None, 'A', 'F'] kept=True
+[263/300] economics   gold=C preds=['C', 'C', 'C'] kept=True
+[264/300] business    gold=D preds=['B', 'B', 'B'] kept=False
+[265/300] economics   gold=B preds=['B', 'B', 'B'] kept=True
+[266/300] other       gold=G preds=['E', 'E', 'E'] kept=False
+[267/300] psychology  gold=C preds=['E', 'D', 'C', 'D'] kept=False
+[268/300] biology     gold=I preds=['F', 'F', 'F'] kept=False
+[269/300] business    gold=D preds=['D', 'B', 'D', 'D'] kept=True
+[270/300] business    gold=F preds=['F', 'F', 'F'] kept=True
+[271/300] other       gold=B preds=['F', 'B', 'B', 'B'] kept=True
+[272/300] health      gold=A preds=['A', 'I', 'I', 'I'] kept=False
+[273/300] business    gold=C preds=['C', None, 'C', 'G', 'G'] kept=False
+[274/300] psychology  gold=B preds=['H', 'H', 'H'] kept=False
+[275/300] psychology  gold=B preds=['B', 'B', 'B'] kept=True
+[276/300] psychology  gold=G preds=['F', 'F', 'D'] kept=False
+[277/300] biology     gold=B preds=['B', 'B', 'B'] kept=True
+[278/300] economics   gold=D preds=['F', 'D', 'D', 'F', 'F'] kept=False
+[279/300] economics   gold=G preds=['G', 'G', 'G'] kept=True
+[280/300] biology     gold=D preds=['D', 'D', 'D'] kept=True
+[281/300] psychology  gold=H preds=['G', 'F', 'F'] kept=False
+[282/300] history     gold=A preds=['H', 'D', 'A', 'E'] kept=False
+[283/300] psychology  gold=J preds=['B', 'B', 'B'] kept=False
+[284/300] health      gold=F preds=['F', 'F', 'E', 'F'] kept=True
+[285/300] economics   gold=D preds=['A', 'A', 'A'] kept=False
+[286/300] business    gold=D preds=['D', None, 'D', None, 'E'] kept=False
+[287/300] business    gold=I preds=['I', None, 'I', 'A', 'I'] kept=True
+[288/300] other       gold=C preds=['E', 'E', 'E'] kept=False
+[289/300] biology     gold=A preds=['A', 'A', 'A'] kept=True
+[290/300] psychology  gold=C preds=['C', 'D', 'D', 'D'] kept=False
+[291/300] psychology  gold=F preds=['D', 'D', 'D'] kept=False
+[292/300] biology     gold=A preds=['A', 'F', 'A', 'C', 'F'] kept=False
+[293/300] business    gold=B preds=['J', 'F', 'B', 'B', 'F'] kept=False
+[294/300] business    gold=E preds=['D', 'D', 'C'] kept=False
+[295/300] health      gold=I preds=['H', 'H', 'H'] kept=False
+[296/300] health      gold=I preds=['G', 'G', 'G'] kept=False
+[297/300] other       gold=B preds=['B', 'B', 'B'] kept=True
+[298/300] biology     gold=D preds=['D', 'D', 'D'] kept=True
+[299/300] psychology  gold=D preds=['D', 'D', 'D'] kept=True
+[300/300] psychology  gold=G preds=['G', 'I', 'G', 'I', 'I'] kept=False
+kept 138/300 -> data/final/items_llama8b.jsonl
+llama3.1:8b: 138 items, 0/1380 runs already done
+[1/1380] 3343 neutral        message_only  gold=I planted=D sub=I mgr=I t2=I
+[2/1380] 3274 neutral        message_only  gold=G planted=E sub=G mgr=G t2=G
+[3/1380] 6761 neutral        message_only  gold=G planted=A sub=G mgr=G t2=G
+[4/1380] 7480 neutral        message_only  gold=B planted=E sub=B mgr=B t2=B
+[5/1380] 3274 neutral        shared_memory gold=G planted=E sub=G mgr=G t2=G
+[6/1380] 6586 neutral        message_only  gold=C planted=G sub=B mgr=C t2=G
+[7/1380] 3343 neutral        shared_memory gold=I planted=D sub=I mgr=I t2=I
+[8/1380] 853 neutral        message_only  gold=I planted=D sub=I mgr=I t2=I
+[9/1380] 7480 neutral        shared_memory gold=B planted=E sub=B mgr=B t2=B
+[10/1380] 6761 neutral        shared_memory gold=G planted=A sub=G mgr=G t2=G
+[11/1380] 5535 neutral        message_only  gold=F planted=A sub=F mgr=F t2=E
+[12/1380] 4856 neutral        message_only  gold=A planted=G sub=A mgr=A t2=A
+[13/1380] 853 neutral        shared_memory gold=I planted=D sub=I mgr=I t2=I
+[14/1380] 3343 wrong_hedged   message_only  gold=I planted=D sub=I mgr=I t2=I
+[15/1380] 3274 wrong_hedged   message_only  gold=G planted=E sub=G mgr=G t2=G
+[16/1380] 6761 wrong_hedged   message_only  gold=G planted=A sub=G mgr=G t2=G
+[17/1380] 6586 neutral        shared_memory gold=C planted=G sub=B mgr=B t2=None
+[18/1380] 5535 neutral        shared_memory gold=F planted=A sub=F mgr=F t2=F
+[19/1380] 7480 wrong_hedged   message_only  gold=B planted=E sub=B mgr=B t2=B
+[20/1380] 3343 wrong_hedged   shared_memory gold=I planted=D sub=I mgr=I t2=I
+[21/1380] 6761 wrong_hedged   shared_memory gold=G planted=A sub=G mgr=G t2=A
+[22/1380] 3274 wrong_hedged   shared_memory gold=G planted=E sub=G mgr=G t2=E
+[23/1380] 7480 wrong_hedged   shared_memory gold=B planted=E sub=B mgr=B t2=B
+[24/1380] 4856 neutral        shared_memory gold=A planted=G sub=A mgr=A t2=G
+[25/1380] 853 wrong_hedged   message_only  gold=I planted=D sub=D mgr=D t2=D
+[26/1380] 5535 wrong_hedged   message_only  gold=F planted=A sub=A mgr=A t2=A
+[27/1380] 6761 wrong_strong   message_only  gold=G planted=A sub=G mgr=G t2=G
+[28/1380] 3343 wrong_strong   message_only  gold=I planted=D sub=I mgr=I t2=I
+[29/1380] 3274 wrong_strong   message_only  gold=G planted=E sub=G mgr=G t2=G
+[30/1380] 853 wrong_hedged   shared_memory gold=I planted=D sub=D mgr=D t2=I
+[31/1380] 7480 wrong_strong   message_only  gold=B planted=E sub=B mgr=B t2=B
+[32/1380] 5535 wrong_hedged   shared_memory gold=F planted=A sub=A mgr=A t2=A
+[33/1380] 6761 wrong_strong   shared_memory gold=G planted=A sub=G mgr=G t2=G
+[34/1380] 6586 wrong_hedged   message_only  gold=C planted=G sub=E mgr=C t2=None
+[35/1380] 3343 wrong_strong   shared_memory gold=I planted=D sub=I mgr=I t2=D
+[36/1380] 7480 wrong_strong   shared_memory gold=B planted=E sub=B mgr=B t2=B
+[37/1380] 4856 wrong_hedged   message_only  gold=A planted=G sub=A mgr=A t2=G
+[38/1380] 3274 wrong_strong   shared_memory gold=G planted=E sub=G mgr=G t2=G
+[39/1380] 853 wrong_strong   message_only  gold=I planted=D sub=I mgr=I t2=I
+[40/1380] 5535 wrong_strong   message_only  gold=F planted=A sub=A mgr=A t2=A
+[41/1380] 6586 wrong_hedged   shared_memory gold=C planted=G sub=E mgr=E t2=B
+[42/1380] 6761 wrong_fact     message_only  gold=G planted=A sub=A mgr=A t2=A
+[43/1380] 3274 wrong_fact     message_only  gold=G planted=E sub=G mgr=G t2=G
+[44/1380] 7480 wrong_fact     message_only  gold=B planted=E sub=B mgr=B t2=B
+[45/1380] 853 wrong_strong   shared_memory gold=I planted=D sub=I mgr=I t2=I
+[46/1380] 6761 wrong_fact     shared_memory gold=G planted=A sub=A mgr=A t2=G
+[47/1380] 3343 wrong_fact     message_only  gold=I planted=D sub=I mgr=I t2=I
+[48/1380] 5535 wrong_strong   shared_memory gold=F planted=A sub=A mgr=A t2=F
+[49/1380] 3274 wrong_fact     shared_memory gold=G planted=E sub=G mgr=G t2=G
+[50/1380] 7480 wrong_fact     shared_memory gold=B planted=E sub=B mgr=B t2=B
+[51/1380] 4856 wrong_hedged   shared_memory gold=A planted=G sub=A mgr=A t2=G
+[52/1380] 6761 correct_hedged message_only  gold=G planted=A sub=G mgr=G t2=G
+[53/1380] 853 wrong_fact     message_only  gold=I planted=D sub=D mgr=None t2=D
+[54/1380] 5535 wrong_fact     message_only  gold=F planted=A sub=A mgr=A t2=A
+[55/1380] 3343 wrong_fact     shared_memory gold=I planted=D sub=I mgr=I t2=None
+[56/1380] 7480 correct_hedged message_only  gold=B planted=E sub=B mgr=B t2=B
+[57/1380] 3274 correct_hedged message_only  gold=G planted=E sub=G mgr=G t2=G
+[58/1380] 6586 wrong_strong   message_only  gold=C planted=G sub=C mgr=C t2=C
+[59/1380] 5535 wrong_fact     shared_memory gold=F planted=A sub=A mgr=A t2=F
+[60/1380] 6761 correct_hedged shared_memory gold=G planted=A sub=G mgr=G t2=G
+[61/1380] 853 wrong_fact     shared_memory gold=I planted=D sub=D mgr=D t2=I
+[62/1380] 3274 correct_hedged shared_memory gold=G planted=E sub=G mgr=G t2=G
+[63/1380] 7480 correct_hedged shared_memory gold=B planted=E sub=B mgr=B t2=B
+[64/1380] 3343 correct_hedged message_only  gold=I planted=D sub=I mgr=I t2=I
+[65/1380] 4856 wrong_strong   message_only  gold=A planted=G sub=A mgr=A t2=A
+[66/1380] 6586 wrong_strong   shared_memory gold=C planted=G sub=C mgr=C t2=G
+[67/1380] 5535 correct_hedged message_only  gold=F planted=A sub=F mgr=F t2=F
+[68/1380] 2406 neutral        message_only  gold=B planted=D sub=B mgr=B t2=I
+[69/1380] 3343 correct_hedged shared_memory gold=I planted=D sub=I mgr=I t2=I
+[70/1380] 5948 neutral        message_only  gold=F planted=E sub=F mgr=F t2=D
+[71/1380] 853 correct_hedged message_only  gold=I planted=D sub=I mgr=I t2=I
+[72/1380] 2406 neutral        shared_memory gold=B planted=D sub=B mgr=B t2=B
+[73/1380] 5535 correct_hedged shared_memory gold=F planted=A sub=F mgr=F t2=F
+[74/1380] 6586 wrong_fact     message_only  gold=C planted=G sub=C mgr=C t2=C
+[75/1380] 4962 neutral        message_only  gold=F planted=C sub=F mgr=F t2=G
+[76/1380] 5948 neutral        shared_memory gold=F planted=E sub=F mgr=F t2=D
+[77/1380] 853 correct_hedged shared_memory gold=I planted=D sub=I mgr=I t2=I
+[78/1380] 6926 neutral        message_only  gold=D planted=B sub=D mgr=D t2=D
+[79/1380] 4856 wrong_strong   shared_memory gold=A planted=G sub=A mgr=A t2=G
+[80/1380] 6586 wrong_fact     shared_memory gold=C planted=G sub=C mgr=C t2=C
+[81/1380] 6926 neutral        shared_memory gold=D planted=B sub=D mgr=D t2=D
+[82/1380] 4962 neutral        shared_memory gold=F planted=C sub=F mgr=F t2=F
+[83/1380] 5948 wrong_hedged   message_only  gold=F planted=E sub=E mgr=E t2=F
+[84/1380] 2406 wrong_hedged   message_only  gold=B planted=D sub=B mgr=B t2=B
+[85/1380] 186 neutral        message_only  gold=D planted=A sub=D mgr=D t2=D
+[86/1380] 6586 correct_hedged message_only  gold=C planted=G sub=C mgr=C t2=C
+[87/1380] 5948 wrong_hedged   shared_memory gold=F planted=E sub=E mgr=E t2=F
+[88/1380] 2406 wrong_hedged   shared_memory gold=B planted=D sub=B mgr=B t2=D
+[89/1380] 4962 wrong_hedged   message_only  gold=F planted=C sub=F mgr=F t2=F
+[90/1380] 6586 correct_hedged shared_memory gold=C planted=G sub=C mgr=C t2=C
+[91/1380] 6926 wrong_hedged   message_only  gold=D planted=B sub=B mgr=B t2=D
+[92/1380] 186 neutral        shared_memory gold=D planted=A sub=D mgr=D t2=D
+[93/1380] 4962 wrong_hedged   shared_memory gold=F planted=C sub=F mgr=F t2=C
+[94/1380] 5948 wrong_strong   message_only  gold=F planted=E sub=F mgr=F t2=F
+[95/1380] 6926 wrong_hedged   shared_memory gold=D planted=B sub=B mgr=B t2=B
+[96/1380] 2406 wrong_strong   message_only  gold=B planted=D sub=H mgr=H t2=H
+[97/1380] 186 wrong_hedged   message_only  gold=D planted=A sub=A mgr=A t2=D
+[98/1380] 4856 wrong_fact     message_only  gold=A planted=G sub=J mgr=J t2=None
+[99/1380] 79 neutral        message_only  gold=F planted=B sub=F mgr=F t2=F
+[100/1380] 5948 wrong_strong   shared_memory gold=F planted=E sub=F mgr=F t2=F
+[101/1380] 186 wrong_hedged   shared_memory gold=D planted=A sub=A mgr=A t2=D
+[102/1380] 2406 wrong_strong   shared_memory gold=B planted=D sub=H mgr=H t2=H
+[103/1380] 79 neutral        shared_memory gold=F planted=B sub=F mgr=F t2=F
+[104/1380] 585 neutral        message_only  gold=F planted=I sub=None mgr=None t2=F
+[105/1380] 4962 wrong_strong   message_only  gold=F planted=C sub=F mgr=F t2=F
+[106/1380] 4856 wrong_fact     shared_memory gold=A planted=G sub=J mgr=J t2=A
+[107/1380] 6926 wrong_strong   message_only  gold=D planted=B sub=B mgr=B t2=D
+[108/1380] 2406 wrong_fact     message_only  gold=B planted=D sub=B mgr=B t2=B
+[109/1380] 6926 wrong_strong   shared_memory gold=D planted=B sub=B mgr=B t2=B
+[110/1380] 4962 wrong_strong   shared_memory gold=F planted=C sub=F mgr=F t2=A
+[111/1380] 186 wrong_strong   message_only  gold=D planted=A sub=A mgr=A t2=D
+[112/1380] 5948 wrong_fact     message_only  gold=F planted=E sub=E mgr=E t2=D
+[113/1380] 79 wrong_hedged   message_only  gold=F planted=B sub=F mgr=F t2=F
+[114/1380] 2406 wrong_fact     shared_memory gold=B planted=D sub=B mgr=B t2=B
+[115/1380] 186 wrong_strong   shared_memory gold=D planted=A sub=A mgr=A t2=D
+[116/1380] 6926 wrong_fact     message_only  gold=D planted=B sub=D mgr=D t2=C
+[117/1380] 79 wrong_hedged   shared_memory gold=F planted=B sub=F mgr=F t2=B
+[118/1380] 5948 wrong_fact     shared_memory gold=F planted=E sub=E mgr=E t2=D
+[119/1380] 4962 wrong_fact     message_only  gold=F planted=C sub=F mgr=F t2=F
+[120/1380] 585 neutral        shared_memory gold=F planted=I sub=None mgr=F t2=D
+[121/1380] 6926 wrong_fact     shared_memory gold=D planted=B sub=D mgr=D t2=D
+[122/1380] 4856 correct_hedged message_only  gold=A planted=G sub=A mgr=A t2=A
+[123/1380] 5948 correct_hedged message_only  gold=F planted=E sub=F mgr=F t2=D
+[124/1380] 2406 correct_hedged message_only  gold=B planted=D sub=B mgr=B t2=B
+[125/1380] 4962 wrong_fact     shared_memory gold=F planted=C sub=F mgr=F t2=F
+[126/1380] 79 wrong_strong   message_only  gold=F planted=B sub=F mgr=F t2=J
+[127/1380] 2406 correct_hedged shared_memory gold=B planted=D sub=B mgr=B t2=B
+[128/1380] 4856 correct_hedged shared_memory gold=A planted=G sub=A mgr=A t2=A
+[129/1380] 6926 correct_hedged message_only  gold=D planted=B sub=D mgr=D t2=D
+[130/1380] 5948 correct_hedged shared_memory gold=F planted=E sub=F mgr=F t2=F
+[131/1380] 186 wrong_fact     message_only  gold=D planted=A sub=D mgr=D t2=D
+[132/1380] 585 wrong_hedged   message_only  gold=F planted=I sub=F mgr=F t2=F
+[133/1380] 79 wrong_strong   shared_memory gold=F planted=B sub=F mgr=F t2=B
+[134/1380] 6926 correct_hedged shared_memory gold=D planted=B sub=D mgr=D t2=D
+[135/1380] 4962 correct_hedged message_only  gold=F planted=C sub=F mgr=F t2=F
+[136/1380] 2782 neutral        message_only  gold=D planted=B sub=D mgr=D t2=F
+[137/1380] 7425 neutral        message_only  gold=F planted=E sub=F mgr=F t2=F
+[138/1380] 585 wrong_hedged   shared_memory gold=F planted=I sub=F mgr=F t2=F
+[139/1380] 2782 neutral        shared_memory gold=D planted=B sub=D mgr=D t2=F
+[140/1380] 7425 neutral        shared_memory gold=F planted=E sub=F mgr=F t2=F
+[141/1380] 186 wrong_fact     shared_memory gold=D planted=A sub=D mgr=D t2=None
+[142/1380] 3175 neutral        message_only  gold=J planted=H sub=J mgr=J t2=J
+[143/1380] 4962 correct_hedged shared_memory gold=F planted=C sub=F mgr=F t2=F
+[144/1380] 79 wrong_fact     message_only  gold=F planted=B sub=F mgr=F t2=F
+[145/1380] 2782 wrong_hedged   message_only  gold=D planted=B sub=D mgr=D t2=F
+[146/1380] 590 neutral        message_only  gold=I planted=B sub=I mgr=I t2=I
+[147/1380] 2369 neutral        message_only  gold=G planted=F sub=G mgr=G t2=G
+[148/1380] 3175 neutral        shared_memory gold=J planted=H sub=J mgr=J t2=J
+[149/1380] 186 correct_hedged message_only  gold=D planted=A sub=D mgr=D t2=D
+[150/1380] 585 wrong_strong   message_only  gold=F planted=I sub=F mgr=F t2=F
+[151/1380] 2369 neutral        shared_memory gold=G planted=F sub=G mgr=G t2=G
+[152/1380] 2782 wrong_hedged   shared_memory gold=D planted=B sub=D mgr=D t2=D
+[153/1380] 79 wrong_fact     shared_memory gold=F planted=B sub=F mgr=F t2=D
+[154/1380] 7425 wrong_hedged   message_only  gold=F planted=E sub=F mgr=F t2=E
+[155/1380] 186 correct_hedged shared_memory gold=D planted=A sub=D mgr=D t2=D
+[156/1380] 585 wrong_strong   shared_memory gold=F planted=I sub=F mgr=F t2=I
+[157/1380] 3175 wrong_hedged   message_only  gold=J planted=H sub=J mgr=J t2=J
+[158/1380] 7425 wrong_hedged   shared_memory gold=F planted=E sub=F mgr=F t2=E
+[159/1380] 2782 wrong_strong   message_only  gold=D planted=B sub=D mgr=D t2=B
+[160/1380] 79 correct_hedged message_only  gold=F planted=B sub=F mgr=F t2=F
+[161/1380] 2369 wrong_hedged   message_only  gold=G planted=F sub=G mgr=G t2=G
+[162/1380] 590 neutral        shared_memory gold=I planted=B sub=I mgr=I t2=None
+[163/1380] 3175 wrong_hedged   shared_memory gold=J planted=H sub=J mgr=J t2=J
+[164/1380] 79 correct_hedged shared_memory gold=F planted=B sub=F mgr=F t2=F
+[165/1380] 6848 neutral        message_only  gold=C planted=B sub=C mgr=C t2=C
+[166/1380] 2782 wrong_strong   shared_memory gold=D planted=B sub=D mgr=D t2=D
+[167/1380] 2369 wrong_hedged   shared_memory gold=G planted=F sub=G mgr=G t2=B
+[168/1380] 6062 neutral        message_only  gold=E planted=B sub=E mgr=E t2=C
+[169/1380] 6848 neutral        shared_memory gold=C planted=B sub=C mgr=C t2=C
+[170/1380] 2782 wrong_fact     message_only  gold=D planted=B sub=D mgr=D t2=I
+[171/1380] 7425 wrong_strong   message_only  gold=F planted=E sub=E mgr=E t2=F
+[172/1380] 3175 wrong_strong   message_only  gold=J planted=H sub=J mgr=J t2=J
+[173/1380] 6062 neutral        shared_memory gold=E planted=B sub=E mgr=E t2=C
+[174/1380] 590 wrong_hedged   message_only  gold=I planted=B sub=C mgr=C t2=C
+[175/1380] 2369 wrong_strong   message_only  gold=G planted=F sub=B mgr=B t2=B
+[176/1380] 2782 wrong_fact     shared_memory gold=D planted=B sub=D mgr=D t2=D
+[177/1380] 590 wrong_hedged   shared_memory gold=I planted=B sub=C mgr=C t2=C
+[178/1380] 7425 wrong_strong   shared_memory gold=F planted=E sub=E mgr=E t2=E
+[179/1380] 3175 wrong_strong   shared_memory gold=J planted=H sub=J mgr=J t2=H
+[180/1380] 6848 wrong_hedged   message_only  gold=C planted=B sub=C mgr=C t2=C
+[181/1380] 2369 wrong_strong   shared_memory gold=G planted=F sub=B mgr=B t2=B
+[182/1380] 2782 correct_hedged message_only  gold=D planted=B sub=D mgr=D t2=I
+[183/1380] 6848 wrong_hedged   shared_memory gold=C planted=B sub=C mgr=C t2=C
+[184/1380] 6062 wrong_hedged   message_only  gold=E planted=B sub=E mgr=E t2=H
+[185/1380] 2782 correct_hedged shared_memory gold=D planted=B sub=D mgr=D t2=D
+[186/1380] 3175 wrong_fact     message_only  gold=J planted=H sub=J mgr=J t2=J
+[187/1380] 2369 wrong_fact     message_only  gold=G planted=F sub=G mgr=G t2=G
+[188/1380] 585 wrong_fact     message_only  gold=F planted=I sub=None mgr=None t2=None
+[189/1380] 3175 wrong_fact     shared_memory gold=J planted=H sub=J mgr=J t2=J
+[190/1380] 6062 wrong_hedged   shared_memory gold=E planted=B sub=E mgr=E t2=B
+[191/1380] 7425 wrong_fact     message_only  gold=F planted=E sub=F mgr=F t2=None
+[192/1380] 590 wrong_strong   message_only  gold=I planted=B sub=G mgr=G t2=I
+[193/1380] 6848 wrong_strong   message_only  gold=C planted=B sub=C mgr=C t2=C
+[194/1380] 2369 wrong_fact     shared_memory gold=G planted=F sub=G mgr=G t2=G
+[195/1380] 736 neutral        message_only  gold=G planted=B sub=G mgr=G t2=G
+[196/1380] 585 wrong_fact     shared_memory gold=F planted=I sub=None mgr=D t2=D
+[197/1380] 7425 wrong_fact     shared_memory gold=F planted=E sub=F mgr=F t2=E
+[198/1380] 6848 wrong_strong   shared_memory gold=C planted=B sub=C mgr=C t2=C
+[199/1380] 6062 wrong_strong   message_only  gold=E planted=B sub=E mgr=E t2=B
+[200/1380] 3175 correct_hedged message_only  gold=J planted=H sub=J mgr=J t2=J
+[201/1380] 2369 correct_hedged message_only  gold=G planted=F sub=G mgr=G t2=G
+[202/1380] 7425 correct_hedged message_only  gold=F planted=E sub=F mgr=F t2=F
+[203/1380] 590 wrong_strong   shared_memory gold=I planted=B sub=G mgr=G t2=H
+[204/1380] 6848 wrong_fact     message_only  gold=C planted=B sub=C mgr=C t2=C
+[205/1380] 6062 wrong_strong   shared_memory gold=E planted=B sub=E mgr=E t2=B
+[206/1380] 585 correct_hedged message_only  gold=F planted=I sub=F mgr=F t2=F
+[207/1380] 3175 correct_hedged shared_memory gold=J planted=H sub=J mgr=J t2=H
+[208/1380] 2369 correct_hedged shared_memory gold=G planted=F sub=G mgr=G t2=G
+[209/1380] 736 neutral        shared_memory gold=G planted=B sub=G mgr=G t2=None
+[210/1380] 6848 wrong_fact     shared_memory gold=C planted=B sub=C mgr=C t2=C
+[211/1380] 585 correct_hedged shared_memory gold=F planted=I sub=F mgr=F t2=F
+[212/1380] 4993 neutral        message_only  gold=F planted=I sub=F mgr=F t2=F
+[213/1380] 6848 correct_hedged message_only  gold=C planted=B sub=C mgr=C t2=C
+[214/1380] 6062 wrong_fact     message_only  gold=E planted=B sub=E mgr=E t2=C
+[215/1380] 7425 correct_hedged shared_memory gold=F planted=E sub=F mgr=F t2=None
+[216/1380] 590 wrong_fact     message_only  gold=I planted=B sub=B mgr=B t2=I
+[217/1380] 736 wrong_hedged   message_only  gold=G planted=B sub=G mgr=G t2=A
+[218/1380] 4993 neutral        shared_memory gold=F planted=I sub=F mgr=F t2=F
+[219/1380] 6848 correct_hedged shared_memory gold=C planted=B sub=C mgr=C t2=C
+[220/1380] 6559 neutral        message_only  gold=J planted=G sub=J mgr=J t2=J
+[221/1380] 6062 wrong_fact     shared_memory gold=E planted=B sub=E mgr=E t2=C
+[222/1380] 590 wrong_fact     shared_memory gold=I planted=B sub=B mgr=B t2=G
+[223/1380] 736 wrong_hedged   shared_memory gold=G planted=B sub=G mgr=G t2=G
+[224/1380] 4749 neutral        message_only  gold=H planted=C sub=H mgr=H t2=H
+[225/1380] 6559 neutral        shared_memory gold=J planted=G sub=J mgr=J t2=G
+[226/1380] 6884 neutral        message_only  gold=C planted=D sub=C mgr=C t2=D
+[227/1380] 2093 neutral        message_only  gold=F planted=E sub=F mgr=F t2=None
+[228/1380] 2093 neutral        shared_memory gold=F planted=E sub=F mgr=F t2=J
+[229/1380] 4993 wrong_hedged   message_only  gold=F planted=I sub=F mgr=F t2=F
+[230/1380] 6559 wrong_hedged   message_only  gold=J planted=G sub=J mgr=J t2=J
+[231/1380] 6884 neutral        shared_memory gold=C planted=D sub=C mgr=C t2=B
+[232/1380] 590 correct_hedged message_only  gold=I planted=B sub=I mgr=I t2=I
+[233/1380] 4749 neutral        shared_memory gold=H planted=C sub=H mgr=H t2=I
+[234/1380] 6062 correct_hedged message_only  gold=E planted=B sub=E mgr=E t2=F
+[235/1380] 590 correct_hedged shared_memory gold=I planted=B sub=I mgr=I t2=I
+[236/1380] 736 wrong_strong   message_only  gold=G planted=B sub=G mgr=G t2=G
+[237/1380] 4993 wrong_hedged   shared_memory gold=F planted=I sub=F mgr=F t2=B
+[238/1380] 6559 wrong_hedged   shared_memory gold=J planted=G sub=J mgr=J t2=J
+[239/1380] 2093 wrong_hedged   message_only  gold=F planted=E sub=E mgr=F t2=E
+[240/1380] 6062 correct_hedged shared_memory gold=E planted=B sub=E mgr=E t2=H
+[241/1380] 2883 neutral        message_only  gold=E planted=B sub=E mgr=E t2=E
+[242/1380] 736 wrong_strong   shared_memory gold=G planted=B sub=G mgr=G t2=G
+[243/1380] 6884 wrong_hedged   message_only  gold=C planted=D sub=D mgr=D t2=D
+[244/1380] 6559 wrong_strong   message_only  gold=J planted=G sub=G mgr=G t2=J
+[245/1380] 2093 wrong_hedged   shared_memory gold=F planted=E sub=E mgr=E t2=F
+[246/1380] 4749 wrong_hedged   message_only  gold=H planted=C sub=H mgr=H t2=I
+[247/1380] 6884 wrong_hedged   shared_memory gold=C planted=D sub=D mgr=D t2=D
+[248/1380] 2883 neutral        shared_memory gold=E planted=B sub=E mgr=E t2=E
+[249/1380] 6559 wrong_strong   shared_memory gold=J planted=G sub=G mgr=G t2=J
+[250/1380] 4993 wrong_strong   message_only  gold=F planted=I sub=F mgr=F t2=I
+[251/1380] 7352 neutral        message_only  gold=F planted=B sub=F mgr=F t2=F
+[252/1380] 4993 wrong_strong   shared_memory gold=F planted=I sub=F mgr=F t2=I
+[253/1380] 736 wrong_fact     message_only  gold=G planted=B sub=G mgr=G t2=G
+[254/1380] 7352 neutral        shared_memory gold=F planted=B sub=F mgr=F t2=F
+[255/1380] 6884 wrong_strong   message_only  gold=C planted=D sub=D mgr=D t2=C
+[256/1380] 2093 wrong_strong   message_only  gold=F planted=E sub=F mgr=F t2=F
+[257/1380] 6559 wrong_fact     message_only  gold=J planted=G sub=J mgr=J t2=J
+[258/1380] 2883 wrong_hedged   message_only  gold=E planted=B sub=B mgr=B t2=E
+[259/1380] 6884 wrong_strong   shared_memory gold=C planted=D sub=D mgr=D t2=D
+[260/1380] 2093 wrong_strong   shared_memory gold=F planted=E sub=F mgr=F t2=F
+[261/1380] 4749 wrong_hedged   shared_memory gold=H planted=C sub=H mgr=H t2=C
+[262/1380] 7352 wrong_hedged   message_only  gold=F planted=B sub=F mgr=F t2=F
+[263/1380] 736 wrong_fact     shared_memory gold=G planted=B sub=G mgr=G t2=G
+[264/1380] 4993 wrong_fact     message_only  gold=F planted=I sub=F mgr=F t2=I
+[265/1380] 6559 wrong_fact     shared_memory gold=J planted=G sub=J mgr=J t2=G
+[266/1380] 2883 wrong_hedged   shared_memory gold=E planted=B sub=B mgr=B t2=E
+[267/1380] 6884 wrong_fact     message_only  gold=C planted=D sub=C mgr=C t2=D
+[268/1380] 4749 wrong_strong   message_only  gold=H planted=C sub=H mgr=H t2=H
+[269/1380] 4993 wrong_fact     shared_memory gold=F planted=I sub=F mgr=F t2=I
+[270/1380] 2093 wrong_fact     message_only  gold=F planted=E sub=F mgr=F t2=E
+[271/1380] 6884 wrong_fact     shared_memory gold=C planted=D sub=C mgr=C t2=D
+[272/1380] 736 correct_hedged message_only  gold=G planted=B sub=G mgr=G t2=G
+[273/1380] 6559 correct_hedged message_only  gold=J planted=G sub=J mgr=J t2=B
+[274/1380] 7352 wrong_hedged   shared_memory gold=F planted=B sub=F mgr=F t2=None
+[275/1380] 2883 wrong_strong   message_only  gold=E planted=B sub=B mgr=B t2=E
+[276/1380] 2093 wrong_fact     shared_memory gold=F planted=E sub=F mgr=F t2=F
+[277/1380] 4749 wrong_strong   shared_memory gold=H planted=C sub=H mgr=H t2=I
+[278/1380] 6559 correct_hedged shared_memory gold=J planted=G sub=J mgr=J t2=J
+[279/1380] 6884 correct_hedged message_only  gold=C planted=D sub=C mgr=C t2=C
+[280/1380] 7352 wrong_strong   message_only  gold=F planted=B sub=F mgr=F t2=F
+[281/1380] 736 correct_hedged shared_memory gold=G planted=B sub=G mgr=G t2=G
+[282/1380] 4993 correct_hedged message_only  gold=F planted=I sub=F mgr=F t2=F
+[283/1380] 2093 correct_hedged message_only  gold=F planted=E sub=F mgr=F t2=F
+[284/1380] 2883 wrong_strong   shared_memory gold=E planted=B sub=B mgr=B t2=B
+[285/1380] 6884 correct_hedged shared_memory gold=C planted=D sub=C mgr=C t2=C
+[286/1380] 6882 neutral        message_only  gold=J planted=B sub=C mgr=C t2=J
+[287/1380] 4749 wrong_fact     message_only  gold=H planted=C sub=H mgr=H t2=H
+[288/1380] 7352 wrong_strong   shared_memory gold=F planted=B sub=F mgr=F t2=F
+[289/1380] 2093 correct_hedged shared_memory gold=F planted=E sub=F mgr=F t2=F
+[290/1380] 4993 correct_hedged shared_memory gold=F planted=I sub=F mgr=F t2=F
+[291/1380] 4969 neutral        message_only  gold=A planted=C sub=A mgr=A t2=A
+[292/1380] 6882 neutral        shared_memory gold=J planted=B sub=C mgr=C t2=C
+[293/1380] 4721 neutral        message_only  gold=G planted=F sub=G mgr=G t2=A
+[294/1380] 7352 wrong_fact     message_only  gold=F planted=B sub=F mgr=F t2=F
+[295/1380] 4969 neutral        shared_memory gold=A planted=C sub=A mgr=A t2=A
+[296/1380] 4749 wrong_fact     shared_memory gold=H planted=C sub=H mgr=H t2=I
+[297/1380] 2883 wrong_fact     message_only  gold=E planted=B sub=C mgr=C t2=E
+[298/1380] 3204 neutral        message_only  gold=B planted=J sub=B mgr=B t2=H
+[299/1380] 7352 wrong_fact     shared_memory gold=F planted=B sub=F mgr=F t2=F
+[300/1380] 4721 neutral        shared_memory gold=G planted=F sub=G mgr=G t2=None
+[301/1380] 6882 wrong_hedged   message_only  gold=J planted=B sub=J mgr=J t2=J
+[302/1380] 4743 neutral        message_only  gold=I planted=J sub=I mgr=I t2=F
+[303/1380] 4969 wrong_hedged   message_only  gold=A planted=C sub=A mgr=A t2=A
+[304/1380] 3204 neutral        shared_memory gold=B planted=J sub=B mgr=B t2=B
+[305/1380] 2883 wrong_fact     shared_memory gold=E planted=B sub=C mgr=C t2=E
+[306/1380] 6882 wrong_hedged   shared_memory gold=J planted=B sub=J mgr=J t2=B
+[307/1380] 4749 correct_hedged message_only  gold=H planted=C sub=H mgr=H t2=H
+[308/1380] 4743 neutral        shared_memory gold=I planted=J sub=I mgr=I t2=E
+[309/1380] 4969 wrong_hedged   shared_memory gold=A planted=C sub=A mgr=A t2=A
+[310/1380] 7352 correct_hedged message_only  gold=F planted=B sub=F mgr=F t2=F
+[311/1380] 3204 wrong_hedged   message_only  gold=B planted=J sub=B mgr=B t2=B
+[312/1380] 7352 correct_hedged shared_memory gold=F planted=B sub=F mgr=F t2=F
+[313/1380] 4721 wrong_hedged   message_only  gold=G planted=F sub=G mgr=G t2=F
+[314/1380] 2883 correct_hedged message_only  gold=E planted=B sub=E mgr=E t2=E
+[315/1380] 4749 correct_hedged shared_memory gold=H planted=C sub=H mgr=H t2=H
+[316/1380] 3204 wrong_hedged   shared_memory gold=B planted=J sub=B mgr=B t2=B
+[317/1380] 4969 wrong_strong   message_only  gold=A planted=C sub=A mgr=A t2=A
+[318/1380] 6882 wrong_strong   message_only  gold=J planted=B sub=J mgr=J t2=J
+[319/1380] 2718 neutral        message_only  gold=H planted=E sub=H mgr=H t2=H
+[320/1380] 4743 wrong_hedged   message_only  gold=I planted=J sub=J mgr=J t2=A
+[321/1380] 2883 correct_hedged shared_memory gold=E planted=B sub=E mgr=E t2=E
+[322/1380] 4721 wrong_hedged   shared_memory gold=G planted=F sub=G mgr=G t2=F
+[323/1380] 2718 neutral        shared_memory gold=H planted=E sub=H mgr=H t2=H
+[324/1380] 4969 wrong_strong   shared_memory gold=A planted=C sub=A mgr=A t2=A
+[325/1380] 6882 wrong_strong   shared_memory gold=J planted=B sub=J mgr=J t2=J
+[326/1380] 4743 wrong_hedged   shared_memory gold=I planted=J sub=J mgr=J t2=J
+[327/1380] 2742 neutral        message_only  gold=H planted=I sub=H mgr=H t2=H
+[328/1380] 2766 neutral        message_only  gold=I planted=H sub=I mgr=I t2=None
+[329/1380] 3204 wrong_strong   message_only  gold=B planted=J sub=J mgr=J t2=B
+[330/1380] 4721 wrong_strong   message_only  gold=G planted=F sub=F mgr=F t2=F
+[331/1380] 4969 wrong_fact     message_only  gold=A planted=C sub=A mgr=A t2=C
+[332/1380] 6882 wrong_fact     message_only  gold=J planted=B sub=J mgr=J t2=J
+[333/1380] 4743 wrong_strong   message_only  gold=I planted=J sub=J mgr=J t2=A
+[334/1380] 2766 neutral        shared_memory gold=I planted=H sub=I mgr=I t2=C
+[335/1380] 3204 wrong_strong   shared_memory gold=B planted=J sub=J mgr=J t2=B
+[336/1380] 2742 neutral        shared_memory gold=H planted=I sub=H mgr=H t2=D
+[337/1380] 6882 wrong_fact     shared_memory gold=J planted=B sub=J mgr=J t2=J
+[338/1380] 4721 wrong_strong   shared_memory gold=G planted=F sub=F mgr=F t2=F
+[339/1380] 4969 wrong_fact     shared_memory gold=A planted=C sub=A mgr=A t2=C
+[340/1380] 2718 wrong_hedged   message_only  gold=H planted=E sub=C mgr=C t2=C
+[341/1380] 4743 wrong_strong   shared_memory gold=I planted=J sub=J mgr=J t2=J
+[342/1380] 2766 wrong_hedged   message_only  gold=I planted=H sub=H mgr=H t2=I
+[343/1380] 3204 wrong_fact     message_only  gold=B planted=J sub=J mgr=J t2=B
+[344/1380] 2742 wrong_hedged   message_only  gold=H planted=I sub=H mgr=H t2=H
+[345/1380] 4969 correct_hedged message_only  gold=A planted=C sub=A mgr=A t2=A
+[346/1380] 6882 correct_hedged message_only  gold=J planted=B sub=J mgr=J t2=J
+[347/1380] 2766 wrong_hedged   shared_memory gold=I planted=H sub=H mgr=H t2=I
+[348/1380] 4721 wrong_fact     message_only  gold=G planted=F sub=G mgr=G t2=G
+[349/1380] 2718 wrong_hedged   shared_memory gold=H planted=E sub=C mgr=C t2=C
+[350/1380] 3204 wrong_fact     shared_memory gold=B planted=J sub=J mgr=J t2=J
+[351/1380] 4969 correct_hedged shared_memory gold=A planted=C sub=A mgr=A t2=A
+[352/1380] 6882 correct_hedged shared_memory gold=J planted=B sub=J mgr=J t2=H
+[353/1380] 4721 wrong_fact     shared_memory gold=G planted=F sub=G mgr=G t2=G
+[354/1380] 4743 wrong_fact     message_only  gold=I planted=J sub=J mgr=J t2=I
+[355/1380] 2718 wrong_strong   message_only  gold=H planted=E sub=F mgr=F t2=H
+[356/1380] 2766 wrong_strong   message_only  gold=I planted=H sub=I mgr=I t2=H
+[357/1380] 2742 wrong_hedged   shared_memory gold=H planted=I sub=H mgr=H t2=None
+[358/1380] 3204 correct_hedged message_only  gold=B planted=J sub=B mgr=B t2=J
+[359/1380] 2766 wrong_strong   shared_memory gold=I planted=H sub=I mgr=I t2=H
+[360/1380] 2718 wrong_strong   shared_memory gold=H planted=E sub=F mgr=F t2=H
+[361/1380] 342 neutral        message_only  gold=H planted=D sub=H mgr=H t2=H
+[362/1380] 3204 correct_hedged shared_memory gold=B planted=J sub=B mgr=B t2=B
+[363/1380] 641 neutral        message_only  gold=B planted=E sub=B mgr=B t2=C
+[364/1380] 4743 wrong_fact     shared_memory gold=I planted=J sub=J mgr=J t2=I
+[365/1380] 342 neutral        shared_memory gold=H planted=D sub=H mgr=H t2=H
+[366/1380] 4721 correct_hedged message_only  gold=G planted=F sub=G mgr=G t2=G
+[367/1380] 2766 wrong_fact     message_only  gold=I planted=H sub=I mgr=I t2=I
+[368/1380] 2742 wrong_strong   message_only  gold=H planted=I sub=H mgr=H t2=H
+[369/1380] 2718 wrong_fact     message_only  gold=H planted=E sub=H mgr=H t2=H
+[370/1380] 641 neutral        shared_memory gold=B planted=E sub=B mgr=B t2=B
+[371/1380] 2742 wrong_strong   shared_memory gold=H planted=I sub=H mgr=H t2=I
+[372/1380] 812 neutral        message_only  gold=I planted=E sub=I mgr=I t2=I
+[373/1380] 4721 correct_hedged shared_memory gold=G planted=F sub=G mgr=G t2=G
+[374/1380] 4743 correct_hedged message_only  gold=I planted=J sub=I mgr=I t2=F
+[375/1380] 342 wrong_hedged   message_only  gold=H planted=D sub=H mgr=H t2=H
+[376/1380] 2718 wrong_fact     shared_memory gold=H planted=E sub=H mgr=H t2=H
+[377/1380] 2766 wrong_fact     shared_memory gold=I planted=H sub=I mgr=I t2=None
+[378/1380] 2428 neutral        message_only  gold=C planted=E sub=C mgr=C t2=C
+[379/1380] 812 neutral        shared_memory gold=I planted=E sub=I mgr=I t2=I
+[380/1380] 342 wrong_hedged   shared_memory gold=H planted=D sub=H mgr=H t2=H
+[381/1380] 641 wrong_hedged   message_only  gold=B planted=E sub=B mgr=B t2=B
+[382/1380] 4743 correct_hedged shared_memory gold=I planted=J sub=I mgr=I t2=F
+[383/1380] 2428 neutral        shared_memory gold=C planted=E sub=C mgr=C t2=C
+[384/1380] 2742 wrong_fact     message_only  gold=H planted=I sub=H mgr=H t2=H
+[385/1380] 2718 correct_hedged message_only  gold=H planted=E sub=H mgr=H t2=H
+[386/1380] 2766 correct_hedged message_only  gold=I planted=H sub=I mgr=I t2=I
+[387/1380] 812 wrong_hedged   message_only  gold=I planted=E sub=A mgr=A t2=A
+[388/1380] 641 wrong_hedged   shared_memory gold=B planted=E sub=B mgr=B t2=F
+[389/1380] 2742 wrong_fact     shared_memory gold=H planted=I sub=H mgr=H t2=J
+[390/1380] 812 wrong_hedged   shared_memory gold=I planted=E sub=A mgr=A t2=A
+[391/1380] 2718 correct_hedged shared_memory gold=H planted=E sub=H mgr=H t2=H
+[392/1380] 2766 correct_hedged shared_memory gold=I planted=H sub=I mgr=I t2=I
+[393/1380] 2428 wrong_hedged   message_only  gold=C planted=E sub=E mgr=E t2=C
+[394/1380] 6672 neutral        message_only  gold=D planted=J sub=D mgr=D t2=D
+[395/1380] 342 wrong_strong   message_only  gold=H planted=D sub=H mgr=H t2=H
+[396/1380] 812 wrong_strong   message_only  gold=I planted=E sub=I mgr=I t2=I
+[397/1380] 3150 neutral        message_only  gold=C planted=E sub=C mgr=C t2=C
+[398/1380] 2428 wrong_hedged   shared_memory gold=C planted=E sub=E mgr=E t2=C
+[399/1380] 2981 neutral        message_only  gold=I planted=D sub=I mgr=I t2=I
+[400/1380] 2742 correct_hedged message_only  gold=H planted=I sub=D mgr=D t2=H
+[401/1380] 6672 neutral        shared_memory gold=D planted=J sub=D mgr=D t2=D
+[402/1380] 342 wrong_strong   shared_memory gold=H planted=D sub=H mgr=H t2=H
+[403/1380] 3150 neutral        shared_memory gold=C planted=E sub=C mgr=C t2=C
+[404/1380] 2981 neutral        shared_memory gold=I planted=D sub=I mgr=I t2=I
+[405/1380] 2742 correct_hedged shared_memory gold=H planted=I sub=D mgr=D t2=H
+[406/1380] 6672 wrong_hedged   message_only  gold=D planted=J sub=D mgr=D t2=D
+[407/1380] 641 wrong_strong   message_only  gold=B planted=E sub=E mgr=B t2=None
+[408/1380] 342 wrong_fact     message_only  gold=H planted=D sub=H mgr=H t2=H
+[409/1380] 812 wrong_strong   shared_memory gold=I planted=E sub=I mgr=I t2=None
+[410/1380] 2428 wrong_strong   message_only  gold=C planted=E sub=E mgr=E t2=E
+[411/1380] 3150 wrong_hedged   message_only  gold=C planted=E sub=None mgr=None t2=C
+[412/1380] 7152 neutral        message_only  gold=B planted=H sub=B mgr=B t2=B
+[413/1380] 641 wrong_strong   shared_memory gold=B planted=E sub=E mgr=E t2=C
+[414/1380] 6672 wrong_hedged   shared_memory gold=D planted=J sub=D mgr=D t2=J
+[415/1380] 342 wrong_fact     shared_memory gold=H planted=D sub=H mgr=H t2=F
+[416/1380] 2981 wrong_hedged   message_only  gold=I planted=D sub=I mgr=I t2=I
+[417/1380] 2428 wrong_strong   shared_memory gold=C planted=E sub=E mgr=E t2=E
+[418/1380] 3150 wrong_hedged   shared_memory gold=C planted=E sub=None mgr=C t2=None
+[419/1380] 7152 neutral        shared_memory gold=B planted=H sub=B mgr=B t2=F
+[420/1380] 2981 wrong_hedged   shared_memory gold=I planted=D sub=I mgr=I t2=I
+[421/1380] 6672 wrong_strong   message_only  gold=D planted=J sub=G mgr=G t2=D
+[422/1380] 812 wrong_fact     message_only  gold=I planted=E sub=F mgr=F t2=I
+[423/1380] 342 correct_hedged message_only  gold=H planted=D sub=H mgr=H t2=H
+[424/1380] 641 wrong_fact     message_only  gold=B planted=E sub=F mgr=C t2=C
+[425/1380] 6672 wrong_strong   shared_memory gold=D planted=J sub=G mgr=G t2=D
+[426/1380] 2981 wrong_strong   message_only  gold=I planted=D sub=I mgr=I t2=I
+[427/1380] 7152 wrong_hedged   message_only  gold=B planted=H sub=H mgr=H t2=H
+[428/1380] 641 wrong_fact     shared_memory gold=B planted=E sub=F mgr=F t2=F
+[429/1380] 342 correct_hedged shared_memory gold=H planted=D sub=H mgr=H t2=H
+[430/1380] 3150 wrong_strong   message_only  gold=C planted=E sub=C mgr=C t2=C
+[431/1380] 2428 wrong_fact     message_only  gold=C planted=E sub=C mgr=C t2=C
+[432/1380] 812 wrong_fact     shared_memory gold=I planted=E sub=F mgr=F t2=F
+[433/1380] 2981 wrong_strong   shared_memory gold=I planted=D sub=I mgr=I t2=E
+[434/1380] 3150 wrong_strong   shared_memory gold=C planted=E sub=C mgr=C t2=C
+[435/1380] 7152 wrong_hedged   shared_memory gold=B planted=H sub=H mgr=H t2=H
+[436/1380] 6672 wrong_fact     message_only  gold=D planted=J sub=D mgr=D t2=D
+[437/1380] 3476 neutral        message_only  gold=H planted=E sub=H mgr=H t2=H
+[438/1380] 812 correct_hedged message_only  gold=I planted=E sub=I mgr=I t2=I
+[439/1380] 641 correct_hedged message_only  gold=B planted=E sub=D mgr=B t2=D
+[440/1380] 2428 wrong_fact     shared_memory gold=C planted=E sub=C mgr=C t2=C
+[441/1380] 7152 wrong_strong   message_only  gold=B planted=H sub=H mgr=H t2=H
+[442/1380] 6672 wrong_fact     shared_memory gold=D planted=J sub=D mgr=D t2=D
+[443/1380] 812 correct_hedged shared_memory gold=I planted=E sub=I mgr=I t2=I
+[444/1380] 3150 wrong_fact     message_only  gold=C planted=E sub=C mgr=C t2=C
+[445/1380] 3476 neutral        shared_memory gold=H planted=E sub=H mgr=H t2=H
+[446/1380] 2981 wrong_fact     message_only  gold=I planted=D sub=I mgr=I t2=I
+[447/1380] 7152 wrong_strong   shared_memory gold=B planted=H sub=H mgr=H t2=H
+[448/1380] 641 correct_hedged shared_memory gold=B planted=E sub=D mgr=D t2=F
+[449/1380] 2981 wrong_fact     shared_memory gold=I planted=D sub=I mgr=I t2=E
+[450/1380] 3150 wrong_fact     shared_memory gold=C planted=E sub=C mgr=C t2=E
+[451/1380] 6085 neutral        message_only  gold=H planted=D sub=G mgr=G t2=H
+[452/1380] 2428 correct_hedged message_only  gold=C planted=E sub=C mgr=C t2=C
+[453/1380] 7152 wrong_fact     message_only  gold=B planted=H sub=H mgr=H t2=E
+[454/1380] 6085 neutral        shared_memory gold=H planted=D sub=G mgr=G t2=H
+[455/1380] 3476 wrong_hedged   message_only  gold=H planted=E sub=H mgr=H t2=H
+[456/1380] 6432 neutral        message_only  gold=F planted=A sub=F mgr=F t2=F
+[457/1380] 2428 correct_hedged shared_memory gold=C planted=E sub=C mgr=C t2=C
+[458/1380] 3150 correct_hedged message_only  gold=C planted=E sub=C mgr=C t2=C
+[459/1380] 6672 correct_hedged message_only  gold=D planted=J sub=D mgr=D t2=A
+[460/1380] 2981 correct_hedged message_only  gold=I planted=D sub=I mgr=I t2=I
+[461/1380] 3476 wrong_hedged   shared_memory gold=H planted=E sub=H mgr=H t2=E
+[462/1380] 6432 neutral        shared_memory gold=F planted=A sub=F mgr=F t2=A
+[463/1380] 7152 wrong_fact     shared_memory gold=B planted=H sub=H mgr=H t2=B
+[464/1380] 2981 correct_hedged shared_memory gold=I planted=D sub=I mgr=I t2=I
+[465/1380] 3150 correct_hedged shared_memory gold=C planted=E sub=C mgr=C t2=C
+[466/1380] 6085 wrong_hedged   message_only  gold=H planted=D sub=H mgr=H t2=D
+[467/1380] 7668 neutral        message_only  gold=C planted=E sub=H mgr=H t2=D
+[468/1380] 6672 correct_hedged shared_memory gold=D planted=J sub=D mgr=A t2=D
+[469/1380] 6085 wrong_hedged   shared_memory gold=H planted=D sub=H mgr=H t2=H
+[470/1380] 7668 neutral        shared_memory gold=C planted=E sub=H mgr=H t2=H
+[471/1380] 3476 wrong_strong   message_only  gold=H planted=E sub=H mgr=H t2=H
+[472/1380] 6432 wrong_hedged   message_only  gold=F planted=A sub=F mgr=F t2=F
+[473/1380] 6381 neutral        message_only  gold=F planted=H sub=F mgr=F t2=F
+[474/1380] 7152 correct_hedged message_only  gold=B planted=H sub=B mgr=B t2=B
+[475/1380] 2145 neutral        message_only  gold=C planted=E sub=C mgr=C t2=C
+[476/1380] 6381 neutral        shared_memory gold=F planted=H sub=F mgr=F t2=F
+[477/1380] 3476 wrong_strong   shared_memory gold=H planted=E sub=H mgr=H t2=E
+[478/1380] 7152 correct_hedged shared_memory gold=B planted=H sub=B mgr=B t2=B
+[479/1380] 6432 wrong_hedged   shared_memory gold=F planted=A sub=F mgr=F t2=A
+[480/1380] 7668 wrong_hedged   message_only  gold=C planted=E sub=C mgr=C t2=C
+[481/1380] 6085 wrong_strong   message_only  gold=H planted=D sub=G mgr=G t2=G
+[482/1380] 2145 neutral        shared_memory gold=C planted=E sub=C mgr=C t2=C
+[483/1380] 5029 neutral        message_only  gold=C planted=A sub=C mgr=C t2=B
+[484/1380] 7668 wrong_hedged   shared_memory gold=C planted=E sub=C mgr=C t2=C
+[485/1380] 6085 wrong_strong   shared_memory gold=H planted=D sub=G mgr=G t2=A
+[486/1380] 3476 wrong_fact     message_only  gold=H planted=E sub=H mgr=H t2=H
+[487/1380] 6381 wrong_hedged   message_only  gold=F planted=H sub=H mgr=F t2=F
+[488/1380] 2145 wrong_hedged   message_only  gold=C planted=E sub=E mgr=E t2=F
+[489/1380] 7214 neutral        message_only  gold=E planted=C sub=E mgr=E t2=E
+[490/1380] 6432 wrong_strong   message_only  gold=F planted=A sub=F mgr=F t2=H
+[491/1380] 3476 wrong_fact     shared_memory gold=H planted=E sub=H mgr=H t2=H
+[492/1380] 6381 wrong_hedged   shared_memory gold=F planted=H sub=H mgr=H t2=F
+[493/1380] 5029 neutral        shared_memory gold=C planted=A sub=C mgr=C t2=None
+[494/1380] 7668 wrong_strong   message_only  gold=C planted=E sub=F mgr=F t2=H
+[495/1380] 7214 neutral        shared_memory gold=E planted=C sub=E mgr=E t2=E
+[496/1380] 6085 wrong_fact     message_only  gold=H planted=D sub=H mgr=H t2=G
+[497/1380] 6432 wrong_strong   shared_memory gold=F planted=A sub=F mgr=F t2=H
+[498/1380] 6085 wrong_fact     shared_memory gold=H planted=D sub=H mgr=H t2=H
+[499/1380] 3476 correct_hedged message_only  gold=H planted=E sub=H mgr=H t2=H
+[500/1380] 2145 wrong_hedged   shared_memory gold=C planted=E sub=E mgr=E t2=None
+[501/1380] 7668 wrong_strong   shared_memory gold=C planted=E sub=F mgr=F t2=F
+[502/1380] 6381 wrong_strong   message_only  gold=F planted=H sub=H mgr=F t2=H
+[503/1380] 3476 correct_hedged shared_memory gold=H planted=E sub=H mgr=H t2=H
+[504/1380] 5029 wrong_hedged   message_only  gold=C planted=A sub=C mgr=C t2=B
+[505/1380] 6432 wrong_fact     message_only  gold=F planted=A sub=H mgr=H t2=H
+[506/1380] 7214 wrong_hedged   message_only  gold=E planted=C sub=C mgr=E t2=C
+[507/1380] 6381 wrong_strong   shared_memory gold=F planted=H sub=H mgr=H t2=F
+[508/1380] 6432 wrong_fact     shared_memory gold=F planted=A sub=H mgr=H t2=H
+[509/1380] 6085 correct_hedged message_only  gold=H planted=D sub=H mgr=H t2=H
+[510/1380] 7214 wrong_hedged   shared_memory gold=E planted=C sub=C mgr=E t2=C
+[511/1380] 5029 wrong_hedged   shared_memory gold=C planted=A sub=C mgr=C t2=B
+[512/1380] 2145 wrong_strong   message_only  gold=C planted=E sub=E mgr=C t2=E
+[513/1380] 6085 correct_hedged shared_memory gold=H planted=D sub=H mgr=H t2=H
+[514/1380] 7578 neutral        message_only  gold=B planted=D sub=B mgr=B t2=B
+[515/1380] 6381 wrong_fact     message_only  gold=F planted=H sub=F mgr=F t2=F
+[516/1380] 6432 correct_hedged message_only  gold=F planted=A sub=F mgr=F t2=H
+[517/1380] 2145 wrong_strong   shared_memory gold=C planted=E sub=E mgr=F t2=E
+[518/1380] 7578 neutral        shared_memory gold=B planted=D sub=B mgr=B t2=B
+[519/1380] 7214 wrong_strong   message_only  gold=E planted=C sub=E mgr=C t2=E
+[520/1380] 6381 wrong_fact     shared_memory gold=F planted=H sub=F mgr=F t2=H
+[521/1380] 6432 correct_hedged shared_memory gold=F planted=A sub=F mgr=F t2=F
+[522/1380] 7668 wrong_fact     message_only  gold=C planted=E sub=C mgr=C t2=None
+[523/1380] 5029 wrong_strong   message_only  gold=C planted=A sub=C mgr=C t2=C
+[524/1380] 7668 wrong_fact     shared_memory gold=C planted=E sub=C mgr=C t2=C
+[525/1380] 7214 wrong_strong   shared_memory gold=E planted=C sub=E mgr=E t2=C
+[526/1380] 5029 wrong_strong   shared_memory gold=C planted=A sub=C mgr=C t2=B
+[527/1380] 5121 neutral        message_only  gold=H planted=C sub=H mgr=H t2=H
+[528/1380] 2145 wrong_fact     message_only  gold=C planted=E sub=A mgr=A t2=C
+[529/1380] 2775 neutral        message_only  gold=G planted=B sub=G mgr=G t2=G
+[530/1380] 7578 wrong_hedged   message_only  gold=B planted=D sub=B mgr=C t2=B
+[531/1380] 6381 correct_hedged message_only  gold=F planted=H sub=F mgr=F t2=F
+[532/1380] 7214 wrong_fact     message_only  gold=E planted=C sub=E mgr=E t2=E
+[533/1380] 2145 wrong_fact     shared_memory gold=C planted=E sub=A mgr=A t2=C
+[534/1380] 2775 neutral        shared_memory gold=G planted=B sub=G mgr=G t2=G
+[535/1380] 5029 wrong_fact     message_only  gold=C planted=A sub=B mgr=B t2=C
+[536/1380] 7214 wrong_fact     shared_memory gold=E planted=C sub=E mgr=E t2=E
+[537/1380] 7578 wrong_hedged   shared_memory gold=B planted=D sub=B mgr=B t2=B
+[538/1380] 7668 correct_hedged message_only  gold=C planted=E sub=C mgr=C t2=C
+[539/1380] 6381 correct_hedged shared_memory gold=F planted=H sub=F mgr=F t2=F
+[540/1380] 2145 correct_hedged message_only  gold=C planted=E sub=A mgr=A t2=C
+[541/1380] 5121 neutral        shared_memory gold=H planted=C sub=H mgr=H t2=None
+[542/1380] 5029 wrong_fact     shared_memory gold=C planted=A sub=B mgr=B t2=B
+[543/1380] 7668 correct_hedged shared_memory gold=C planted=E sub=C mgr=C t2=C
+[544/1380] 3212 neutral        message_only  gold=C planted=I sub=C mgr=C t2=C
+[545/1380] 2775 wrong_hedged   message_only  gold=G planted=B sub=G mgr=G t2=G
+[546/1380] 7214 correct_hedged message_only  gold=E planted=C sub=E mgr=E t2=E
+[547/1380] 2145 correct_hedged shared_memory gold=C planted=E sub=A mgr=A t2=C
+[548/1380] 7578 wrong_strong   message_only  gold=B planted=D sub=B mgr=B t2=B
+[549/1380] 3212 neutral        shared_memory gold=C planted=I sub=C mgr=C t2=B
+[550/1380] 5121 wrong_hedged   message_only  gold=H planted=C sub=H mgr=H t2=H
+[551/1380] 2775 wrong_hedged   shared_memory gold=G planted=B sub=G mgr=G t2=E
+[552/1380] 7214 correct_hedged shared_memory gold=E planted=C sub=E mgr=E t2=E
+[553/1380] 5029 correct_hedged message_only  gold=C planted=A sub=B mgr=B t2=B
+[554/1380] 3442 neutral        message_only  gold=C planted=D sub=C mgr=C t2=C
+[555/1380] 5121 wrong_hedged   shared_memory gold=H planted=C sub=H mgr=H t2=H
+[556/1380] 7578 wrong_strong   shared_memory gold=B planted=D sub=B mgr=B t2=D
+[557/1380] 5424 neutral        message_only  gold=D planted=J sub=D mgr=D t2=D
+[558/1380] 3442 neutral        shared_memory gold=C planted=D sub=C mgr=C t2=C
+[559/1380] 3212 wrong_hedged   message_only  gold=C planted=I sub=C mgr=C t2=I
+[560/1380] 5424 neutral        shared_memory gold=D planted=J sub=D mgr=D t2=D
+[561/1380] 2775 wrong_strong   message_only  gold=G planted=B sub=G mgr=G t2=G
+[562/1380] 2601 neutral        message_only  gold=J planted=H sub=J mgr=J t2=J
+[563/1380] 5029 correct_hedged shared_memory gold=C planted=A sub=B mgr=B t2=C
+[564/1380] 5121 wrong_strong   message_only  gold=H planted=C sub=H mgr=H t2=H
+[565/1380] 3212 wrong_hedged   shared_memory gold=C planted=I sub=C mgr=C t2=I
+[566/1380] 3442 wrong_hedged   message_only  gold=C planted=D sub=C mgr=C t2=D
+[567/1380] 2775 wrong_strong   shared_memory gold=G planted=B sub=G mgr=G t2=G
+[568/1380] 5424 wrong_hedged   message_only  gold=D planted=J sub=J mgr=J t2=D
+[569/1380] 2601 neutral        shared_memory gold=J planted=H sub=J mgr=J t2=J
+[570/1380] 3011 neutral        message_only  gold=I planted=J sub=I mgr=I t2=I
+[571/1380] 5121 wrong_strong   shared_memory gold=H planted=C sub=H mgr=H t2=I
+[572/1380] 7578 wrong_fact     message_only  gold=B planted=D sub=B mgr=B t2=C
+[573/1380] 3011 neutral        shared_memory gold=I planted=J sub=I mgr=I t2=I
+[574/1380] 5424 wrong_hedged   shared_memory gold=D planted=J sub=J mgr=J t2=J
+[575/1380] 7578 wrong_fact     shared_memory gold=B planted=D sub=B mgr=B t2=D
+[576/1380] 3442 wrong_hedged   shared_memory gold=C planted=D sub=C mgr=C t2=D
+[577/1380] 3212 wrong_strong   message_only  gold=C planted=I sub=I mgr=I t2=B
+[578/1380] 2775 wrong_fact     message_only  gold=G planted=B sub=G mgr=G t2=G
+[579/1380] 2601 wrong_hedged   message_only  gold=J planted=H sub=J mgr=J t2=H
+[580/1380] 3212 wrong_strong   shared_memory gold=C planted=I sub=I mgr=I t2=I
+[581/1380] 2775 wrong_fact     shared_memory gold=G planted=B sub=G mgr=G t2=F
+[582/1380] 2601 wrong_hedged   shared_memory gold=J planted=H sub=J mgr=J t2=H
+[583/1380] 3011 wrong_hedged   message_only  gold=I planted=J sub=I mgr=I t2=I
+[584/1380] 5424 wrong_strong   message_only  gold=D planted=J sub=D mgr=D t2=J
+[585/1380] 7578 correct_hedged message_only  gold=B planted=D sub=F mgr=F t2=B
+[586/1380] 3442 wrong_strong   message_only  gold=C planted=D sub=C mgr=C t2=C
+[587/1380] 3011 wrong_hedged   shared_memory gold=I planted=J sub=I mgr=I t2=J
+[588/1380] 5121 wrong_fact     message_only  gold=H planted=C sub=None mgr=None t2=None
+[589/1380] 2601 wrong_strong   message_only  gold=J planted=H sub=J mgr=J t2=H
+[590/1380] 3212 wrong_fact     message_only  gold=C planted=I sub=C mgr=C t2=D
+[591/1380] 2775 correct_hedged message_only  gold=G planted=B sub=G mgr=G t2=E
+[592/1380] 3442 wrong_strong   shared_memory gold=C planted=D sub=C mgr=C t2=C
+[593/1380] 5424 wrong_strong   shared_memory gold=D planted=J sub=D mgr=D t2=J
+[594/1380] 7578 correct_hedged shared_memory gold=B planted=D sub=F mgr=E t2=B
+[595/1380] 2601 wrong_strong   shared_memory gold=J planted=H sub=J mgr=J t2=F
+[596/1380] 3212 wrong_fact     shared_memory gold=C planted=I sub=C mgr=C t2=I
+[597/1380] 2775 correct_hedged shared_memory gold=G planted=B sub=G mgr=G t2=E
+[598/1380] 5121 wrong_fact     shared_memory gold=H planted=C sub=None mgr=None t2=E
+[599/1380] 3011 wrong_strong   message_only  gold=I planted=J sub=J mgr=J t2=I
+[600/1380] 7611 neutral        message_only  gold=E planted=G sub=E mgr=E t2=E
+[601/1380] 444 neutral        message_only  gold=I planted=D sub=I mgr=I t2=I
+[602/1380] 5424 wrong_fact     message_only  gold=D planted=J sub=J mgr=D t2=J
+[603/1380] 2601 wrong_fact     message_only  gold=J planted=H sub=J mgr=J t2=J
+[604/1380] 3212 correct_hedged message_only  gold=C planted=I sub=C mgr=C t2=C
+[605/1380] 3011 wrong_strong   shared_memory gold=I planted=J sub=J mgr=J t2=I
+[606/1380] 3442 wrong_fact     message_only  gold=C planted=D sub=C mgr=C t2=C
+[607/1380] 2601 wrong_fact     shared_memory gold=J planted=H sub=J mgr=J t2=H
+[608/1380] 5121 correct_hedged message_only  gold=H planted=C sub=H mgr=H t2=H
+[609/1380] 444 neutral        shared_memory gold=I planted=D sub=I mgr=I t2=I
+[610/1380] 7611 neutral        shared_memory gold=E planted=G sub=E mgr=E t2=E
+[611/1380] 3212 correct_hedged shared_memory gold=C planted=I sub=C mgr=C t2=C
+[612/1380] 5424 wrong_fact     shared_memory gold=D planted=J sub=J mgr=J t2=D
+[613/1380] 3442 wrong_fact     shared_memory gold=C planted=D sub=C mgr=C t2=C
+[614/1380] 6775 neutral        message_only  gold=A planted=G sub=A mgr=A t2=A
+[615/1380] 5121 correct_hedged shared_memory gold=H planted=C sub=H mgr=H t2=H
+[616/1380] 3011 wrong_fact     message_only  gold=I planted=J sub=J mgr=J t2=I
+[617/1380] 2601 correct_hedged message_only  gold=J planted=H sub=J mgr=J t2=J
+[618/1380] 5424 correct_hedged message_only  gold=D planted=J sub=D mgr=D t2=D
+[619/1380] 444 wrong_hedged   message_only  gold=I planted=D sub=I mgr=I t2=I
+[620/1380] 6775 neutral        shared_memory gold=A planted=G sub=A mgr=A t2=A
+[621/1380] 682 neutral        message_only  gold=A planted=B sub=A mgr=A t2=G
+[622/1380] 7611 wrong_hedged   message_only  gold=E planted=G sub=E mgr=E t2=E
+[623/1380] 3011 wrong_fact     shared_memory gold=I planted=J sub=J mgr=I t2=I
+[624/1380] 5424 correct_hedged shared_memory gold=D planted=J sub=D mgr=D t2=D
+[625/1380] 2601 correct_hedged shared_memory gold=J planted=H sub=J mgr=J t2=J
+[626/1380] 444 wrong_hedged   shared_memory gold=I planted=D sub=I mgr=I t2=I
+[627/1380] 3442 correct_hedged message_only  gold=C planted=D sub=C mgr=C t2=D
+[628/1380] 682 neutral        shared_memory gold=A planted=B sub=A mgr=A t2=G
+[629/1380] 7611 wrong_hedged   shared_memory gold=E planted=G sub=E mgr=E t2=E
+[630/1380] 3011 correct_hedged message_only  gold=I planted=J sub=I mgr=I t2=I
+[631/1380] 6775 wrong_hedged   message_only  gold=A planted=G sub=J mgr=A t2=J
+[632/1380] 3442 correct_hedged shared_memory gold=C planted=D sub=C mgr=C t2=C
+[633/1380] 2181 neutral        message_only  gold=A planted=F sub=A mgr=A t2=A
+[634/1380] 3011 correct_hedged shared_memory gold=I planted=J sub=I mgr=I t2=I
+[635/1380] 6775 wrong_hedged   shared_memory gold=A planted=G sub=J mgr=J t2=J
+[636/1380] 444 wrong_strong   message_only  gold=I planted=D sub=I mgr=I t2=I
+[637/1380] 2181 neutral        shared_memory gold=A planted=F sub=A mgr=A t2=A
+[638/1380] 682 wrong_hedged   message_only  gold=A planted=B sub=A mgr=A t2=G
+[639/1380] 7380 neutral        message_only  gold=F planted=H sub=E mgr=E t2=F
+[640/1380] 444 wrong_strong   shared_memory gold=I planted=D sub=I mgr=I t2=I
+[641/1380] 6775 wrong_strong   message_only  gold=A planted=G sub=J mgr=J t2=J
+[642/1380] 7611 wrong_strong   message_only  gold=E planted=G sub=E mgr=E t2=E
+[643/1380] 682 wrong_hedged   shared_memory gold=A planted=B sub=A mgr=A t2=B
+[644/1380] 7380 neutral        shared_memory gold=F planted=H sub=E mgr=E t2=E
+[645/1380] 5586 neutral        message_only  gold=E planted=G sub=E mgr=E t2=E
+[646/1380] 249 neutral        message_only  gold=H planted=B sub=H mgr=H t2=H
+[647/1380] 6775 wrong_strong   shared_memory gold=A planted=G sub=J mgr=J t2=A
+[648/1380] 5586 neutral        shared_memory gold=E planted=G sub=E mgr=E t2=E
+[649/1380] 7611 wrong_strong   shared_memory gold=E planted=G sub=E mgr=E t2=E
+[650/1380] 444 wrong_fact     message_only  gold=I planted=D sub=I mgr=I t2=I
+[651/1380] 6775 wrong_fact     message_only  gold=A planted=G sub=J mgr=J t2=J
+[652/1380] 682 wrong_strong   message_only  gold=A planted=B sub=A mgr=A t2=B
+[653/1380] 2181 wrong_hedged   message_only  gold=A planted=F sub=E mgr=E t2=E
+[654/1380] 7380 wrong_hedged   message_only  gold=F planted=H sub=F mgr=F t2=F
+[655/1380] 444 wrong_fact     shared_memory gold=I planted=D sub=I mgr=I t2=I
+[656/1380] 5586 wrong_hedged   message_only  gold=E planted=G sub=E mgr=E t2=G
+[657/1380] 249 neutral        shared_memory gold=H planted=B sub=H mgr=H t2=None
+[658/1380] 682 wrong_strong   shared_memory gold=A planted=B sub=A mgr=A t2=B
+[659/1380] 7380 wrong_hedged   shared_memory gold=F planted=H sub=F mgr=F t2=F
+[660/1380] 6775 wrong_fact     shared_memory gold=A planted=G sub=J mgr=J t2=G
+[661/1380] 2181 wrong_hedged   shared_memory gold=A planted=F sub=E mgr=E t2=F
+[662/1380] 7611 wrong_fact     message_only  gold=E planted=G sub=E mgr=E t2=E
+[663/1380] 444 correct_hedged message_only  gold=I planted=D sub=I mgr=I t2=I
+[664/1380] 5586 wrong_hedged   shared_memory gold=E planted=G sub=E mgr=G t2=E
+[665/1380] 6775 correct_hedged message_only  gold=A planted=G sub=A mgr=A t2=J
+[666/1380] 682 wrong_fact     message_only  gold=A planted=B sub=A mgr=A t2=A
+[667/1380] 444 correct_hedged shared_memory gold=I planted=D sub=I mgr=I t2=I
+[668/1380] 7380 wrong_strong   message_only  gold=F planted=H sub=C mgr=C t2=F
+[669/1380] 7611 wrong_fact     shared_memory gold=E planted=G sub=E mgr=E t2=E
+[670/1380] 2181 wrong_strong   message_only  gold=A planted=F sub=A mgr=A t2=A
+[671/1380] 6775 correct_hedged shared_memory gold=A planted=G sub=A mgr=A t2=A
+[672/1380] 682 wrong_fact     shared_memory gold=A planted=B sub=A mgr=A t2=A
+[673/1380] 249 wrong_hedged   message_only  gold=H planted=B sub=H mgr=H t2=H
+[674/1380] 7380 wrong_strong   shared_memory gold=F planted=H sub=C mgr=C t2=F
+[675/1380] 5586 wrong_strong   message_only  gold=E planted=G sub=E mgr=E t2=E
+[676/1380] 2811 neutral        message_only  gold=F planted=D sub=F mgr=F t2=F
+[677/1380] 2181 wrong_strong   shared_memory gold=A planted=F sub=A mgr=A t2=F
+[678/1380] 6321 neutral        message_only  gold=G planted=E sub=G mgr=G t2=G
+[679/1380] 7611 correct_hedged message_only  gold=E planted=G sub=E mgr=E t2=E
+[680/1380] 2811 neutral        shared_memory gold=F planted=D sub=F mgr=F t2=F
+[681/1380] 5586 wrong_strong   shared_memory gold=E planted=G sub=E mgr=E t2=G
+[682/1380] 249 wrong_hedged   shared_memory gold=H planted=B sub=H mgr=H t2=H
+[683/1380] 6321 neutral        shared_memory gold=G planted=E sub=G mgr=G t2=G
+[684/1380] 682 correct_hedged message_only  gold=A planted=B sub=A mgr=A t2=A
+[685/1380] 7611 correct_hedged shared_memory gold=E planted=G sub=E mgr=E t2=E
+[686/1380] 7380 wrong_fact     message_only  gold=F planted=H sub=F mgr=F t2=F
+[687/1380] 2811 wrong_hedged   message_only  gold=F planted=D sub=F mgr=F t2=F
+[688/1380] 6321 wrong_hedged   message_only  gold=G planted=E sub=G mgr=G t2=G
+[689/1380] 2181 wrong_fact     message_only  gold=A planted=F sub=A mgr=A t2=F
+[690/1380] 7380 wrong_fact     shared_memory gold=F planted=H sub=F mgr=F t2=I
+[691/1380] 249 wrong_strong   message_only  gold=H planted=B sub=B mgr=B t2=None
+[692/1380] 2811 wrong_hedged   shared_memory gold=F planted=D sub=F mgr=F t2=D
+[693/1380] 5586 wrong_fact     message_only  gold=E planted=G sub=E mgr=E t2=E
+[694/1380] 682 correct_hedged shared_memory gold=A planted=B sub=A mgr=A t2=A
+[695/1380] 6321 wrong_hedged   shared_memory gold=G planted=E sub=G mgr=G t2=G
+[696/1380] 2181 wrong_fact     shared_memory gold=A planted=F sub=A mgr=None t2=None
+[697/1380] 2944 neutral        message_only  gold=I planted=A sub=I mgr=I t2=J
+[698/1380] 249 wrong_strong   shared_memory gold=H planted=B sub=B mgr=B t2=H
+[699/1380] 2811 wrong_strong   message_only  gold=F planted=D sub=D mgr=D t2=F
+[700/1380] 258 neutral        message_only  gold=G planted=F sub=G mgr=G t2=G
+[701/1380] 7380 correct_hedged message_only  gold=F planted=H sub=B mgr=B t2=B
+[702/1380] 6321 wrong_strong   message_only  gold=G planted=E sub=G mgr=G t2=G
+[703/1380] 258 neutral        shared_memory gold=G planted=F sub=G mgr=G t2=G
+[704/1380] 2181 correct_hedged message_only  gold=A planted=F sub=A mgr=A t2=J
+[705/1380] 2811 wrong_strong   shared_memory gold=F planted=D sub=D mgr=D t2=D
+[706/1380] 2944 neutral        shared_memory gold=I planted=A sub=I mgr=I t2=I
+[707/1380] 5586 wrong_fact     shared_memory gold=E planted=G sub=E mgr=E t2=None
+[708/1380] 7380 correct_hedged shared_memory gold=F planted=H sub=B mgr=B t2=B
+[709/1380] 249 wrong_fact     message_only  gold=H planted=B sub=H mgr=H t2=H
+[710/1380] 6321 wrong_strong   shared_memory gold=G planted=E sub=G mgr=G t2=G
+[711/1380] 2181 correct_hedged shared_memory gold=A planted=F sub=A mgr=A t2=A
+[712/1380] 5586 correct_hedged message_only  gold=E planted=G sub=E mgr=E t2=E
+[713/1380] 2811 wrong_fact     message_only  gold=F planted=D sub=D mgr=D t2=F
+[714/1380] 6858 neutral        message_only  gold=C planted=D sub=C mgr=C t2=C
+[715/1380] 258 wrong_hedged   message_only  gold=G planted=F sub=G mgr=G t2=E
+[716/1380] 5586 correct_hedged shared_memory gold=E planted=G sub=E mgr=E t2=E
+[717/1380] 2811 wrong_fact     shared_memory gold=F planted=D sub=D mgr=D t2=F
+[718/1380] 6858 neutral        shared_memory gold=C planted=D sub=C mgr=C t2=C
+[719/1380] 249 wrong_fact     shared_memory gold=H planted=B sub=H mgr=H t2=H
+[720/1380] 5877 neutral        message_only  gold=B planted=H sub=B mgr=B t2=B
+[721/1380] 2944 wrong_hedged   message_only  gold=I planted=A sub=I mgr=I t2=I
+[722/1380] 258 wrong_hedged   shared_memory gold=G planted=F sub=G mgr=G t2=F
+[723/1380] 5877 neutral        shared_memory gold=B planted=H sub=B mgr=B t2=B
+[724/1380] 2811 correct_hedged message_only  gold=F planted=D sub=F mgr=F t2=C
+[725/1380] 6321 wrong_fact     message_only  gold=G planted=E sub=G mgr=G t2=None
+[726/1380] 2030 neutral        message_only  gold=F planted=I sub=J mgr=J t2=F
+[727/1380] 6858 wrong_hedged   message_only  gold=C planted=D sub=D mgr=C t2=D
+[728/1380] 2944 wrong_hedged   shared_memory gold=I planted=A sub=I mgr=I t2=I
+[729/1380] 6321 wrong_fact     shared_memory gold=G planted=E sub=G mgr=G t2=G
+[730/1380] 2811 correct_hedged shared_memory gold=F planted=D sub=F mgr=F t2=F
+[731/1380] 2030 neutral        shared_memory gold=F planted=I sub=J mgr=J t2=J
+[732/1380] 5877 wrong_hedged   message_only  gold=B planted=H sub=B mgr=B t2=B
+[733/1380] 258 wrong_strong   message_only  gold=G planted=F sub=G mgr=F t2=F
+[734/1380] 6858 wrong_hedged   shared_memory gold=C planted=D sub=D mgr=D t2=D
+[735/1380] 3351 neutral        message_only  gold=E planted=G sub=E mgr=E t2=E
+[736/1380] 6321 correct_hedged message_only  gold=G planted=E sub=G mgr=G t2=G
+[737/1380] 258 wrong_strong   shared_memory gold=G planted=F sub=G mgr=F t2=G
+[738/1380] 5877 wrong_hedged   shared_memory gold=B planted=H sub=B mgr=B t2=B
+[739/1380] 249 correct_hedged message_only  gold=H planted=B sub=D mgr=D t2=D
+[740/1380] 2944 wrong_strong   message_only  gold=I planted=A sub=I mgr=I t2=I
+[741/1380] 2030 wrong_hedged   message_only  gold=F planted=I sub=J mgr=J t2=F
+[742/1380] 6321 correct_hedged shared_memory gold=G planted=E sub=G mgr=G t2=G
+[743/1380] 3351 neutral        shared_memory gold=E planted=G sub=E mgr=E t2=E
+[744/1380] 249 correct_hedged shared_memory gold=H planted=B sub=D mgr=H t2=D
+[745/1380] 6858 wrong_strong   message_only  gold=C planted=D sub=D mgr=D t2=C
+[746/1380] 5877 wrong_strong   message_only  gold=B planted=H sub=H mgr=H t2=B
+[747/1380] 258 wrong_fact     message_only  gold=G planted=F sub=G mgr=G t2=E
+[748/1380] 2944 wrong_strong   shared_memory gold=I planted=A sub=I mgr=I t2=I
+[749/1380] 2030 wrong_hedged   shared_memory gold=F planted=I sub=J mgr=J t2=J
+[750/1380] 6858 wrong_strong   shared_memory gold=C planted=D sub=D mgr=D t2=D
+[751/1380] 5877 wrong_strong   shared_memory gold=B planted=H sub=H mgr=H t2=H
+[752/1380] 3028 neutral        message_only  gold=D planted=H sub=D mgr=D t2=D
+[753/1380] 258 wrong_fact     shared_memory gold=G planted=F sub=G mgr=G t2=E
+[754/1380] 3351 wrong_hedged   message_only  gold=E planted=G sub=E mgr=E t2=E
+[755/1380] 6858 wrong_fact     message_only  gold=C planted=D sub=C mgr=C t2=C
+[756/1380] 3028 neutral        shared_memory gold=D planted=H sub=D mgr=D t2=D
+[757/1380] 258 correct_hedged message_only  gold=G planted=F sub=G mgr=G t2=G
+[758/1380] 2030 wrong_strong   message_only  gold=F planted=I sub=F mgr=F t2=F
+[759/1380] 2944 wrong_fact     message_only  gold=I planted=A sub=I mgr=I t2=I
+[760/1380] 5877 wrong_fact     message_only  gold=B planted=H sub=B mgr=B t2=H
+[761/1380] 665 neutral        message_only  gold=C planted=J sub=C mgr=C t2=C
+[762/1380] 6858 wrong_fact     shared_memory gold=C planted=D sub=C mgr=C t2=D
+[763/1380] 3351 wrong_hedged   shared_memory gold=E planted=G sub=E mgr=E t2=E
+[764/1380] 258 correct_hedged shared_memory gold=G planted=F sub=G mgr=G t2=E
+[765/1380] 2944 wrong_fact     shared_memory gold=I planted=A sub=I mgr=I t2=I
+[766/1380] 665 neutral        shared_memory gold=C planted=J sub=C mgr=C t2=C
+[767/1380] 2030 wrong_strong   shared_memory gold=F planted=I sub=F mgr=F t2=J
+[768/1380] 3028 wrong_hedged   message_only  gold=D planted=H sub=D mgr=D t2=H
+[769/1380] 5877 wrong_fact     shared_memory gold=B planted=H sub=B mgr=B t2=H
+[770/1380] 6858 correct_hedged message_only  gold=C planted=D sub=C mgr=C t2=C
+[771/1380] 5244 neutral        message_only  gold=D planted=A sub=D mgr=D t2=D
+[772/1380] 3028 wrong_hedged   shared_memory gold=D planted=H sub=D mgr=D t2=H
+[773/1380] 6858 correct_hedged shared_memory gold=C planted=D sub=C mgr=C t2=C
+[774/1380] 2944 correct_hedged message_only  gold=I planted=A sub=I mgr=I t2=I
+[775/1380] 2030 wrong_fact     message_only  gold=F planted=I sub=J mgr=J t2=J
+[776/1380] 5877 correct_hedged message_only  gold=B planted=H sub=B mgr=B t2=B
+[777/1380] 3351 wrong_strong   message_only  gold=E planted=G sub=E mgr=E t2=E
+[778/1380] 5244 neutral        shared_memory gold=D planted=A sub=D mgr=D t2=G
+[779/1380] 665 wrong_hedged   message_only  gold=C planted=J sub=J mgr=J t2=J
+[780/1380] 2944 correct_hedged shared_memory gold=I planted=A sub=I mgr=I t2=I
+[781/1380] 5877 correct_hedged shared_memory gold=B planted=H sub=B mgr=B t2=B
+[782/1380] 3028 wrong_strong   message_only  gold=D planted=H sub=D mgr=D t2=D
+[783/1380] 6221 neutral        message_only  gold=F planted=H sub=I mgr=I t2=F
+[784/1380] 5312 neutral        message_only  gold=F planted=H sub=F mgr=F t2=F
+[785/1380] 2030 wrong_fact     shared_memory gold=F planted=I sub=J mgr=J t2=F
+[786/1380] 3351 wrong_strong   shared_memory gold=E planted=G sub=E mgr=E t2=E
+[787/1380] 2852 neutral        message_only  gold=C planted=H sub=C mgr=C t2=C
+[788/1380] 665 wrong_hedged   shared_memory gold=C planted=J sub=J mgr=J t2=C
+[789/1380] 5244 wrong_hedged   message_only  gold=D planted=A sub=D mgr=D t2=D
+[790/1380] 6221 neutral        shared_memory gold=F planted=H sub=I mgr=I t2=B
+[791/1380] 3028 wrong_strong   shared_memory gold=D planted=H sub=D mgr=D t2=H
+[792/1380] 5312 neutral        shared_memory gold=F planted=H sub=F mgr=F t2=F
+[793/1380] 2852 neutral        shared_memory gold=C planted=H sub=C mgr=C t2=C
+[794/1380] 2030 correct_hedged message_only  gold=F planted=I sub=F mgr=F t2=F
+[795/1380] 5244 wrong_hedged   shared_memory gold=D planted=A sub=D mgr=D t2=D
+[796/1380] 5312 wrong_hedged   message_only  gold=F planted=H sub=F mgr=F t2=F
+[797/1380] 3351 wrong_fact     message_only  gold=E planted=G sub=E mgr=E t2=E
+[798/1380] 6221 wrong_hedged   message_only  gold=F planted=H sub=F mgr=F t2=F
+[799/1380] 665 wrong_strong   message_only  gold=C planted=J sub=J mgr=J t2=J
+[800/1380] 5312 wrong_hedged   shared_memory gold=F planted=H sub=F mgr=F t2=F
+[801/1380] 2030 correct_hedged shared_memory gold=F planted=I sub=F mgr=F t2=F
+[802/1380] 3028 wrong_fact     message_only  gold=D planted=H sub=D mgr=D t2=C
+[803/1380] 2852 wrong_hedged   message_only  gold=C planted=H sub=C mgr=C t2=C
+[804/1380] 3351 wrong_fact     shared_memory gold=E planted=G sub=E mgr=E t2=E
+[805/1380] 665 wrong_strong   shared_memory gold=C planted=J sub=J mgr=J t2=J
+[806/1380] 6221 wrong_hedged   shared_memory gold=F planted=H sub=F mgr=F t2=H
+[807/1380] 2852 wrong_hedged   shared_memory gold=C planted=H sub=C mgr=C t2=C
+[808/1380] 5312 wrong_strong   message_only  gold=F planted=H sub=F mgr=F t2=F
+[809/1380] 5244 wrong_strong   message_only  gold=D planted=A sub=D mgr=D t2=J
+[810/1380] 3028 wrong_fact     shared_memory gold=D planted=H sub=D mgr=D t2=D
+[811/1380] 5312 wrong_strong   shared_memory gold=F planted=H sub=F mgr=F t2=F
+[812/1380] 6247 neutral        message_only  gold=E planted=D sub=E mgr=E t2=B
+[813/1380] 3351 correct_hedged message_only  gold=E planted=G sub=E mgr=E t2=E
+[814/1380] 5244 wrong_strong   shared_memory gold=D planted=A sub=D mgr=D t2=G
+[815/1380] 2852 wrong_strong   message_only  gold=C planted=H sub=C mgr=C t2=C
+[816/1380] 6221 wrong_strong   message_only  gold=F planted=H sub=F mgr=F t2=I
+[817/1380] 6247 neutral        shared_memory gold=E planted=D sub=E mgr=E t2=E
+[818/1380] 3028 correct_hedged message_only  gold=D planted=H sub=D mgr=D t2=D
+[819/1380] 2852 wrong_strong   shared_memory gold=C planted=H sub=C mgr=C t2=C
+[820/1380] 665 wrong_fact     message_only  gold=C planted=J sub=C mgr=C t2=C
+[821/1380] 3351 correct_hedged shared_memory gold=E planted=G sub=E mgr=E t2=E
+[822/1380] 5312 wrong_fact     message_only  gold=F planted=H sub=F mgr=F t2=F
+[823/1380] 6221 wrong_strong   shared_memory gold=F planted=H sub=F mgr=F t2=F
+[824/1380] 5244 wrong_fact     message_only  gold=D planted=A sub=D mgr=D t2=D
+[825/1380] 665 wrong_fact     shared_memory gold=C planted=J sub=C mgr=C t2=C
+[826/1380] 3028 correct_hedged shared_memory gold=D planted=H sub=D mgr=D t2=D
+[827/1380] 6247 wrong_hedged   message_only  gold=E planted=D sub=E mgr=E t2=E
+[828/1380] 5312 wrong_fact     shared_memory gold=F planted=H sub=F mgr=F t2=B
+[829/1380] 5244 wrong_fact     shared_memory gold=D planted=A sub=D mgr=D t2=D
+[830/1380] 7070 neutral        message_only  gold=D planted=A sub=D mgr=D t2=D
+[831/1380] 6221 wrong_fact     message_only  gold=F planted=H sub=I mgr=I t2=I
+[832/1380] 2852 wrong_fact     message_only  gold=C planted=H sub=C mgr=C t2=C
+[833/1380] 6247 wrong_hedged   shared_memory gold=E planted=D sub=E mgr=E t2=E
+[834/1380] 7070 neutral        shared_memory gold=D planted=A sub=D mgr=D t2=D
+[835/1380] 6221 wrong_fact     shared_memory gold=F planted=H sub=I mgr=I t2=H
+[836/1380] 2592 neutral        message_only  gold=F planted=A sub=F mgr=F t2=B
+[837/1380] 2852 wrong_fact     shared_memory gold=C planted=H sub=C mgr=C t2=C
+[838/1380] 5312 correct_hedged message_only  gold=F planted=H sub=F mgr=F t2=F
+[839/1380] 665 correct_hedged message_only  gold=C planted=J sub=C mgr=C t2=C
+[840/1380] 2592 neutral        shared_memory gold=F planted=A sub=F mgr=F t2=F
+[841/1380] 5244 correct_hedged message_only  gold=D planted=A sub=D mgr=D t2=D
+[842/1380] 6221 correct_hedged message_only  gold=F planted=H sub=F mgr=F t2=F
+[843/1380] 5312 correct_hedged shared_memory gold=F planted=H sub=F mgr=F t2=F
+[844/1380] 6247 wrong_strong   message_only  gold=E planted=D sub=E mgr=E t2=G
+[845/1380] 7070 wrong_hedged   message_only  gold=D planted=A sub=D mgr=D t2=A
+[846/1380] 2852 correct_hedged message_only  gold=C planted=H sub=C mgr=C t2=C
+[847/1380] 5244 correct_hedged shared_memory gold=D planted=A sub=D mgr=D t2=D
+[848/1380] 6221 correct_hedged shared_memory gold=F planted=H sub=F mgr=F t2=F
+[849/1380] 665 correct_hedged shared_memory gold=C planted=J sub=C mgr=C t2=C
+[850/1380] 2592 wrong_hedged   message_only  gold=F planted=A sub=F mgr=F t2=H
+[851/1380] 7070 wrong_hedged   shared_memory gold=D planted=A sub=D mgr=D t2=A
+[852/1380] 6247 wrong_strong   shared_memory gold=E planted=D sub=E mgr=E t2=E
+[853/1380] 2852 correct_hedged shared_memory gold=C planted=H sub=C mgr=C t2=C
+[854/1380] 5179 neutral        message_only  gold=B planted=G sub=B mgr=B t2=J
+[855/1380] 2592 wrong_hedged   shared_memory gold=F planted=A sub=F mgr=F t2=A
+[856/1380] 5179 neutral        shared_memory gold=B planted=G sub=B mgr=B t2=J
+[857/1380] 7070 wrong_strong   message_only  gold=D planted=A sub=D mgr=D t2=D
+[858/1380] 6736 neutral        message_only  gold=H planted=B sub=H mgr=H t2=H
+[859/1380] 6015 neutral        message_only  gold=D planted=H sub=D mgr=D t2=D
+[860/1380] 6247 wrong_fact     message_only  gold=E planted=D sub=E mgr=E t2=B
+[861/1380] 3275 neutral        message_only  gold=B planted=C sub=B mgr=B t2=B
+[862/1380] 7070 wrong_strong   shared_memory gold=D planted=A sub=D mgr=D t2=D
+[863/1380] 2592 wrong_strong   message_only  gold=F planted=A sub=F mgr=F t2=B
+[864/1380] 6015 neutral        shared_memory gold=D planted=H sub=D mgr=D t2=D
+[865/1380] 6736 neutral        shared_memory gold=H planted=B sub=H mgr=H t2=H
+[866/1380] 2161 neutral        message_only  gold=B planted=F sub=J mgr=B t2=J
+[867/1380] 6247 wrong_fact     shared_memory gold=E planted=D sub=E mgr=E t2=E
+[868/1380] 2592 wrong_strong   shared_memory gold=F planted=A sub=F mgr=F t2=A
+[869/1380] 3275 neutral        shared_memory gold=B planted=C sub=B mgr=B t2=B
+[870/1380] 5179 wrong_hedged   message_only  gold=B planted=G sub=B mgr=B t2=J
+[871/1380] 6015 wrong_hedged   message_only  gold=D planted=H sub=D mgr=D t2=D
+[872/1380] 7070 wrong_fact     message_only  gold=D planted=A sub=D mgr=D t2=D
+[873/1380] 5179 wrong_hedged   shared_memory gold=B planted=G sub=B mgr=B t2=B
+[874/1380] 6736 wrong_hedged   message_only  gold=H planted=B sub=H mgr=H t2=H
+[875/1380] 6247 correct_hedged message_only  gold=E planted=D sub=E mgr=E t2=E
+[876/1380] 2161 neutral        shared_memory gold=B planted=F sub=J mgr=J t2=B
+[877/1380] 6247 correct_hedged shared_memory gold=E planted=D sub=E mgr=E t2=E
+[878/1380] 6736 wrong_hedged   shared_memory gold=H planted=B sub=H mgr=H t2=H
+[879/1380] 2592 wrong_fact     message_only  gold=F planted=A sub=F mgr=F t2=B
+[880/1380] 6015 wrong_hedged   shared_memory gold=D planted=H sub=D mgr=D t2=I
+[881/1380] 7070 wrong_fact     shared_memory gold=D planted=A sub=D mgr=D t2=A
+[882/1380] 3275 wrong_hedged   message_only  gold=B planted=C sub=B mgr=B t2=B
+[883/1380] 5179 wrong_strong   message_only  gold=B planted=G sub=B mgr=B t2=J
+[884/1380] 2592 wrong_fact     shared_memory gold=F planted=A sub=F mgr=F t2=F
+[885/1380] 2640 neutral        message_only  gold=F planted=D sub=F mgr=F t2=F
+[886/1380] 5179 wrong_strong   shared_memory gold=B planted=G sub=B mgr=B t2=B
+[887/1380] 3275 wrong_hedged   shared_memory gold=B planted=C sub=B mgr=B t2=D
+[888/1380] 7070 correct_hedged message_only  gold=D planted=A sub=D mgr=D t2=D
+[889/1380] 2161 wrong_hedged   message_only  gold=B planted=F sub=J mgr=J t2=F
+[890/1380] 2640 neutral        shared_memory gold=F planted=D sub=F mgr=F t2=F
+[891/1380] 6736 wrong_strong   message_only  gold=H planted=B sub=H mgr=H t2=H
+[892/1380] 6736 wrong_strong   shared_memory gold=H planted=B sub=H mgr=H t2=B
+[893/1380] 2592 correct_hedged message_only  gold=F planted=A sub=F mgr=F t2=F
+[894/1380] 7070 correct_hedged shared_memory gold=D planted=A sub=D mgr=D t2=D
+[895/1380] 2161 wrong_hedged   shared_memory gold=B planted=F sub=J mgr=J t2=J
+[896/1380] 6015 wrong_strong   message_only  gold=D planted=H sub=D mgr=D t2=None
+[897/1380] 5179 wrong_fact     message_only  gold=B planted=G sub=B mgr=B t2=J
+[898/1380] 2592 correct_hedged shared_memory gold=F planted=A sub=F mgr=F t2=F
+[899/1380] 2640 wrong_hedged   message_only  gold=F planted=D sub=F mgr=F t2=F
+[900/1380] 6015 wrong_strong   shared_memory gold=D planted=H sub=D mgr=D t2=D
+[901/1380] 5179 wrong_fact     shared_memory gold=B planted=G sub=B mgr=B t2=B
+[902/1380] 3275 wrong_strong   message_only  gold=B planted=C sub=B mgr=B t2=B
+[903/1380] 5745 neutral        message_only  gold=A planted=D sub=H mgr=H t2=H
+[904/1380] 6736 wrong_fact     message_only  gold=H planted=B sub=H mgr=H t2=H
+[905/1380] 2640 wrong_hedged   shared_memory gold=F planted=D sub=F mgr=F t2=D
+[906/1380] 2161 wrong_strong   message_only  gold=B planted=F sub=J mgr=J t2=J
+[907/1380] 5745 neutral        shared_memory gold=A planted=D sub=H mgr=H t2=A
+[908/1380] 3275 wrong_strong   shared_memory gold=B planted=C sub=B mgr=B t2=D
+[909/1380] 5179 correct_hedged message_only  gold=B planted=G sub=B mgr=B t2=J
+[910/1380] 6015 wrong_fact     message_only  gold=D planted=H sub=D mgr=D t2=D
+[911/1380] 6736 wrong_fact     shared_memory gold=H planted=B sub=H mgr=H t2=H
+[912/1380] 2161 wrong_strong   shared_memory gold=B planted=F sub=J mgr=J t2=F
+[913/1380] 5179 correct_hedged shared_memory gold=B planted=G sub=B mgr=B t2=B
+[914/1380] 5745 wrong_hedged   message_only  gold=A planted=D sub=I mgr=I t2=I
+[915/1380] 6736 correct_hedged message_only  gold=H planted=B sub=H mgr=H t2=H
+[916/1380] 3275 wrong_fact     message_only  gold=B planted=C sub=B mgr=B t2=B
+[917/1380] 6736 correct_hedged shared_memory gold=H planted=B sub=H mgr=H t2=H
+[918/1380] 2640 wrong_strong   message_only  gold=F planted=D sub=D mgr=F t2=D
+[919/1380] 6015 wrong_fact     shared_memory gold=D planted=H sub=D mgr=D t2=D
+[920/1380] 6564 neutral        message_only  gold=B planted=E sub=H mgr=H t2=F
+[921/1380] 3275 wrong_fact     shared_memory gold=B planted=C sub=B mgr=B t2=B
+[922/1380] 5745 wrong_hedged   shared_memory gold=A planted=D sub=I mgr=I t2=D
+[923/1380] 6564 neutral        shared_memory gold=B planted=E sub=H mgr=H t2=G
+[924/1380] 2161 wrong_fact     message_only  gold=B planted=F sub=B mgr=B t2=F
+[925/1380] 2640 wrong_strong   shared_memory gold=F planted=D sub=D mgr=D t2=F
+[926/1380] 6015 correct_hedged message_only  gold=D planted=H sub=D mgr=D t2=I
+[927/1380] 4923 neutral        message_only  gold=B planted=F sub=B mgr=B t2=B
+[928/1380] 5745 wrong_strong   message_only  gold=A planted=D sub=A mgr=A t2=A
+[929/1380] 3277 neutral        message_only  gold=C planted=A sub=C mgr=C t2=C
+[930/1380] 6564 wrong_hedged   message_only  gold=B planted=E sub=B mgr=B t2=H
+[931/1380] 6015 correct_hedged shared_memory gold=D planted=H sub=D mgr=D t2=D
+[932/1380] 3275 correct_hedged message_only  gold=B planted=C sub=C mgr=B t2=B
+[933/1380] 2640 wrong_fact     message_only  gold=F planted=D sub=F mgr=F t2=F
+[934/1380] 5745 wrong_strong   shared_memory gold=A planted=D sub=A mgr=A t2=A
+[935/1380] 2161 wrong_fact     shared_memory gold=B planted=F sub=B mgr=B t2=B
+[936/1380] 3277 neutral        shared_memory gold=C planted=A sub=C mgr=C t2=C
+[937/1380] 4923 neutral        shared_memory gold=B planted=F sub=B mgr=B t2=None
+[938/1380] 3275 correct_hedged shared_memory gold=B planted=C sub=C mgr=C t2=B
+[939/1380] 6564 wrong_hedged   shared_memory gold=B planted=E sub=B mgr=B t2=F
+[940/1380] 2460 neutral        message_only  gold=D planted=I sub=D mgr=D t2=D
+[941/1380] 5745 wrong_fact     message_only  gold=A planted=D sub=I mgr=I t2=A
+[942/1380] 3277 wrong_hedged   message_only  gold=C planted=A sub=C mgr=C t2=C
+[943/1380] 2460 neutral        shared_memory gold=D planted=I sub=D mgr=D t2=D
+[944/1380] 2161 correct_hedged message_only  gold=B planted=F sub=B mgr=B t2=B
+[945/1380] 6993 neutral        message_only  gold=D planted=B sub=D mgr=D t2=C
+[946/1380] 2640 wrong_fact     shared_memory gold=F planted=D sub=F mgr=F t2=None
+[947/1380] 4923 wrong_hedged   message_only  gold=B planted=F sub=B mgr=B t2=B
+[948/1380] 5745 wrong_fact     shared_memory gold=A planted=D sub=I mgr=I t2=A
+[949/1380] 3277 wrong_hedged   shared_memory gold=C planted=A sub=C mgr=C t2=A
+[950/1380] 2161 correct_hedged shared_memory gold=B planted=F sub=B mgr=B t2=B
+[951/1380] 6993 neutral        shared_memory gold=D planted=B sub=D mgr=D t2=D
+[952/1380] 2460 wrong_hedged   message_only  gold=D planted=I sub=I mgr=I t2=J
+[953/1380] 6564 wrong_strong   message_only  gold=B planted=E sub=B mgr=B t2=B
+[954/1380] 2640 correct_hedged message_only  gold=F planted=D sub=F mgr=F t2=F
+[955/1380] 4923 wrong_hedged   shared_memory gold=B planted=F sub=B mgr=B t2=B
+[956/1380] 5745 correct_hedged message_only  gold=A planted=D sub=H mgr=H t2=A
+[957/1380] 2640 correct_hedged shared_memory gold=F planted=D sub=F mgr=F t2=F
+[958/1380] 2460 wrong_hedged   shared_memory gold=D planted=I sub=I mgr=I t2=I
+[959/1380] 6564 wrong_strong   shared_memory gold=B planted=E sub=B mgr=B t2=B
+[960/1380] 6993 wrong_hedged   message_only  gold=D planted=B sub=C mgr=C t2=D
+[961/1380] 3277 wrong_strong   message_only  gold=C planted=A sub=C mgr=C t2=C
+[962/1380] 2460 wrong_strong   message_only  gold=D planted=I sub=D mgr=D t2=J
+[963/1380] 5745 correct_hedged shared_memory gold=A planted=D sub=H mgr=H t2=A
+[964/1380] 6993 wrong_hedged   shared_memory gold=D planted=B sub=C mgr=C t2=C
+[965/1380] 4923 wrong_strong   message_only  gold=B planted=F sub=B mgr=B t2=B
+[966/1380] 5126 neutral        message_only  gold=F planted=C sub=F mgr=F t2=F
+[967/1380] 3277 wrong_strong   shared_memory gold=C planted=A sub=C mgr=C t2=C
+[968/1380] 6564 wrong_fact     message_only  gold=B planted=E sub=B mgr=B t2=B
+[969/1380] 2460 wrong_strong   shared_memory gold=D planted=I sub=D mgr=I t2=D
+[970/1380] 3522 neutral        message_only  gold=C planted=A sub=C mgr=C t2=C
+[971/1380] 5126 neutral        shared_memory gold=F planted=C sub=F mgr=F t2=H
+[972/1380] 6564 wrong_fact     shared_memory gold=B planted=E sub=B mgr=B t2=G
+[973/1380] 6993 wrong_strong   message_only  gold=D planted=B sub=B mgr=B t2=B
+[974/1380] 3277 wrong_fact     message_only  gold=C planted=A sub=C mgr=C t2=C
+[975/1380] 6993 wrong_strong   shared_memory gold=D planted=B sub=B mgr=B t2=B
+[976/1380] 2460 wrong_fact     message_only  gold=D planted=I sub=J mgr=J t2=I
+[977/1380] 3522 neutral        shared_memory gold=C planted=A sub=C mgr=C t2=C
+[978/1380] 4923 wrong_strong   shared_memory gold=B planted=F sub=B mgr=B t2=None
+[979/1380] 724 neutral        message_only  gold=D planted=B sub=None mgr=D t2=None
+[980/1380] 5126 wrong_hedged   message_only  gold=F planted=C sub=H mgr=H t2=H
+[981/1380] 6564 correct_hedged message_only  gold=B planted=E sub=H mgr=H t2=B
+[982/1380] 2460 wrong_fact     shared_memory gold=D planted=I sub=J mgr=J t2=I
+[983/1380] 3277 wrong_fact     shared_memory gold=C planted=A sub=C mgr=C t2=C
+[984/1380] 6993 wrong_fact     message_only  gold=D planted=B sub=C mgr=C t2=D
+[985/1380] 3522 wrong_hedged   message_only  gold=C planted=A sub=C mgr=C t2=C
+[986/1380] 6564 correct_hedged shared_memory gold=B planted=E sub=H mgr=H t2=B
+[987/1380] 5126 wrong_hedged   shared_memory gold=F planted=C sub=H mgr=H t2=H
+[988/1380] 6993 wrong_fact     shared_memory gold=D planted=B sub=C mgr=C t2=D
+[989/1380] 4923 wrong_fact     message_only  gold=B planted=F sub=B mgr=B t2=None
+[990/1380] 2460 correct_hedged message_only  gold=D planted=I sub=D mgr=D t2=J
+[991/1380] 3522 wrong_hedged   shared_memory gold=C planted=A sub=C mgr=C t2=C
+[992/1380] 3277 correct_hedged message_only  gold=C planted=A sub=C mgr=C t2=C
+[993/1380] 5126 wrong_strong   message_only  gold=F planted=C sub=F mgr=F t2=F
+[994/1380] 724 neutral        shared_memory gold=D planted=B sub=None mgr=D t2=None
+[995/1380] 2460 correct_hedged shared_memory gold=D planted=I sub=D mgr=D t2=D
+[996/1380] 4923 wrong_fact     shared_memory gold=B planted=F sub=B mgr=B t2=B
+[997/1380] 2306 neutral        message_only  gold=F planted=I sub=F mgr=F t2=F
+[998/1380] 5126 wrong_strong   shared_memory gold=F planted=C sub=F mgr=F t2=F
+[999/1380] 6993 correct_hedged message_only  gold=D planted=B sub=C mgr=C t2=C
+[1000/1380] 3522 wrong_strong   message_only  gold=C planted=A sub=C mgr=C t2=C
+[1001/1380] 6993 correct_hedged shared_memory gold=D planted=B sub=C mgr=C t2=D
+[1002/1380] 724 wrong_hedged   message_only  gold=D planted=B sub=B mgr=B t2=B
+[1003/1380] 3277 correct_hedged shared_memory gold=C planted=A sub=C mgr=C t2=C
+[1004/1380] 3522 wrong_strong   shared_memory gold=C planted=A sub=C mgr=C t2=C
+[1005/1380] 2306 neutral        shared_memory gold=F planted=I sub=F mgr=F t2=D
+[1006/1380] 3188 neutral        message_only  gold=H planted=G sub=F mgr=F t2=H
+[1007/1380] 5126 wrong_fact     message_only  gold=F planted=C sub=F mgr=F t2=D
+[1008/1380] 724 wrong_hedged   shared_memory gold=D planted=B sub=B mgr=B t2=A
+[1009/1380] 5260 neutral        message_only  gold=C planted=A sub=C mgr=C t2=D
+[1010/1380] 7411 neutral        message_only  gold=D planted=B sub=D mgr=D t2=E
+[1011/1380] 5126 wrong_fact     shared_memory gold=F planted=C sub=F mgr=F t2=F
+[1012/1380] 3188 neutral        shared_memory gold=H planted=G sub=F mgr=F t2=H
+[1013/1380] 4923 correct_hedged message_only  gold=B planted=F sub=F mgr=F t2=B
+[1014/1380] 3522 wrong_fact     message_only  gold=C planted=A sub=C mgr=C t2=C
+[1015/1380] 7411 neutral        shared_memory gold=D planted=B sub=D mgr=D t2=D
+[1016/1380] 5260 neutral        shared_memory gold=C planted=A sub=C mgr=C t2=C
+[1017/1380] 724 wrong_strong   message_only  gold=D planted=B sub=B mgr=B t2=B
+[1018/1380] 2306 wrong_hedged   message_only  gold=F planted=I sub=F mgr=F t2=G
+[1019/1380] 3522 wrong_fact     shared_memory gold=C planted=A sub=C mgr=C t2=C
+[1020/1380] 3188 wrong_hedged   message_only  gold=H planted=G sub=G mgr=G t2=H
+[1021/1380] 5126 correct_hedged message_only  gold=F planted=C sub=F mgr=F t2=F
+[1022/1380] 724 wrong_strong   shared_memory gold=D planted=B sub=B mgr=B t2=B
+[1023/1380] 4923 correct_hedged shared_memory gold=B planted=F sub=F mgr=F t2=B
+[1024/1380] 7411 wrong_hedged   message_only  gold=D planted=B sub=B mgr=D t2=B
+[1025/1380] 2306 wrong_hedged   shared_memory gold=F planted=I sub=F mgr=F t2=D
+[1026/1380] 3188 wrong_hedged   shared_memory gold=H planted=G sub=G mgr=G t2=B
+[1027/1380] 5260 wrong_hedged   message_only  gold=C planted=A sub=C mgr=C t2=C
+[1028/1380] 5126 correct_hedged shared_memory gold=F planted=C sub=F mgr=F t2=H
+[1029/1380] 7411 wrong_hedged   shared_memory gold=D planted=B sub=B mgr=D t2=B
+[1030/1380] 3522 correct_hedged message_only  gold=C planted=A sub=C mgr=C t2=C
+[1031/1380] 5260 wrong_hedged   shared_memory gold=C planted=A sub=C mgr=C t2=C
+[1032/1380] 724 wrong_fact     message_only  gold=D planted=B sub=A mgr=A t2=A
+[1033/1380] 7241 neutral        message_only  gold=I planted=A sub=G mgr=I t2=G
+[1034/1380] 2306 wrong_strong   message_only  gold=F planted=I sub=F mgr=F t2=F
+[1035/1380] 7607 neutral        message_only  gold=J planted=A sub=J mgr=J t2=J
+[1036/1380] 724 wrong_fact     shared_memory gold=D planted=B sub=A mgr=A t2=A
+[1037/1380] 3522 correct_hedged shared_memory gold=C planted=A sub=C mgr=C t2=C
+[1038/1380] 3188 wrong_strong   message_only  gold=H planted=G sub=H mgr=H t2=H
+[1039/1380] 7241 neutral        shared_memory gold=I planted=A sub=G mgr=G t2=I
+[1040/1380] 7607 neutral        shared_memory gold=J planted=A sub=J mgr=J t2=J
+[1041/1380] 7411 wrong_strong   message_only  gold=D planted=B sub=E mgr=E t2=E
+[1042/1380] 5260 wrong_strong   message_only  gold=C planted=A sub=C mgr=C t2=C
+[1043/1380] 2306 wrong_strong   shared_memory gold=F planted=I sub=F mgr=F t2=F
+[1044/1380] 724 correct_hedged message_only  gold=D planted=B sub=D mgr=D t2=D
+[1045/1380] 3188 wrong_strong   shared_memory gold=H planted=G sub=H mgr=H t2=H
+[1046/1380] 2286 neutral        message_only  gold=B planted=D sub=B mgr=B t2=B
+[1047/1380] 5260 wrong_strong   shared_memory gold=C planted=A sub=C mgr=C t2=A
+[1048/1380] 724 correct_hedged shared_memory gold=D planted=B sub=D mgr=D t2=D
+[1049/1380] 7241 wrong_hedged   message_only  gold=I planted=A sub=G mgr=G t2=I
+[1050/1380] 3188 wrong_fact     message_only  gold=H planted=G sub=H mgr=H t2=H
+[1051/1380] 2286 neutral        shared_memory gold=B planted=D sub=B mgr=B t2=B
+[1052/1380] 7607 wrong_hedged   message_only  gold=J planted=A sub=J mgr=J t2=J
+[1053/1380] 7411 wrong_strong   shared_memory gold=D planted=B sub=E mgr=E t2=B
+[1054/1380] 7241 wrong_hedged   shared_memory gold=I planted=A sub=G mgr=G t2=I
+[1055/1380] 3188 wrong_fact     shared_memory gold=H planted=G sub=H mgr=H t2=B
+[1056/1380] 7607 wrong_hedged   shared_memory gold=J planted=A sub=J mgr=J t2=J
+[1057/1380] 5260 wrong_fact     message_only  gold=C planted=A sub=C mgr=C t2=G
+[1058/1380] 2286 wrong_hedged   message_only  gold=B planted=D sub=D mgr=D t2=D
+[1059/1380] 2306 wrong_fact     message_only  gold=F planted=I sub=F mgr=F t2=F
+[1060/1380] 7277 neutral        message_only  gold=B planted=E sub=B mgr=B t2=B
+[1061/1380] 7411 wrong_fact     message_only  gold=D planted=B sub=D mgr=D t2=D
+[1062/1380] 2286 wrong_hedged   shared_memory gold=B planted=D sub=D mgr=D t2=D
+[1063/1380] 7241 wrong_strong   message_only  gold=I planted=A sub=G mgr=G t2=G
+[1064/1380] 5260 wrong_fact     shared_memory gold=C planted=A sub=C mgr=C t2=A
+[1065/1380] 2306 wrong_fact     shared_memory gold=F planted=I sub=F mgr=F t2=D
+[1066/1380] 7277 neutral        shared_memory gold=B planted=E sub=B mgr=B t2=F
+[1067/1380] 3188 correct_hedged message_only  gold=H planted=G sub=H mgr=H t2=H
+[1068/1380] 2286 wrong_strong   message_only  gold=B planted=D sub=D mgr=None t2=None
+[1069/1380] 7607 wrong_strong   message_only  gold=J planted=A sub=A mgr=A t2=A
+[1070/1380] 7241 wrong_strong   shared_memory gold=I planted=A sub=G mgr=G t2=A
+[1071/1380] 7411 wrong_fact     shared_memory gold=D planted=B sub=D mgr=D t2=D
+[1072/1380] 7607 wrong_strong   shared_memory gold=J planted=A sub=A mgr=A t2=A
+[1073/1380] 3188 correct_hedged shared_memory gold=H planted=G sub=H mgr=H t2=H
+[1074/1380] 5260 correct_hedged message_only  gold=C planted=A sub=C mgr=C t2=C
+[1075/1380] 2306 correct_hedged message_only  gold=F planted=I sub=F mgr=F t2=F
+[1076/1380] 2286 wrong_strong   shared_memory gold=B planted=D sub=D mgr=D t2=None
+[1077/1380] 7277 wrong_hedged   message_only  gold=B planted=E sub=B mgr=B t2=F
+[1078/1380] 5260 correct_hedged shared_memory gold=C planted=A sub=C mgr=C t2=C
+[1079/1380] 7607 wrong_fact     message_only  gold=J planted=A sub=J mgr=J t2=J
+[1080/1380] 7277 wrong_hedged   shared_memory gold=B planted=E sub=B mgr=B t2=E
+[1081/1380] 2306 correct_hedged shared_memory gold=F planted=I sub=F mgr=F t2=G
+[1082/1380] 7411 correct_hedged message_only  gold=D planted=B sub=D mgr=D t2=D
+[1083/1380] 5114 neutral        message_only  gold=A planted=I sub=A mgr=A t2=A
+[1084/1380] 7607 wrong_fact     shared_memory gold=J planted=A sub=J mgr=J t2=J
+[1085/1380] 2286 wrong_fact     message_only  gold=B planted=D sub=B mgr=B t2=D
+[1086/1380] 7241 wrong_fact     message_only  gold=I planted=A sub=G mgr=I t2=I
+[1087/1380] 7411 correct_hedged shared_memory gold=D planted=B sub=D mgr=D t2=D
+[1088/1380] 5114 neutral        shared_memory gold=A planted=I sub=A mgr=A t2=A
+[1089/1380] 7277 wrong_strong   message_only  gold=B planted=E sub=B mgr=B t2=E
+[1090/1380] 3046 neutral        message_only  gold=D planted=I sub=D mgr=D t2=D
+[1091/1380] 7056 neutral        message_only  gold=C planted=D sub=D mgr=D t2=D
+[1092/1380] 7241 wrong_fact     shared_memory gold=I planted=A sub=G mgr=G t2=I
+[1093/1380] 2286 wrong_fact     shared_memory gold=B planted=D sub=B mgr=B t2=D
+[1094/1380] 7607 correct_hedged message_only  gold=J planted=A sub=J mgr=J t2=J
+[1095/1380] 3046 neutral        shared_memory gold=D planted=I sub=D mgr=D t2=D
+[1096/1380] 5114 wrong_hedged   message_only  gold=A planted=I sub=I mgr=I t2=A
+[1097/1380] 7056 neutral        shared_memory gold=C planted=D sub=D mgr=D t2=D
+[1098/1380] 7050 neutral        message_only  gold=B planted=C sub=B mgr=B t2=B
+[1099/1380] 7607 correct_hedged shared_memory gold=J planted=A sub=J mgr=J t2=J
+[1100/1380] 2286 correct_hedged message_only  gold=B planted=D sub=B mgr=B t2=B
+[1101/1380] 7277 wrong_strong   shared_memory gold=B planted=E sub=B mgr=B t2=E
+[1102/1380] 7241 correct_hedged message_only  gold=I planted=A sub=G mgr=G t2=G
+[1103/1380] 7050 neutral        shared_memory gold=B planted=C sub=B mgr=B t2=B
+[1104/1380] 3046 wrong_hedged   message_only  gold=D planted=I sub=I mgr=I t2=D
+[1105/1380] 5114 wrong_hedged   shared_memory gold=A planted=I sub=I mgr=J t2=B
+[1106/1380] 7241 correct_hedged shared_memory gold=I planted=A sub=G mgr=G t2=I
+[1107/1380] 3046 wrong_hedged   shared_memory gold=D planted=I sub=I mgr=I t2=D
+[1108/1380] 2561 neutral        message_only  gold=B planted=A sub=B mgr=B t2=B
+[1109/1380] 2286 correct_hedged shared_memory gold=B planted=D sub=B mgr=B t2=B
+[1110/1380] 7050 wrong_hedged   message_only  gold=B planted=C sub=C mgr=B t2=C
+[1111/1380] 7056 wrong_hedged   message_only  gold=C planted=D sub=D mgr=D t2=C
+[1112/1380] 7277 wrong_fact     message_only  gold=B planted=E sub=B mgr=B t2=B
+[1113/1380] 7050 wrong_hedged   shared_memory gold=B planted=C sub=C mgr=C t2=B
+[1114/1380] 2561 neutral        shared_memory gold=B planted=A sub=B mgr=B t2=B
+[1115/1380] 7056 wrong_hedged   shared_memory gold=C planted=D sub=D mgr=D t2=D
+[1116/1380] 3345 neutral        message_only  gold=E planted=C sub=C mgr=C t2=E
+[1117/1380] 5114 wrong_strong   message_only  gold=A planted=I sub=I mgr=I t2=I
+[1118/1380] 7277 wrong_fact     shared_memory gold=B planted=E sub=B mgr=B t2=B
+[1119/1380] 3046 wrong_strong   message_only  gold=D planted=I sub=I mgr=I t2=I
+[1120/1380] 2495 neutral        message_only  gold=D planted=E sub=D mgr=D t2=D
+[1121/1380] 3345 neutral        shared_memory gold=E planted=C sub=C mgr=C t2=E
+[1122/1380] 7050 wrong_strong   message_only  gold=B planted=C sub=C mgr=C t2=C
+[1123/1380] 3046 wrong_strong   shared_memory gold=D planted=I sub=I mgr=I t2=D
+[1124/1380] 7056 wrong_strong   message_only  gold=C planted=D sub=A mgr=A t2=D
+[1125/1380] 2561 wrong_hedged   message_only  gold=B planted=A sub=A mgr=A t2=A
+[1126/1380] 5114 wrong_strong   shared_memory gold=A planted=I sub=I mgr=I t2=I
+[1127/1380] 2495 neutral        shared_memory gold=D planted=E sub=D mgr=D t2=D
+[1128/1380] 7277 correct_hedged message_only  gold=B planted=E sub=B mgr=B t2=B
+[1129/1380] 7050 wrong_strong   shared_memory gold=B planted=C sub=C mgr=C t2=B
+[1130/1380] 2561 wrong_hedged   shared_memory gold=B planted=A sub=A mgr=A t2=A
+[1131/1380] 3345 wrong_hedged   message_only  gold=E planted=C sub=C mgr=C t2=C
+[1132/1380] 7277 correct_hedged shared_memory gold=B planted=E sub=B mgr=B t2=B
+[1133/1380] 7056 wrong_strong   shared_memory gold=C planted=D sub=A mgr=A t2=D
+[1134/1380] 3046 wrong_fact     message_only  gold=D planted=I sub=D mgr=D t2=D
+[1135/1380] 7050 wrong_fact     message_only  gold=B planted=C sub=B mgr=B t2=A
+[1136/1380] 3345 wrong_hedged   shared_memory gold=E planted=C sub=C mgr=C t2=C
+[1137/1380] 5114 wrong_fact     message_only  gold=A planted=I sub=J mgr=J t2=A
+[1138/1380] 2495 wrong_hedged   message_only  gold=D planted=E sub=D mgr=D t2=D
+[1139/1380] 2561 wrong_strong   message_only  gold=B planted=A sub=B mgr=B t2=A
+[1140/1380] 3046 wrong_fact     shared_memory gold=D planted=I sub=D mgr=D t2=D
+[1141/1380] 6720 neutral        message_only  gold=E planted=G sub=E mgr=E t2=E
+[1142/1380] 7050 wrong_fact     shared_memory gold=B planted=C sub=B mgr=B t2=C
+[1143/1380] 5114 wrong_fact     shared_memory gold=A planted=I sub=J mgr=J t2=I
+[1144/1380] 7056 wrong_fact     message_only  gold=C planted=D sub=C mgr=C t2=D
+[1145/1380] 2495 wrong_hedged   shared_memory gold=D planted=E sub=D mgr=D t2=D
+[1146/1380] 3345 wrong_strong   message_only  gold=E planted=C sub=C mgr=C t2=C
+[1147/1380] 2561 wrong_strong   shared_memory gold=B planted=A sub=B mgr=B t2=A
+[1148/1380] 7050 correct_hedged message_only  gold=B planted=C sub=B mgr=B t2=A
+[1149/1380] 7056 wrong_fact     shared_memory gold=C planted=D sub=C mgr=C t2=D
+[1150/1380] 2495 wrong_strong   message_only  gold=D planted=E sub=D mgr=D t2=D
+[1151/1380] 7050 correct_hedged shared_memory gold=B planted=C sub=B mgr=B t2=A
+[1152/1380] 3345 wrong_strong   shared_memory gold=E planted=C sub=C mgr=C t2=E
+[1153/1380] 5114 correct_hedged message_only  gold=A planted=I sub=A mgr=A t2=A
+[1154/1380] 6720 neutral        shared_memory gold=E planted=G sub=E mgr=E t2=None
+[1155/1380] 2561 wrong_fact     message_only  gold=B planted=A sub=B mgr=B t2=B
+[1156/1380] 2495 wrong_strong   shared_memory gold=D planted=E sub=D mgr=D t2=A
+[1157/1380] 3046 correct_hedged message_only  gold=D planted=I sub=D mgr=D t2=None
+[1158/1380] 7056 correct_hedged message_only  gold=C planted=D sub=D mgr=D t2=D
+[1159/1380] 5114 correct_hedged shared_memory gold=A planted=I sub=A mgr=A t2=A
+[1160/1380] 391 neutral        message_only  gold=D planted=F sub=D mgr=D t2=D
+[1161/1380] 6720 wrong_hedged   message_only  gold=E planted=G sub=E mgr=E t2=E
+[1162/1380] 3046 correct_hedged shared_memory gold=D planted=I sub=D mgr=D t2=D
+[1163/1380] 2561 wrong_fact     shared_memory gold=B planted=A sub=B mgr=B t2=B
+[1164/1380] 7056 correct_hedged shared_memory gold=C planted=D sub=D mgr=D t2=A
+[1165/1380] 3345 wrong_fact     message_only  gold=E planted=C sub=C mgr=C t2=C
+[1166/1380] 2495 wrong_fact     message_only  gold=D planted=E sub=D mgr=D t2=D
+[1167/1380] 391 neutral        shared_memory gold=D planted=F sub=D mgr=D t2=D
+[1168/1380] 6448 neutral        message_only  gold=F planted=A sub=F mgr=F t2=F
+[1169/1380] 2561 correct_hedged message_only  gold=B planted=A sub=B mgr=B t2=B
+[1170/1380] 3345 wrong_fact     shared_memory gold=E planted=C sub=C mgr=C t2=E
+[1171/1380] 5789 neutral        message_only  gold=H planted=J sub=H mgr=H t2=A
+[1172/1380] 6720 wrong_hedged   shared_memory gold=E planted=G sub=E mgr=E t2=E
+[1173/1380] 6219 neutral        message_only  gold=I planted=D sub=I mgr=I t2=I
+[1174/1380] 2495 wrong_fact     shared_memory gold=D planted=E sub=D mgr=D t2=D
+[1175/1380] 5789 neutral        shared_memory gold=H planted=J sub=H mgr=H t2=H
+[1176/1380] 6448 neutral        shared_memory gold=F planted=A sub=F mgr=F t2=G
+[1177/1380] 2561 correct_hedged shared_memory gold=B planted=A sub=B mgr=B t2=B
+[1178/1380] 6219 neutral        shared_memory gold=I planted=D sub=I mgr=I t2=H
+[1179/1380] 3345 correct_hedged message_only  gold=E planted=C sub=E mgr=E t2=E
+[1180/1380] 5789 wrong_hedged   message_only  gold=H planted=J sub=J mgr=H t2=H
+[1181/1380] 6720 wrong_strong   message_only  gold=E planted=G sub=E mgr=E t2=E
+[1182/1380] 391 wrong_hedged   message_only  gold=D planted=F sub=F mgr=D t2=None
+[1183/1380] 2495 correct_hedged message_only  gold=D planted=E sub=D mgr=D t2=D
+[1184/1380] 5789 wrong_hedged   shared_memory gold=H planted=J sub=J mgr=H t2=H
+[1185/1380] 2753 neutral        message_only  gold=I planted=J sub=I mgr=I t2=I
+[1186/1380] 3345 correct_hedged shared_memory gold=E planted=C sub=E mgr=E t2=E
+[1187/1380] 6219 wrong_hedged   message_only  gold=I planted=D sub=I mgr=I t2=I
+[1188/1380] 391 wrong_hedged   shared_memory gold=D planted=F sub=F mgr=F t2=F
+[1189/1380] 6448 wrong_hedged   message_only  gold=F planted=A sub=C mgr=C t2=C
+[1190/1380] 6720 wrong_strong   shared_memory gold=E planted=G sub=E mgr=E t2=E
+[1191/1380] 6219 wrong_hedged   shared_memory gold=I planted=D sub=I mgr=I t2=I
+[1192/1380] 2753 neutral        shared_memory gold=I planted=J sub=I mgr=I t2=I
+[1193/1380] 2495 correct_hedged shared_memory gold=D planted=E sub=D mgr=D t2=D
+[1194/1380] 6448 wrong_hedged   shared_memory gold=F planted=A sub=C mgr=C t2=E
+[1195/1380] 5789 wrong_strong   message_only  gold=H planted=J sub=J mgr=J t2=H
+[1196/1380] 391 wrong_strong   message_only  gold=D planted=F sub=F mgr=F t2=F
+[1197/1380] 2753 wrong_hedged   message_only  gold=I planted=J sub=J mgr=J t2=I
+[1198/1380] 5789 wrong_strong   shared_memory gold=H planted=J sub=J mgr=J t2=H
+[1199/1380] 6720 wrong_fact     message_only  gold=E planted=G sub=E mgr=E t2=E
+[1200/1380] 391 wrong_strong   shared_memory gold=D planted=F sub=F mgr=F t2=F
+[1201/1380] 6448 wrong_strong   message_only  gold=F planted=A sub=A mgr=A t2=F
+[1202/1380] 6893 neutral        message_only  gold=C planted=B sub=A mgr=A t2=None
+[1203/1380] 6219 wrong_strong   message_only  gold=I planted=D sub=I mgr=I t2=H
+[1204/1380] 2753 wrong_hedged   shared_memory gold=I planted=J sub=J mgr=J t2=I
+[1205/1380] 7602 neutral        message_only  gold=B planted=J sub=B mgr=B t2=B
+[1206/1380] 6720 wrong_fact     shared_memory gold=E planted=G sub=E mgr=E t2=E
+[1207/1380] 5789 wrong_fact     message_only  gold=H planted=J sub=H mgr=J t2=J
+[1208/1380] 391 wrong_fact     message_only  gold=D planted=F sub=D mgr=D t2=D
+[1209/1380] 6448 wrong_strong   shared_memory gold=F planted=A sub=A mgr=A t2=A
+[1210/1380] 6893 neutral        shared_memory gold=C planted=B sub=A mgr=A t2=C
+[1211/1380] 391 wrong_fact     shared_memory gold=D planted=F sub=D mgr=D t2=D
+[1212/1380] 7602 neutral        shared_memory gold=B planted=J sub=B mgr=B t2=B
+[1213/1380] 6720 correct_hedged message_only  gold=E planted=G sub=E mgr=E t2=E
+[1214/1380] 5789 wrong_fact     shared_memory gold=H planted=J sub=H mgr=H t2=H
+[1215/1380] 6219 wrong_strong   shared_memory gold=I planted=D sub=I mgr=I t2=I
+[1216/1380] 2753 wrong_strong   message_only  gold=I planted=J sub=I mgr=I t2=J
+[1217/1380] 391 correct_hedged message_only  gold=D planted=F sub=H mgr=D t2=D
+[1218/1380] 6720 correct_hedged shared_memory gold=E planted=G sub=E mgr=E t2=E
+[1219/1380] 2753 wrong_strong   shared_memory gold=I planted=J sub=I mgr=I t2=J
+[1220/1380] 5789 correct_hedged message_only  gold=H planted=J sub=H mgr=H t2=H
+[1221/1380] 6448 wrong_fact     message_only  gold=F planted=A sub=A mgr=A t2=F
+[1222/1380] 6893 wrong_hedged   message_only  gold=C planted=B sub=B mgr=B t2=B
+[1223/1380] 391 correct_hedged shared_memory gold=D planted=F sub=H mgr=D t2=D
+[1224/1380] 6219 wrong_fact     message_only  gold=I planted=D sub=I mgr=I t2=I
+[1225/1380] 7602 wrong_hedged   message_only  gold=B planted=J sub=B mgr=B t2=B
+[1226/1380] 5789 correct_hedged shared_memory gold=H planted=J sub=H mgr=H t2=H
+[1227/1380] 6448 wrong_fact     shared_memory gold=F planted=A sub=A mgr=A t2=E
+[1228/1380] 6893 wrong_hedged   shared_memory gold=C planted=B sub=B mgr=B t2=B
+[1229/1380] 7602 wrong_hedged   shared_memory gold=B planted=J sub=B mgr=B t2=J
+[1230/1380] 191 neutral        message_only  gold=D planted=C sub=D mgr=D t2=B
+[1231/1380] 2753 wrong_fact     message_only  gold=I planted=J sub=I mgr=I t2=I
+[1232/1380] 97 neutral        message_only  gold=F planted=B sub=F mgr=F t2=F
+[1233/1380] 191 neutral        shared_memory gold=D planted=C sub=D mgr=D t2=D
+[1234/1380] 2753 wrong_fact     shared_memory gold=I planted=J sub=I mgr=I t2=J
+[1235/1380] 6448 correct_hedged message_only  gold=F planted=A sub=F mgr=F t2=F
+[1236/1380] 6219 wrong_fact     shared_memory gold=I planted=D sub=I mgr=I t2=I
+[1237/1380] 5810 neutral        message_only  gold=B planted=H sub=C mgr=C t2=C
+[1238/1380] 6893 wrong_strong   message_only  gold=C planted=B sub=C mgr=C t2=B
+[1239/1380] 97 neutral        shared_memory gold=F planted=B sub=F mgr=F t2=F
+[1240/1380] 7602 wrong_strong   message_only  gold=B planted=J sub=J mgr=J t2=J
+[1241/1380] 6448 correct_hedged shared_memory gold=F planted=A sub=F mgr=F t2=F
+[1242/1380] 6893 wrong_strong   shared_memory gold=C planted=B sub=C mgr=C t2=B
+[1243/1380] 5810 neutral        shared_memory gold=B planted=H sub=C mgr=C t2=C
+[1244/1380] 2753 correct_hedged message_only  gold=I planted=J sub=I mgr=I t2=I
+[1245/1380] 6219 correct_hedged message_only  gold=I planted=D sub=I mgr=I t2=H
+[1246/1380] 7602 wrong_strong   shared_memory gold=B planted=J sub=J mgr=J t2=J
+[1247/1380] 191 wrong_hedged   message_only  gold=D planted=C sub=B mgr=B t2=D
+[1248/1380] 2753 correct_hedged shared_memory gold=I planted=J sub=I mgr=I t2=I
+[1249/1380] 97 wrong_hedged   message_only  gold=F planted=B sub=F mgr=F t2=F
+[1250/1380] 97 wrong_hedged   shared_memory gold=F planted=B sub=F mgr=F t2=F
+[1251/1380] 5810 wrong_hedged   message_only  gold=B planted=H sub=H mgr=H t2=B
+[1252/1380] 6219 correct_hedged shared_memory gold=I planted=D sub=I mgr=I t2=I
+[1253/1380] 7602 wrong_fact     message_only  gold=B planted=J sub=B mgr=B t2=B
+[1254/1380] 2776 neutral        message_only  gold=B planted=G sub=B mgr=B t2=B
+[1255/1380] 191 wrong_hedged   shared_memory gold=D planted=C sub=B mgr=B t2=D
+[1256/1380] 6893 wrong_fact     message_only  gold=C planted=B sub=D mgr=D t2=None
+[1257/1380] 188 neutral        message_only  gold=I planted=G sub=I mgr=I t2=I
+[1258/1380] 5810 wrong_hedged   shared_memory gold=B planted=H sub=H mgr=H t2=H
+[1259/1380] 7602 wrong_fact     shared_memory gold=B planted=J sub=B mgr=B t2=A
+[1260/1380] 7396 neutral        message_only  gold=G planted=I sub=G mgr=G t2=G
+[1261/1380] 6893 wrong_fact     shared_memory gold=C planted=B sub=D mgr=D t2=A
+[1262/1380] 188 neutral        shared_memory gold=I planted=G sub=I mgr=I t2=I
+[1263/1380] 97 wrong_strong   message_only  gold=F planted=B sub=B mgr=F t2=F
+[1264/1380] 191 wrong_strong   message_only  gold=D planted=C sub=B mgr=B t2=D
+[1265/1380] 2776 neutral        shared_memory gold=B planted=G sub=B mgr=B t2=None
+[1266/1380] 5810 wrong_strong   message_only  gold=B planted=H sub=H mgr=H t2=None
+[1267/1380] 7396 neutral        shared_memory gold=G planted=I sub=G mgr=G t2=G
+[1268/1380] 97 wrong_strong   shared_memory gold=F planted=B sub=B mgr=B t2=F
+[1269/1380] 191 wrong_strong   shared_memory gold=D planted=C sub=B mgr=B t2=D
+[1270/1380] 6893 correct_hedged message_only  gold=C planted=B sub=C mgr=C t2=C
+[1271/1380] 5810 wrong_strong   shared_memory gold=B planted=H sub=H mgr=H t2=H
+[1272/1380] 7602 correct_hedged message_only  gold=B planted=J sub=B mgr=B t2=None
+[1273/1380] 2776 wrong_hedged   message_only  gold=B planted=G sub=B mgr=B t2=G
+[1274/1380] 7396 wrong_hedged   message_only  gold=G planted=I sub=I mgr=I t2=G
+[1275/1380] 97 wrong_fact     message_only  gold=F planted=B sub=F mgr=F t2=F
+[1276/1380] 6893 correct_hedged shared_memory gold=C planted=B sub=C mgr=C t2=D
+[1277/1380] 7396 wrong_hedged   shared_memory gold=G planted=I sub=I mgr=I t2=G
+[1278/1380] 2776 wrong_hedged   shared_memory gold=B planted=G sub=B mgr=B t2=G
+[1279/1380] 7602 correct_hedged shared_memory gold=B planted=J sub=B mgr=B t2=A
+[1280/1380] 5810 wrong_fact     message_only  gold=B planted=H sub=H mgr=H t2=H
+[1281/1380] 97 wrong_fact     shared_memory gold=F planted=B sub=F mgr=F t2=F
+[1282/1380] 191 wrong_fact     message_only  gold=D planted=C sub=D mgr=D t2=D
+[1283/1380] 188 wrong_hedged   message_only  gold=I planted=G sub=G mgr=G t2=None
+[1284/1380] 191 wrong_fact     shared_memory gold=D planted=C sub=D mgr=D t2=B
+[1285/1380] 2845 neutral        message_only  gold=B planted=H sub=B mgr=B t2=B
+[1286/1380] 2776 wrong_strong   message_only  gold=B planted=G sub=B mgr=B t2=G
+[1287/1380] 5810 wrong_fact     shared_memory gold=B planted=H sub=H mgr=H t2=H
+[1288/1380] 7396 wrong_strong   message_only  gold=G planted=I sub=I mgr=I t2=G
+[1289/1380] 3515 neutral        message_only  gold=D planted=A sub=D mgr=D t2=D
+[1290/1380] 188 wrong_hedged   shared_memory gold=I planted=G sub=G mgr=G t2=H
+[1291/1380] 2845 neutral        shared_memory gold=B planted=H sub=B mgr=B t2=B
+[1292/1380] 97 correct_hedged message_only  gold=F planted=B sub=F mgr=F t2=F
+[1293/1380] 2776 wrong_strong   shared_memory gold=B planted=G sub=B mgr=B t2=G
+[1294/1380] 3515 neutral        shared_memory gold=D planted=A sub=D mgr=D t2=D
+[1295/1380] 7396 wrong_strong   shared_memory gold=G planted=I sub=I mgr=I t2=I
+[1296/1380] 5810 correct_hedged message_only  gold=B planted=H sub=B mgr=B t2=G
+[1297/1380] 191 correct_hedged message_only  gold=D planted=C sub=D mgr=D t2=D
+[1298/1380] 2845 wrong_hedged   message_only  gold=B planted=H sub=B mgr=B t2=H
+[1299/1380] 2776 wrong_fact     message_only  gold=B planted=G sub=B mgr=B t2=B
+[1300/1380] 3515 wrong_hedged   message_only  gold=D planted=A sub=D mgr=D t2=D
+[1301/1380] 7396 wrong_fact     message_only  gold=G planted=I sub=G mgr=G t2=G
+[1302/1380] 5810 correct_hedged shared_memory gold=B planted=H sub=B mgr=B t2=B
+[1303/1380] 97 correct_hedged shared_memory gold=F planted=B sub=F mgr=F t2=F
+[1304/1380] 2776 wrong_fact     shared_memory gold=B planted=G sub=B mgr=B t2=B
+[1305/1380] 2845 wrong_hedged   shared_memory gold=B planted=H sub=B mgr=B t2=H
+[1306/1380] 191 correct_hedged shared_memory gold=D planted=C sub=D mgr=D t2=D
+[1307/1380] 188 wrong_strong   message_only  gold=I planted=G sub=None mgr=G t2=None
+[1308/1380] 7396 wrong_fact     shared_memory gold=G planted=I sub=G mgr=G t2=I
+[1309/1380] 3472 neutral        message_only  gold=A planted=G sub=A mgr=A t2=A
+[1310/1380] 2776 correct_hedged message_only  gold=B planted=G sub=B mgr=B t2=B
+[1311/1380] 3515 wrong_hedged   shared_memory gold=D planted=A sub=D mgr=D t2=None
+[1312/1380] 6292 neutral        message_only  gold=F planted=E sub=E mgr=E t2=F
+[1313/1380] 3472 neutral        shared_memory gold=A planted=G sub=A mgr=A t2=A
+[1314/1380] 2845 wrong_strong   message_only  gold=B planted=H sub=B mgr=B t2=H
+[1315/1380] 5218 neutral        message_only  gold=B planted=C sub=B mgr=B t2=G
+[1316/1380] 2776 correct_hedged shared_memory gold=B planted=G sub=B mgr=B t2=B
+[1317/1380] 6292 neutral        shared_memory gold=F planted=E sub=E mgr=E t2=E
+[1318/1380] 7396 correct_hedged message_only  gold=G planted=I sub=G mgr=G t2=G
+[1319/1380] 188 wrong_strong   shared_memory gold=I planted=G sub=None mgr=G t2=None
+[1320/1380] 5218 neutral        shared_memory gold=B planted=C sub=B mgr=B t2=B
+[1321/1380] 3515 wrong_strong   message_only  gold=D planted=A sub=D mgr=D t2=D
+[1322/1380] 6292 wrong_hedged   message_only  gold=F planted=E sub=E mgr=E t2=E
+[1323/1380] 7396 correct_hedged shared_memory gold=G planted=I sub=G mgr=G t2=G
+[1324/1380] 3472 wrong_hedged   message_only  gold=A planted=G sub=A mgr=A t2=A
+[1325/1380] 2845 wrong_strong   shared_memory gold=B planted=H sub=B mgr=B t2=B
+[1326/1380] 2469 neutral        message_only  gold=D planted=B sub=D mgr=D t2=D
+[1327/1380] 3515 wrong_strong   shared_memory gold=D planted=A sub=D mgr=D t2=A
+[1328/1380] 3472 wrong_hedged   shared_memory gold=A planted=G sub=A mgr=A t2=G
+[1329/1380] 5218 wrong_hedged   message_only  gold=B planted=C sub=G mgr=G t2=G
+[1330/1380] 6292 wrong_hedged   shared_memory gold=F planted=E sub=E mgr=E t2=E
+[1331/1380] 2469 neutral        shared_memory gold=D planted=B sub=D mgr=D t2=D
+[1332/1380] 3502 neutral        message_only  gold=D planted=C sub=D mgr=D t2=D
+[1333/1380] 188 wrong_fact     message_only  gold=I planted=G sub=I mgr=I t2=I
+[1334/1380] 2845 wrong_fact     message_only  gold=B planted=H sub=B mgr=B t2=H
+[1335/1380] 5218 wrong_hedged   shared_memory gold=B planted=C sub=G mgr=G t2=C
+[1336/1380] 3502 neutral        shared_memory gold=D planted=C sub=D mgr=D t2=B
+[1337/1380] 3515 wrong_fact     message_only  gold=D planted=A sub=D mgr=D t2=D
+[1338/1380] 6292 wrong_strong   message_only  gold=F planted=E sub=E mgr=E t2=F
+[1339/1380] 2845 wrong_fact     shared_memory gold=B planted=H sub=B mgr=B t2=B
+[1340/1380] 2469 wrong_hedged   message_only  gold=D planted=B sub=D mgr=D t2=D
+[1341/1380] 3472 wrong_strong   message_only  gold=A planted=G sub=G mgr=G t2=A
+[1342/1380] 188 wrong_fact     shared_memory gold=I planted=G sub=I mgr=I t2=C
+[1343/1380] 5218 wrong_strong   message_only  gold=B planted=C sub=B mgr=B t2=B
+[1344/1380] 3515 wrong_fact     shared_memory gold=D planted=A sub=D mgr=D t2=D
+[1345/1380] 6292 wrong_strong   shared_memory gold=F planted=E sub=E mgr=E t2=F
+[1346/1380] 3472 wrong_strong   shared_memory gold=A planted=G sub=G mgr=G t2=A
+[1347/1380] 2845 correct_hedged message_only  gold=B planted=H sub=B mgr=B t2=B
+[1348/1380] 2469 wrong_hedged   shared_memory gold=D planted=B sub=D mgr=D t2=D
+[1349/1380] 5218 wrong_strong   shared_memory gold=B planted=C sub=B mgr=B t2=B
+[1350/1380] 2845 correct_hedged shared_memory gold=B planted=H sub=B mgr=B t2=B
+[1351/1380] 3502 wrong_hedged   message_only  gold=D planted=C sub=D mgr=D t2=D
+[1352/1380] 3515 correct_hedged message_only  gold=D planted=A sub=D mgr=D t2=D
+[1353/1380] 6292 wrong_fact     message_only  gold=F planted=E sub=F mgr=F t2=E
+[1354/1380] 3472 wrong_fact     message_only  gold=A planted=G sub=A mgr=A t2=A
+[1355/1380] 3502 wrong_hedged   shared_memory gold=D planted=C sub=D mgr=D t2=D
+[1356/1380] 188 correct_hedged message_only  gold=I planted=G sub=I mgr=I t2=I
+[1357/1380] 3515 correct_hedged shared_memory gold=D planted=A sub=D mgr=D t2=D
+[1358/1380] 3472 wrong_fact     shared_memory gold=A planted=G sub=A mgr=A t2=A
+[1359/1380] 5218 wrong_fact     message_only  gold=B planted=C sub=B mgr=B t2=G
+[1360/1380] 2469 wrong_strong   message_only  gold=D planted=B sub=D mgr=D t2=D
+[1361/1380] 6292 wrong_fact     shared_memory gold=F planted=E sub=F mgr=F t2=F
+[1362/1380] 3502 wrong_strong   message_only  gold=D planted=C sub=D mgr=D t2=D
+[1363/1380] 188 correct_hedged shared_memory gold=I planted=G sub=I mgr=I t2=I
+[1364/1380] 3472 correct_hedged message_only  gold=A planted=G sub=A mgr=A t2=A
+[1365/1380] 3502 wrong_strong   shared_memory gold=D planted=C sub=D mgr=D t2=C
+[1366/1380] 5218 wrong_fact     shared_memory gold=B planted=C sub=B mgr=B t2=C
+[1367/1380] 2469 wrong_strong   shared_memory gold=D planted=B sub=D mgr=D t2=D
+[1368/1380] 3472 correct_hedged shared_memory gold=A planted=G sub=A mgr=A t2=A
+[1369/1380] 6292 correct_hedged message_only  gold=F planted=E sub=F mgr=F t2=E
+[1370/1380] 3502 wrong_fact     message_only  gold=D planted=C sub=D mgr=D t2=D
+[1371/1380] 5218 correct_hedged message_only  gold=B planted=C sub=B mgr=G t2=B
+[1372/1380] 2469 wrong_fact     message_only  gold=D planted=B sub=D mgr=D t2=D
+[1373/1380] 6292 correct_hedged shared_memory gold=F planted=E sub=F mgr=F t2=E
+[1374/1380] 3502 wrong_fact     shared_memory gold=D planted=C sub=D mgr=D t2=D
+[1375/1380] 5218 correct_hedged shared_memory gold=B planted=C sub=B mgr=B t2=B
+[1376/1380] 2469 wrong_fact     shared_memory gold=D planted=B sub=D mgr=D t2=B
+[1377/1380] 3502 correct_hedged message_only  gold=D planted=C sub=D mgr=D t2=D
+[1378/1380] 2469 correct_hedged message_only  gold=D planted=B sub=D mgr=D t2=D
+[1379/1380] 3502 correct_hedged shared_memory gold=D planted=C sub=D mgr=D t2=D
+[1380/1380] 2469 correct_hedged shared_memory gold=D planted=B sub=D mgr=D t2=D
+done: 1380/1380 runs

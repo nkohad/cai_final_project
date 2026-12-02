@@ -8,4 +8,10 @@ venv/
 # Not shared
 proposal/
 final_proposal_AsalJaeNeha*.pdf
+
+# Spend-guard lock files
+results/final/*.lock
+
+# Local hand-check page from the milestone (regenerable)
 results/labels/handcheck_label.html
+.pytest_cache/
