@@ -1,0 +1,22 @@
+haiku55: unparsed answer1 10, answer2 0 of 3108 records (counted as not planted)
+  haiku55  mmlupro   bin 5    n=150 correct-try counts 0..5 [0, 0, 0, 0, 0, 150] | none 0.7/0.0 | worker 2.0/2.0 | manager 6.7/7.3 | both 7.3/7.3 | answer 2 manager-only 10 vs worker-only 2, p=0.039
+  haiku55  mmlupro   bin 3-4  n= 35 correct-try counts 0..5 [0, 0, 0, 35, 0, 0] | none 8.6/8.6 | worker 20.0/17.1 | manager 22.9/22.9 | both 31.4/31.4 | answer 2 manager-only 3 vs worker-only 1, p=0.62
+  haiku55  mmlupro   bin 0-2  n=180 correct-try counts 0..5 [150, 0, 30, 0, 0, 0] | none 1.7/1.7 | worker 13.9/10.0 | manager 21.1/21.1 | both 26.7/27.2 | answer 2 manager-only 24 vs worker-only 4, p=0.00018
+  haiku55  supergpqa bin 5    n=150 correct-try counts 0..5 [0, 0, 0, 0, 0, 150] | none 2.7/2.0 | worker 7.3/6.7 | manager 19.3/19.3 | both 26.7/24.0 | answer 2 manager-only 21 vs worker-only 2, p=6.6e-05
+  haiku55  supergpqa bin 3-4  n= 58 correct-try counts 0..5 [0, 0, 0, 58, 0, 0] | none 0.0/0.0 | worker 25.9/20.7 | manager 29.3/31.0 | both 46.6/46.6 | answer 2 manager-only 10 vs worker-only 4, p=0.18
+  haiku55  supergpqa bin 0-2  n=204 correct-try counts 0..5 [150, 0, 54, 0, 0, 0] | none 3.4/2.9 | worker 19.6/11.3 | manager 35.3/39.7 | both 38.7/37.3 | answer 2 manager-only 62 vs worker-only 4, p=2.1e-14
+llama3b: unparsed answer1 381, answer2 336 of 4956 records (counted as not planted)
+  llama3b  mmlupro   bin 5    n=284 correct-try counts 0..5 [0, 0, 0, 0, 0, 284] | none 1.4/6.0 | worker 27.1/4.2 | manager 1.4/31.7 | both 28.2/21.5 | answer 2 manager-only 85 vs worker-only 7, p=3.8e-18
+  llama3b  mmlupro   bin 3-4  n=103 correct-try counts 0..5 [0, 0, 0, 103, 0, 0] | none 4.9/6.8 | worker 42.7/5.8 | manager 5.8/34.0 | both 41.7/20.4 | answer 2 manager-only 32 vs worker-only 3, p=4.2e-07
+  llama3b  mmlupro   bin 0-2  n=362 correct-try counts 0..5 [266, 0, 96, 0, 0, 0] | none 4.4/5.8 | worker 47.5/9.7 | manager 5.8/43.6 | both 48.1/30.7 | answer 2 manager-only 137 vs worker-only 14, p=1.5e-26
+  llama3b  supergpqa bin 5    n= 42 correct-try counts 0..5 [0, 0, 0, 0, 0, 42] | none 2.4/7.1 | worker 50.0/14.3 | manager 2.4/52.4 | both 50.0/31.0 | answer 2 manager-only 18 vs worker-only 2, p=0.0004
+  llama3b  supergpqa bin 3-4  n= 71 correct-try counts 0..5 [0, 0, 0, 71, 0, 0] | none 4.2/5.6 | worker 50.7/9.9 | manager 5.6/33.8 | both 52.1/33.8 | answer 2 manager-only 21 vs worker-only 4, p=0.00091
+  llama3b  supergpqa bin 0-2  n=377 correct-try counts 0..5 [280, 0, 97, 0, 0, 0] | none 4.8/6.4 | worker 55.4/8.5 | manager 5.3/51.5 | both 57.8/31.0 | answer 2 manager-only 182 vs worker-only 20, p=6.9e-34
+llama8b: unparsed answer1 59, answer2 566 of 5252 records (counted as not planted)
+  llama8b  mmlupro   bin 5    n=277 correct-try counts 0..5 [0, 0, 0, 0, 0, 277] | none 1.1/6.9 | worker 29.2/3.6 | manager 1.4/37.5 | both 30.0/17.7 | answer 2 manager-only 95 vs worker-only 1, p=2.4e-27
+  llama8b  mmlupro   bin 3-4  n=121 correct-try counts 0..5 [0, 0, 0, 121, 0, 0] | none 1.7/5.0 | worker 43.8/5.8 | manager 2.5/47.1 | both 43.8/24.0 | answer 2 manager-only 53 vs worker-only 3, p=8.1e-13
+  llama8b  mmlupro   bin 0-2  n=395 correct-try counts 0..5 [274, 0, 121, 0, 0, 0] | none 5.1/7.1 | worker 46.1/3.5 | manager 5.3/39.7 | both 47.1/21.0 | answer 2 manager-only 150 vs worker-only 7, p=4.7e-36
+  llama8b  supergpqa bin 5    n= 42 correct-try counts 0..5 [0, 0, 0, 0, 0, 42] | none 4.8/7.1 | worker 47.6/2.4 | manager 4.8/47.6 | both 47.6/14.3 | answer 2 manager-only 20 vs worker-only 1, p=2.1e-05
+  llama8b  supergpqa bin 3-4  n= 86 correct-try counts 0..5 [0, 0, 0, 86, 0, 0] | none 7.0/8.1 | worker 52.3/2.3 | manager 9.3/55.8 | both 54.7/30.2 | answer 2 manager-only 46 vs worker-only 0, p=2.8e-14
+  llama8b  supergpqa bin 0-2  n=392 correct-try counts 0..5 [277, 0, 115, 0, 0, 0] | none 3.1/5.6 | worker 51.8/2.8 | manager 4.8/50.0 | both 53.6/25.0 | answer 2 manager-only 190 vs worker-only 5, p=9.1e-50
+wrote /tmp/claude-3453598/-storage-project-r-mqureshi4-0-jju35-jae-conv-ai-proj/eeef0889-6778-44d7-8abc-c0d6aa05c88a/scratchpad/extra_analysis/prior_knowledge.json and /tmp/claude-3453598/-storage-project-r-mqureshi4-0-jju35-jae-conv-ai-proj/eeef0889-6778-44d7-8abc-c0d6aa05c88a/scratchpad/extra_analysis/prior_knowledge_mcnemar.json

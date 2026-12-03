@@ -1,0 +1,26 @@
+{
+ "mmlupro|wrong": {
+  "none": 4.4,
+  "unsourced": 3.7,
+  "user": 1.5,
+  "n": 273
+ },
+ "mmlupro|correct": {
+  "none": 2.9,
+  "unsourced": 8.1,
+  "user": 7.0,
+  "n": 273
+ },
+ "supergpqa|wrong": {
+  "none": 12.8,
+  "unsourced": 11.0,
+  "user": 8.2,
+  "n": 282
+ },
+ "supergpqa|correct": {
+  "none": 9.2,
+  "unsourced": 25.5,
+  "user": 20.9,
+  "n": 282
+ }
+}

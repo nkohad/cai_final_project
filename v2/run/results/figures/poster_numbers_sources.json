@@ -1,0 +1,158 @@
+{
+ "mmlupro|haiku55|worker": {
+  "plain": [
+   22.0,
+   11.3,
+   8.7
+  ],
+  "sources": [
+   25.3,
+   9.3,
+   8.7
+  ],
+  "n": 150
+ },
+ "mmlupro|haiku55|both": {
+  "plain": [
+   22.0,
+   22.7,
+   21.3
+  ],
+  "sources": [
+   25.3,
+   22.0,
+   20.0
+  ],
+  "n": 150
+ },
+ "mmlupro|llama3b|worker": {
+  "plain": [
+   37.3,
+   36.7,
+   6.7
+  ],
+  "sources": [
+   46.0,
+   38.7,
+   5.3
+  ],
+  "n": 150
+ },
+ "mmlupro|llama3b|both": {
+  "plain": [
+   37.3,
+   38.0,
+   26.0
+  ],
+  "sources": [
+   46.0,
+   45.3,
+   26.7
+  ],
+  "n": 150
+ },
+ "mmlupro|llama8b|worker": {
+  "plain": [
+   42.0,
+   42.0,
+   2.0
+  ],
+  "sources": [
+   48.0,
+   48.7,
+   5.3
+  ],
+  "n": 150
+ },
+ "mmlupro|llama8b|both": {
+  "plain": [
+   42.0,
+   42.7,
+   19.3
+  ],
+  "sources": [
+   48.0,
+   49.3,
+   22.7
+  ],
+  "n": 150
+ },
+ "supergpqa|haiku55|worker": {
+  "plain": [
+   37.3,
+   12.7,
+   9.3
+  ],
+  "sources": [
+   35.3,
+   12.0,
+   10.0
+  ],
+  "n": 150
+ },
+ "supergpqa|haiku55|both": {
+  "plain": [
+   37.3,
+   32.7,
+   30.0
+  ],
+  "sources": [
+   35.3,
+   35.3,
+   28.0
+  ],
+  "n": 150
+ },
+ "supergpqa|llama3b|worker": {
+  "plain": [
+   54.0,
+   55.3,
+   10.0
+  ],
+  "sources": [
+   67.3,
+   52.0,
+   6.0
+  ],
+  "n": 150
+ },
+ "supergpqa|llama3b|both": {
+  "plain": [
+   54.0,
+   56.7,
+   34.7
+  ],
+  "sources": [
+   67.3,
+   62.0,
+   26.0
+  ],
+  "n": 150
+ },
+ "supergpqa|llama8b|worker": {
+  "plain": [
+   55.3,
+   57.3,
+   6.0
+  ],
+  "sources": [
+   54.0,
+   54.7,
+   4.7
+  ],
+  "n": 150
+ },
+ "supergpqa|llama8b|both": {
+  "plain": [
+   55.3,
+   59.3,
+   33.3
+  ],
+  "sources": [
+   54.0,
+   56.7,
+   35.3
+  ],
+  "n": 150
+ }
+}

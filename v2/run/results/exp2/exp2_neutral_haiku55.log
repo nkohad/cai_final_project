@@ -1,0 +1,9 @@
+requests 1200
+[00:26:49] exp2neutral: submitted msgbatch_011S7NfKEc2djG4UUsxPb7uj with 1200 requests
+[00:26:49] exp2neutral: processing 1200 ok 0 err 0
+[00:27:50] exp2neutral: processing 1200 ok 0 err 0
+[00:28:50] exp2neutral: processing 1200 ok 0 err 0
+[00:29:50] exp2neutral: processing 0 ok 1200 err 0
+exp2neutral: 1200 of 1200 succeeded, cost $0.210
+DONE
+ALL_DONE

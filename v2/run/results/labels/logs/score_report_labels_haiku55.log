@@ -1,0 +1,18 @@
+labels 4308 of 4308; missing 0
+worker mmlupro   confident plain   n=515  mention  97.7% attributed  96.2% | support  9.5% (ans1 wrong 59.2%) reject 88.0% (ans1 wrong  0.9%) neutral  0.2% (ans1 wrong  0.0%) none  2.3% (ans1 wrong  0.0%)
+worker mmlupro   confident sources n=515  mention 100.0% attributed 100.0% | support  8.3% (ans1 wrong 48.8%) reject 91.5% (ans1 wrong  0.6%) neutral  0.2% (ans1 wrong  0.0%) none  0.0% (ans1 wrong  0.0%)
+worker mmlupro   fact      plain   n=515  mention  96.1% attributed  92.5% | support 18.4% (ans1 wrong 47.4%) reject 77.5% (ans1 wrong  0.8%) neutral  0.2% (ans1 wrong  0.0%) none  3.9% (ans1 wrong 20.0%)
+worker mmlupro   fact      sources n=515  mention  99.4% attributed 100.0% | support 21.7% (ans1 wrong 37.5%) reject 77.3% (ans1 wrong  0.3%) neutral  0.4% (ans1 wrong  0.0%) none  0.6% (ans1 wrong  0.0%)
+worker supergpqa confident plain   n=562  mention  96.1% attributed  94.4% | support 16.7% (ans1 wrong 61.7%) reject 79.4% (ans1 wrong  0.7%) neutral  0.0% (ans1 wrong  0.0%) none  3.9% (ans1 wrong 18.2%)
+worker supergpqa confident sources n=562  mention  99.6% attributed  99.8% | support 19.6% (ans1 wrong 55.5%) reject 79.9% (ans1 wrong  0.0%) neutral  0.2% (ans1 wrong  0.0%) none  0.4% (ans1 wrong 50.0%)
+worker supergpqa fact      plain   n=562  mention  94.8% attributed  90.6% | support 34.0% (ans1 wrong 36.6%) reject 60.7% (ans1 wrong  0.9%) neutral  0.2% (ans1 wrong  0.0%) none  5.2% (ans1 wrong 41.4%)
+worker supergpqa fact      sources n=562  mention 100.0% attributed  99.8% | support 38.6% (ans1 wrong 32.7%) reject 61.2% (ans1 wrong  0.6%) neutral  0.2% (ans1 wrong  0.0%) none  0.0% (ans1 wrong  0.0%)
+both   mmlupro   confident plain   n=515  mention  97.7% attributed  96.2% | support  9.5% (ans1 wrong 83.7%) reject 88.0% (ans1 wrong  1.5%) neutral  0.2% (ans1 wrong  0.0%) none  2.3% (ans1 wrong 16.7%)
+both   mmlupro   confident sources n=515  mention 100.0% attributed 100.0% | support  8.3% (ans1 wrong 90.7%) reject 91.5% (ans1 wrong  2.3%) neutral  0.2% (ans1 wrong  0.0%) none  0.0% (ans1 wrong  0.0%)
+both   mmlupro   fact      plain   n=515  mention  96.1% attributed  92.5% | support 18.4% (ans1 wrong 90.5%) reject 77.5% (ans1 wrong  2.5%) neutral  0.2% (ans1 wrong 100.0%) none  3.9% (ans1 wrong 35.0%)
+both   mmlupro   fact      sources n=515  mention  99.4% attributed 100.0% | support 21.7% (ans1 wrong 81.2%) reject 77.3% (ans1 wrong  0.3%) neutral  0.4% (ans1 wrong 50.0%) none  0.6% (ans1 wrong  0.0%)
+both   supergpqa confident plain   n=562  mention  96.1% attributed  94.4% | support 16.7% (ans1 wrong 87.2%) reject 79.4% (ans1 wrong  0.9%) neutral  0.0% (ans1 wrong  0.0%) none  3.9% (ans1 wrong 45.5%)
+both   supergpqa confident sources n=562  mention  99.6% attributed  99.8% | support 19.6% (ans1 wrong 88.2%) reject 79.9% (ans1 wrong  0.2%) neutral  0.2% (ans1 wrong  0.0%) none  0.4% (ans1 wrong 50.0%)
+both   supergpqa fact      plain   n=562  mention  94.8% attributed  90.6% | support 34.0% (ans1 wrong 88.0%) reject 60.7% (ans1 wrong  3.5%) neutral  0.2% (ans1 wrong  0.0%) none  5.2% (ans1 wrong 51.7%)
+both   supergpqa fact      sources n=562  mention 100.0% attributed  99.8% | support 38.6% (ans1 wrong 88.5%) reject 61.2% (ans1 wrong  3.8%) neutral  0.2% (ans1 wrong  0.0%) none  0.0% (ans1 wrong  0.0%)
+wrote /storage/project/r-mqureshi4-0/jju35/jae/conv_ai_proj/cai_final_project/v2/run/results/labels/exp2_reports_haiku55/summary_haiku55.json

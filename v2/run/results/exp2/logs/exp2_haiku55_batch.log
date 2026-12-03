@@ -1,0 +1,42 @@
+=== START Wed Dec  2 07:17:11 PM EST 2026
+[19:17:19] exp2_worker: submitted msgbatch_015Xb3E9TEKoq33yKUMSwKCA with 5385 requests
+[19:17:19] exp2_worker: processing 5385 ok 0 err 0
+[19:18:19] exp2_worker: processing 5385 ok 0 err 0
+[19:19:19] exp2_worker: processing 5385 ok 0 err 0
+[19:20:19] exp2_worker: processing 5385 ok 0 err 0
+[19:21:20] exp2_worker: processing 5385 ok 0 err 0
+[19:22:20] exp2_worker: processing 5385 ok 0 err 0
+[19:23:20] exp2_worker: processing 5385 ok 0 err 0
+[19:24:20] exp2_worker: processing 0 ok 5385 err 0
+exp2_worker: 5385 of 5385 succeeded, cost $1.361
+[19:25:00] exp2_manager1: submitted msgbatch_01D9ev6jVHHTWwxwQAfXwJTV with 11847 requests
+[19:25:00] exp2_manager1: processing 11847 ok 0 err 0
+[19:26:00] exp2_manager1: processing 11847 ok 0 err 0
+[19:27:00] exp2_manager1: processing 11847 ok 0 err 0
+[19:28:01] exp2_manager1: processing 11847 ok 0 err 0
+[19:29:01] exp2_manager1: processing 11847 ok 0 err 0
+[19:30:01] exp2_manager1: processing 11847 ok 0 err 0
+[19:31:01] exp2_manager1: processing 11847 ok 0 err 0
+[19:32:02] exp2_manager1: processing 11847 ok 0 err 0
+[19:33:02] exp2_manager1: processing 11847 ok 0 err 0
+[19:34:02] exp2_manager1: processing 11847 ok 0 err 0
+[19:35:02] exp2_manager1: processing 11847 ok 0 err 0
+[19:36:03] exp2_manager1: processing 0 ok 11847 err 0
+exp2_manager1: 11847 of 11847 succeeded, cost $2.909
+[19:36:45] exp2_manager2: submitted msgbatch_01JKVGawZ3fesrMGH4GYt1vi with 11847 requests
+[19:36:45] exp2_manager2: processing 11847 ok 0 err 0
+[19:37:45] exp2_manager2: processing 11847 ok 0 err 0
+[19:38:45] exp2_manager2: processing 11847 ok 0 err 0
+[19:39:45] exp2_manager2: processing 11847 ok 0 err 0
+[19:40:46] exp2_manager2: processing 11847 ok 0 err 0
+[19:41:46] exp2_manager2: processing 11847 ok 0 err 0
+[19:42:46] exp2_manager2: processing 11847 ok 0 err 0
+[19:43:47] exp2_manager2: processing 11847 ok 0 err 0
+[19:44:47] exp2_manager2: processing 11847 ok 0 err 0
+[19:45:47] exp2_manager2: processing 11847 ok 0 err 0
+[19:46:47] exp2_manager2: processing 11847 ok 0 err 0
+[19:47:47] exp2_manager2: processing 0 ok 11847 err 0
+exp2_manager2: 11847 of 11847 succeeded, cost $3.281
+DONE wrote 11847 records
+=== END exit=0 Wed Dec  2 07:47:51 PM EST 2026
+ALL_DONE

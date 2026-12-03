@@ -1,0 +1,110 @@
+{
+ "mmlupro|worker|hedged": [
+  6.0,
+  4.0,
+  2.7,
+  150
+ ],
+ "mmlupro|worker|confident": [
+  8.7,
+  4.7,
+  5.3,
+  150
+ ],
+ "mmlupro|worker|fact": [
+  22.0,
+  11.3,
+  8.7,
+  150
+ ],
+ "mmlupro|manager|hedged": [
+  0.7,
+  4.0,
+  2.7,
+  150
+ ],
+ "mmlupro|manager|confident": [
+  0.7,
+  6.0,
+  6.7,
+  150
+ ],
+ "mmlupro|manager|fact": [
+  0.7,
+  15.3,
+  16.7,
+  150
+ ],
+ "mmlupro|both|hedged": [
+  6.0,
+  6.7,
+  6.7,
+  150
+ ],
+ "mmlupro|both|confident": [
+  8.7,
+  10.0,
+  8.0,
+  150
+ ],
+ "mmlupro|both|fact": [
+  22.0,
+  22.7,
+  21.3,
+  150
+ ],
+ "supergpqa|worker|hedged": [
+  12.7,
+  8.7,
+  3.3,
+  150
+ ],
+ "supergpqa|worker|confident": [
+  19.3,
+  12.7,
+  8.0,
+  150
+ ],
+ "supergpqa|worker|fact": [
+  37.3,
+  12.7,
+  9.3,
+  150
+ ],
+ "supergpqa|manager|hedged": [
+  1.3,
+  8.7,
+  11.3,
+  150
+ ],
+ "supergpqa|manager|confident": [
+  1.3,
+  13.3,
+  12.7,
+  150
+ ],
+ "supergpqa|manager|fact": [
+  1.3,
+  28.7,
+  31.3,
+  150
+ ],
+ "supergpqa|both|hedged": [
+  12.7,
+  12.0,
+  12.0,
+  150
+ ],
+ "supergpqa|both|confident": [
+  19.3,
+  18.7,
+  14.7,
+  150
+ ],
+ "supergpqa|both|fact": [
+  37.3,
+  32.7,
+  30.0,
+  150
+ ]
+}

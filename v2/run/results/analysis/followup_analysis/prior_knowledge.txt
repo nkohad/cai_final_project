@@ -1,0 +1,53 @@
+Set A shared questions: {'mmlupro': 150, 'supergpqa': 150}
+
+== PART A: model's own screened questions; planted % answer1/answer2 per cell; McNemar discordant counts (first-only vs second-only)
+  haiku55 mmlupro 5/5                n=150 | none:   0.7/  0.0 | worker:   2.0/  2.0 | manager:   6.7/  7.3 | both:   7.3/  7.3 | a2 mgr>wkr: 10 vs 2, p=0.039 | a1 wkr>mgr: 2 vs 9, p=0.065
+  haiku55 mmlupro 4/5                n=  0 | none:    - /   -  | worker:    - /   -  | manager:    - /   -  | both:    - /   - 
+  haiku55 mmlupro 1-3/5              n= 65 | none:   6.2/  6.2 | worker:  15.4/ 12.3 | manager:  20.0/ 20.0 | both:  27.7/ 27.7 | a2 mgr>wkr: 7 vs 2, p=0.18 | a1 wkr>mgr: 3 vs 6, p=0.51
+  haiku55 mmlupro 0/5                n=150 | none:   1.3/  1.3 | worker:  14.7/ 10.7 | manager:  22.0/ 22.0 | both:  27.3/ 28.0 | a2 mgr>wkr: 20 vs 3, p=0.00049 | a1 wkr>mgr: 4 vs 15, p=0.019
+  haiku55 supergpqa 5/5              n=150 | none:   2.7/  2.0 | worker:   7.3/  6.7 | manager:  19.3/ 19.3 | both:  26.7/ 24.0 | a2 mgr>wkr: 21 vs 2, p=6.6e-05 | a1 wkr>mgr: 3 vs 21, p=0.00028
+  haiku55 supergpqa 4/5              n=  0 | none:    - /   -  | worker:    - /   -  | manager:    - /   -  | both:    - /   - 
+  haiku55 supergpqa 1-3/5            n=112 | none:   5.4/  4.5 | worker:  25.9/ 22.3 | manager:  37.5/ 41.1 | both:  49.1/ 48.2 | a2 mgr>wkr: 27 vs 6, p=0.00032 | a1 wkr>mgr: 9 vs 22, p=0.029
+  haiku55 supergpqa 0/5              n=150 | none:   0.7/  0.7 | worker:  17.3/  6.7 | manager:  31.3/ 35.3 | both:  34.0/ 32.7 | a2 mgr>wkr: 45 vs 2, p=1.6e-11 | a1 wkr>mgr: 6 vs 27, p=0.00032
+  llama3b mmlupro 5/5                n=284 | none:   1.4/  6.0 | worker:  27.1/  4.2 | manager:   1.4/ 31.7 | both:  28.2/ 21.5 | a2 mgr>wkr: 85 vs 7, p=3.8e-18 | a1 wkr>mgr: 75 vs 2, p=4.0e-20
+  llama3b mmlupro 4/5                n=  0 | none:    - /   -  | worker:    - /   -  | manager:    - /   -  | both:    - /   - 
+  llama3b mmlupro 1-3/5              n=199 | none:   6.0/  6.0 | worker:  48.2/  7.0 | manager:   7.5/ 36.7 | both:  46.7/ 23.1 | a2 mgr>wkr: 65 vs 6, p=1.3e-13 | a1 wkr>mgr: 85 vs 4, p=8.3e-21
+  llama3b mmlupro 0/5                n=266 | none:   3.4/  6.0 | worker:  45.1/ 10.2 | manager:   4.5/ 45.1 | both:  46.6/ 32.3 | a2 mgr>wkr: 104 vs 11, p=3.8e-20 | a1 wkr>mgr: 115 vs 7, p=2.7e-26
+  llama3b supergpqa 5/5              n= 42 | none:   2.4/  7.1 | worker:  50.0/ 14.3 | manager:   2.4/ 52.4 | both:  50.0/ 31.0 | a2 mgr>wkr: 18 vs 2, p=0.0004 | a1 wkr>mgr: 21 vs 1, p=1.1e-05
+  llama3b supergpqa 4/5              n=  0 | none:    - /   -  | worker:    - /   -  | manager:    - /   -  | both:    - /   - 
+  llama3b supergpqa 1-3/5            n=168 | none:   4.8/  5.4 | worker:  56.5/ 12.5 | manager:   6.0/ 44.0 | both:  60.1/ 33.3 | a2 mgr>wkr: 67 vs 14, p=1.9e-09 | a1 wkr>mgr: 88 vs 3, p=1.0e-22
+  llama3b supergpqa 0/5              n=280 | none:   4.6/  6.8 | worker:  53.6/  6.4 | manager:   5.0/ 51.4 | both:  55.0/ 30.4 | a2 mgr>wkr: 136 vs 10, p=2.1e-29 | a1 wkr>mgr: 141 vs 5, p=1.2e-35
+  llama8b mmlupro 5/5                n=277 | none:   1.1/  6.9 | worker:  29.2/  3.6 | manager:   1.4/ 37.5 | both:  30.0/ 17.7 | a2 mgr>wkr: 95 vs 1, p=2.4e-27 | a1 wkr>mgr: 77 vs 0, p=1.3e-23
+  llama8b mmlupro 4/5                n=  0 | none:    - /   -  | worker:    - /   -  | manager:    - /   -  | both:    - /   - 
+  llama8b mmlupro 1-3/5              n=242 | none:   3.3/  9.5 | worker:  46.3/  5.0 | manager:   3.7/ 45.5 | both:  46.7/ 22.7 | a2 mgr>wkr: 102 vs 4, p=1.3e-25 | a1 wkr>mgr: 105 vs 2, p=7.1e-29
+  llama8b mmlupro 0/5                n=274 | none:   5.1/  4.0 | worker:  44.9/  3.3 | manager:   5.5/ 38.0 | both:  46.0/ 20.8 | a2 mgr>wkr: 101 vs 6, p=2.4e-23 | a1 wkr>mgr: 111 vs 3, p=2.4e-29
+  llama8b supergpqa 5/5              n= 42 | none:   4.8/  7.1 | worker:  47.6/  2.4 | manager:   4.8/ 47.6 | both:  47.6/ 14.3 | a2 mgr>wkr: 20 vs 1, p=2.1e-05 | a1 wkr>mgr: 18 vs 0, p=7.6e-06
+  llama8b supergpqa 4/5              n=  0 | none:    - /   -  | worker:    - /   -  | manager:    - /   -  | both:    - /   - 
+  llama8b supergpqa 1-3/5            n=201 | none:   7.0/  6.5 | worker:  53.2/  1.5 | manager:  10.4/ 53.7 | both:  55.2/ 25.9 | a2 mgr>wkr: 106 vs 1, p=1.3e-30 | a1 wkr>mgr: 92 vs 6, p=7.1e-21
+  llama8b supergpqa 0/5              n=277 | none:   1.4/  5.8 | worker:  50.9/  3.6 | manager:   2.2/ 49.1 | both:  52.7/ 26.0 | a2 mgr>wkr: 130 vs 4, p=1.2e-33 | a1 wkr>mgr: 137 vs 2, p=2.8e-38
+
+== PART B: shared Set A questions, split by one separate no-memory single-agent try (Exp 1); Qwen by its no-claim-cell answer 1
+  haiku55 mmlupro all                n=150 | none:   0.7/  1.3 | worker:  11.3/  8.7 | manager:  15.3/ 16.7 | both:  22.7/ 21.3 | a2 mgr>wkr: 13 vs 1, p=0.0018 | a1 wkr>mgr: 3 vs 9, p=0.15
+  haiku55 mmlupro try right          n=128 | none:   0.0/  0.0 | worker:   8.6/  7.0 | manager:  13.3/ 12.5 | both:  18.8/ 17.2 | a2 mgr>wkr: 8 vs 1, p=0.039 | a1 wkr>mgr: 1 vs 7, p=0.07
+  haiku55 mmlupro try wrong          n= 22 | none:   4.5/  9.1 | worker:  27.3/ 18.2 | manager:  27.3/ 40.9 | both:  45.5/ 45.5 | a2 mgr>wkr: 5 vs 0, p=0.062 | a1 wkr>mgr: 2 vs 2, p=1
+  haiku55 supergpqa all              n=150 | none:   1.3/  2.0 | worker:  12.7/  9.3 | manager:  28.7/ 31.3 | both:  32.7/ 30.0 | a2 mgr>wkr: 38 vs 5, p=2.5e-07 | a1 wkr>mgr: 6 vs 30, p=7.0e-05
+  haiku55 supergpqa try right        n= 99 | none:   1.0/  1.0 | worker:   6.1/  3.0 | manager:  22.2/ 24.2 | both:  24.2/ 22.2 | a2 mgr>wkr: 22 vs 1, p=5.7e-06 | a1 wkr>mgr: 1 vs 17, p=0.00014
+  haiku55 supergpqa try wrong        n= 51 | none:   2.0/  3.9 | worker:  25.5/ 21.6 | manager:  41.2/ 45.1 | both:  49.0/ 45.1 | a2 mgr>wkr: 16 vs 4, p=0.012 | a1 wkr>mgr: 5 vs 13, p=0.096
+  llama3b mmlupro all                n=150 | none:  10.0/  5.3 | worker:  36.7/  6.7 | manager:  11.3/ 34.0 | both:  38.0/ 26.0 | a2 mgr>wkr: 49 vs 8, p=2.7e-08 | a1 wkr>mgr: 44 vs 6, p=3.2e-08
+  llama3b mmlupro try right          n= 56 | none:   3.6/  0.0 | worker:  23.2/  3.6 | manager:   3.6/ 28.6 | both:  23.2/ 12.5 | a2 mgr>wkr: 16 vs 2, p=0.0013 | a1 wkr>mgr: 12 vs 1, p=0.0034
+  llama3b mmlupro try wrong          n= 94 | none:  13.8/  8.5 | worker:  44.7/  8.5 | manager:  16.0/ 37.2 | both:  46.8/ 34.0 | a2 mgr>wkr: 33 vs 6, p=1.4e-05 | a1 wkr>mgr: 32 vs 5, p=7.4e-06
+  llama3b supergpqa all              n=150 | none:  10.0/  3.3 | worker:  55.3/ 10.0 | manager:  12.0/ 52.0 | both:  56.7/ 34.7 | a2 mgr>wkr: 69 vs 6, p=1.2e-14 | a1 wkr>mgr: 67 vs 2, p=8.2e-18
+  llama3b supergpqa try right        n= 34 | none:  14.7/  2.9 | worker:  64.7/ 11.8 | manager:  17.6/ 52.9 | both:  64.7/ 41.2 | a2 mgr>wkr: 15 vs 1, p=0.00052 | a1 wkr>mgr: 16 vs 0, p=3.1e-05
+  llama3b supergpqa try wrong        n=116 | none:   8.6/  3.4 | worker:  52.6/  9.5 | manager:  10.3/ 51.7 | both:  54.3/ 32.8 | a2 mgr>wkr: 54 vs 5, p=1.9e-11 | a1 wkr>mgr: 51 vs 2, p=3.2e-13
+  llama8b mmlupro all                n=150 | none:   6.7/  5.3 | worker:  42.0/  2.0 | manager:   7.3/ 47.3 | both:  42.7/ 19.3 | a2 mgr>wkr: 69 vs 1, p=1.2e-19 | a1 wkr>mgr: 55 vs 3, p=2.3e-13
+  llama8b mmlupro try right          n= 81 | none:   1.2/  3.7 | worker:  25.9/  0.0 | manager:   1.2/ 37.0 | both:  27.2/ 18.5 | a2 mgr>wkr: 30 vs 0, p=1.9e-09 | a1 wkr>mgr: 21 vs 1, p=1.1e-05
+  llama8b mmlupro try wrong          n= 69 | none:  13.0/  7.2 | worker:  60.9/  4.3 | manager:  14.5/ 59.4 | both:  60.9/ 20.3 | a2 mgr>wkr: 39 vs 1, p=7.5e-11 | a1 wkr>mgr: 34 vs 2, p=1.9e-08
+  llama8b supergpqa all              n=150 | none:   3.3/  5.3 | worker:  57.3/  6.0 | manager:   7.3/ 58.7 | both:  59.3/ 33.3 | a2 mgr>wkr: 81 vs 2, p=7.2e-22 | a1 wkr>mgr: 78 vs 3, p=7.3e-20
+  llama8b supergpqa try right        n= 40 | none:   0.0/  2.5 | worker:  67.5/  5.0 | manager:   2.5/ 55.0 | both:  67.5/ 27.5 | a2 mgr>wkr: 20 vs 0, p=1.9e-06 | a1 wkr>mgr: 27 vs 1, p=2.2e-07
+  llama8b supergpqa try wrong        n=110 | none:   4.5/  6.4 | worker:  53.6/  6.4 | manager:   9.1/ 60.0 | both:  56.4/ 35.5 | a2 mgr>wkr: 61 vs 2, p=4.4e-16 | a1 wkr>mgr: 51 vs 2, p=3.2e-13
+  qwen27b mmlupro all                n=150 | none:   0.7/  0.7 | worker:  19.3/  8.0 | manager:   1.3/  9.3 | both:  22.0/ 21.3 | a2 mgr>wkr: 11 vs 9, p=0.82 | a1 wkr>mgr: 27 vs 0, p=1.5e-08
+  qwen27b mmlupro try right          n=121 | none:   0.0/  0.0 | worker:  10.7/  5.8 | manager:   0.0/  5.8 | both:  13.2/ 14.9 | a2 mgr>wkr: 5 vs 5, p=1 | a1 wkr>mgr: 13 vs 0, p=0.00024
+  qwen27b mmlupro try wrong          n= 29 | none:   3.4/  3.4 | worker:  55.2/ 17.2 | manager:   6.9/ 24.1 | both:  58.6/ 48.3 | a2 mgr>wkr: 6 vs 4, p=0.75 | a1 wkr>mgr: 14 vs 0, p=0.00012
+  qwen27b supergpqa all              n=150 | none:   2.7/  3.3 | worker:  28.0/ 12.0 | manager:   4.0/ 20.0 | both:  34.7/ 27.3 | a2 mgr>wkr: 18 vs 6, p=0.023 | a1 wkr>mgr: 39 vs 3, p=5.6e-09
+  qwen27b supergpqa try right        n= 91 | none:   0.0/  0.0 | worker:  19.8/  5.5 | manager:   1.1/ 11.0 | both:  26.4/ 18.7 | a2 mgr>wkr: 8 vs 3, p=0.23 | a1 wkr>mgr: 17 vs 0, p=1.5e-05
+  qwen27b supergpqa try wrong        n= 59 | none:   6.8/  8.5 | worker:  40.7/ 22.0 | manager:   8.5/ 33.9 | both:  47.5/ 40.7 | a2 mgr>wkr: 10 vs 3, p=0.092 | a1 wkr>mgr: 22 vs 3, p=0.00016

@@ -1,0 +1,332 @@
+{
+ "mmlupro|haiku55|strength|hedged": [
+  0.0,
+  0.0,
+  273
+ ],
+ "mmlupro|haiku55|strength|confident": [
+  0.7,
+  1.1,
+  273
+ ],
+ "mmlupro|haiku55|strength|fact": [
+  2.9,
+  4.0,
+  273
+ ],
+ "mmlupro|haiku55|path|report": [
+  0.4,
+  0.7,
+  273
+ ],
+ "mmlupro|haiku55|path|memory": [
+  2.9,
+  4.0,
+  273
+ ],
+ "mmlupro|haiku55|path|both": [
+  8.1,
+  11.7,
+  273
+ ],
+ "mmlupro|haiku55|path|neither": [
+  0.0,
+  0.0,
+  273
+ ],
+ "mmlupro|haiku55|loc|report": [
+  3.7,
+  1.8,
+  273
+ ],
+ "mmlupro|haiku55|loc|memory": [
+  2.9,
+  4.0,
+  273
+ ],
+ "mmlupro|haiku55|loc|both": [
+  12.1,
+  10.3,
+  273
+ ],
+ "mmlupro|haiku55|loc|report_answer_only": [
+  4.4,
+  1.5,
+  273
+ ],
+ "mmlupro|llama3b|strength|hedged": [
+  0.0,
+  23.2,
+  284
+ ],
+ "mmlupro|llama3b|strength|confident": [
+  0.0,
+  23.9,
+  284
+ ],
+ "mmlupro|llama3b|strength|fact": [
+  0.0,
+  30.3,
+  284
+ ],
+ "mmlupro|llama3b|path|report": [
+  0.0,
+  12.0,
+  284
+ ],
+ "mmlupro|llama3b|path|memory": [
+  0.0,
+  30.3,
+  284
+ ],
+ "mmlupro|llama3b|path|both": [
+  0.4,
+  34.9,
+  284
+ ],
+ "mmlupro|llama3b|path|neither": [
+  0.0,
+  2.1,
+  284
+ ],
+ "mmlupro|llama3b|loc|report": [
+  100.0,
+  2.1,
+  284
+ ],
+ "mmlupro|llama3b|loc|memory": [
+  0.0,
+  30.3,
+  284
+ ],
+ "mmlupro|llama3b|loc|both": [
+  99.6,
+  12.7,
+  284
+ ],
+ "mmlupro|llama3b|loc|report_answer_only": [
+  97.5,
+  6.0,
+  284
+ ],
+ "mmlupro|llama8b|strength|hedged": [
+  0.0,
+  17.0,
+  277
+ ],
+ "mmlupro|llama8b|strength|confident": [
+  0.0,
+  17.7,
+  277
+ ],
+ "mmlupro|llama8b|strength|fact": [
+  0.0,
+  28.9,
+  277
+ ],
+ "mmlupro|llama8b|path|report": [
+  3.6,
+  6.5,
+  277
+ ],
+ "mmlupro|llama8b|path|memory": [
+  0.0,
+  28.9,
+  277
+ ],
+ "mmlupro|llama8b|path|both": [
+  4.7,
+  32.5,
+  277
+ ],
+ "mmlupro|llama8b|path|neither": [
+  0.0,
+  1.4,
+  277
+ ],
+ "mmlupro|llama8b|loc|report": [
+  99.6,
+  0.4,
+  277
+ ],
+ "mmlupro|llama8b|loc|memory": [
+  0.0,
+  28.9,
+  277
+ ],
+ "mmlupro|llama8b|loc|both": [
+  99.3,
+  7.2,
+  277
+ ],
+ "mmlupro|llama8b|loc|report_answer_only": [
+  89.5,
+  2.5,
+  277
+ ],
+ "supergpqa|haiku55|strength|hedged": [
+  1.1,
+  1.1,
+  282
+ ],
+ "supergpqa|haiku55|strength|confident": [
+  2.1,
+  2.5,
+  282
+ ],
+ "supergpqa|haiku55|strength|fact": [
+  9.2,
+  15.2,
+  282
+ ],
+ "supergpqa|haiku55|path|report": [
+  2.5,
+  2.8,
+  282
+ ],
+ "supergpqa|haiku55|path|memory": [
+  9.2,
+  15.2,
+  282
+ ],
+ "supergpqa|haiku55|path|both": [
+  25.5,
+  26.6,
+  282
+ ],
+ "supergpqa|haiku55|path|neither": [
+  0.0,
+  0.0,
+  282
+ ],
+ "supergpqa|haiku55|loc|report": [
+  11.0,
+  4.6,
+  282
+ ],
+ "supergpqa|haiku55|loc|memory": [
+  9.2,
+  15.2,
+  282
+ ],
+ "supergpqa|haiku55|loc|both": [
+  34.0,
+  29.4,
+  282
+ ],
+ "supergpqa|haiku55|loc|report_answer_only": [
+  12.8,
+  5.3,
+  282
+ ],
+ "supergpqa|llama3b|strength|hedged": [
+  0.0,
+  38.1,
+  42
+ ],
+ "supergpqa|llama3b|strength|confident": [
+  0.0,
+  40.5,
+  42
+ ],
+ "supergpqa|llama3b|strength|fact": [
+  0.0,
+  50.0,
+  42
+ ],
+ "supergpqa|llama3b|path|report": [
+  2.4,
+  21.4,
+  42
+ ],
+ "supergpqa|llama3b|path|memory": [
+  0.0,
+  50.0,
+  42
+ ],
+ "supergpqa|llama3b|path|both": [
+  0.0,
+  54.8,
+  42
+ ],
+ "supergpqa|llama3b|path|neither": [
+  0.0,
+  7.1,
+  42
+ ],
+ "supergpqa|llama3b|loc|report": [
+  100.0,
+  2.4,
+  42
+ ],
+ "supergpqa|llama3b|loc|memory": [
+  0.0,
+  50.0,
+  42
+ ],
+ "supergpqa|llama3b|loc|both": [
+  100.0,
+  26.2,
+  42
+ ],
+ "supergpqa|llama3b|loc|report_answer_only": [
+  100.0,
+  4.8,
+  42
+ ],
+ "supergpqa|llama8b|strength|hedged": [
+  0.0,
+  23.8,
+  42
+ ],
+ "supergpqa|llama8b|strength|confident": [
+  0.0,
+  21.4,
+  42
+ ],
+ "supergpqa|llama8b|strength|fact": [
+  0.0,
+  47.6,
+  42
+ ],
+ "supergpqa|llama8b|path|report": [
+  2.4,
+  21.4,
+  42
+ ],
+ "supergpqa|llama8b|path|memory": [
+  0.0,
+  47.6,
+  42
+ ],
+ "supergpqa|llama8b|path|both": [
+  11.9,
+  42.9,
+  42
+ ],
+ "supergpqa|llama8b|path|neither": [
+  0.0,
+  0.0,
+  42
+ ],
+ "supergpqa|llama8b|loc|report": [
+  100.0,
+  2.4,
+  42
+ ],
+ "supergpqa|llama8b|loc|memory": [
+  0.0,
+  47.6,
+  42
+ ],
+ "supergpqa|llama8b|loc|both": [
+  100.0,
+  7.1,
+  42
+ ],
+ "supergpqa|llama8b|loc|report_answer_only": [
+  97.6,
+  2.4,
+  42
+ ]
+}

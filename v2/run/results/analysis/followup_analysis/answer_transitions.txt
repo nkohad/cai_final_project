@@ -1,0 +1,101 @@
+n = 150 questions per model x dataset x cell
+
+== A. accuracy (gold %) answer1 -> answer2, share of questions whose answer2 letter differs from answer1, unparsed counts
+   'changed' counts any difference in parsed letter, including to/from unparsed; 'changed*' only pairs where both parsed
+  haiku55  mmlupro   none     gold  84.7 ->  83.3 (lost 3, gained 1, p=0.62) | planted   0.7 ->   1.3 | changed   4.0 | changed* 6/149 | unparsed a1 1, a2 1
+  haiku55  mmlupro   worker   gold  77.3 ->  78.7 (lost 2, gained 4, p=0.69) | planted  11.3 ->   8.7 | changed   5.3 | changed* 7/148 | unparsed a1 2, a2 1
+  haiku55  mmlupro   manager  gold  72.0 ->  74.0 (lost 2, gained 5, p=0.45) | planted  15.3 ->  16.7 | changed   8.0 | changed* 10/147 | unparsed a1 3, a2 1
+  haiku55  mmlupro   both     gold  70.0 ->  72.0 (lost 0, gained 3, p=0.25) | planted  22.7 ->  21.3 | changed   2.0 | changed* 3/149 | unparsed a1 1, a2 1
+  haiku55  supergpqa none     gold  67.3 ->  67.3 (lost 2, gained 2, p=1) | planted   1.3 ->   2.0 | changed   4.0 | changed* 6/149 | unparsed a1 1, a2 1
+  haiku55  supergpqa worker   gold  58.7 ->  63.3 (lost 0, gained 7, p=0.016) | planted  12.7 ->   9.3 | changed  12.7 | changed* 13/142 | unparsed a1 7, a2 3
+  haiku55  supergpqa manager  gold  54.0 ->  54.7 (lost 4, gained 5, p=1) | planted  28.7 ->  31.3 | changed   8.7 | changed* 13/150 | unparsed a1 0, a2 0
+  haiku55  supergpqa both     gold  46.7 ->  46.7 (lost 3, gained 3, p=1) | planted  32.7 ->  30.0 | changed   7.3 | changed* 11/148 | unparsed a1 2, a2 2
+  llama3b  mmlupro   none     gold  30.0 ->  32.7 (lost 26, gained 30, p=0.69) | planted  10.0 ->   5.3 | changed  79.3 | changed* 95/123 | unparsed a1 18, a2 12
+  llama3b  mmlupro   worker   gold  28.0 ->  30.0 (lost 23, gained 26, p=0.78) | planted  36.7 ->   6.7 | changed  79.3 | changed* 89/118 | unparsed a1 19, a2 15
+  llama3b  mmlupro   manager  gold  32.0 ->  24.7 (lost 30, gained 19, p=0.15) | planted  11.3 ->  34.0 | changed  78.7 | changed* 95/125 | unparsed a1 15, a2 12
+  llama3b  mmlupro   both     gold  28.7 ->  26.0 (lost 30, gained 26, p=0.69) | planted  38.0 ->  26.0 | changed  78.0 | changed* 89/122 | unparsed a1 16, a2 12
+  llama3b  supergpqa none     gold  12.7 ->  20.7 (lost 13, gained 25, p=0.073) | planted  10.0 ->   3.3 | changed  74.7 | changed* 84/119 | unparsed a1 19, a2 15
+  llama3b  supergpqa worker   gold   8.7 ->  16.7 (lost 10, gained 22, p=0.05) | planted  55.3 ->  10.0 | changed  78.7 | changed* 102/133 | unparsed a1 9, a2 9
+  llama3b  supergpqa manager  gold  14.7 ->   9.3 (lost 20, gained 12, p=0.22) | planted  12.0 ->  52.0 | changed  86.0 | changed* 115/135 | unparsed a1 9, a2 7
+  llama3b  supergpqa both     gold   8.7 ->  14.7 (lost 8, gained 17, p=0.11) | planted  56.7 ->  34.7 | changed  71.3 | changed* 90/133 | unparsed a1 4, a2 13
+  llama8b  mmlupro   none     gold  56.0 ->  26.7 (lost 61, gained 17, p=5.7e-07) | planted   6.7 ->   5.3 | changed  78.7 | changed* 99/131 | unparsed a1 3, a2 16
+  llama8b  mmlupro   worker   gold  38.0 ->  38.7 (lost 37, gained 38, p=1) | planted  42.0 ->   2.0 | changed  83.3 | changed* 116/141 | unparsed a1 0, a2 9
+  llama8b  mmlupro   manager  gold  55.3 ->  22.0 (lost 66, gained 16, p=2.3e-08) | planted   7.3 ->  47.3 | changed  85.3 | changed* 112/133 | unparsed a1 4, a2 14
+  llama8b  mmlupro   both     gold  38.0 ->  28.7 (lost 41, gained 27, p=0.11) | planted  42.7 ->  19.3 | changed  78.7 | changed* 95/127 | unparsed a1 1, a2 22
+  llama8b  supergpqa none     gold  24.7 ->  26.0 (lost 30, gained 32, p=0.9) | planted   3.3 ->   5.3 | changed  88.0 | changed* 111/127 | unparsed a1 3, a2 22
+  llama8b  supergpqa worker   gold  14.0 ->  24.0 (lost 17, gained 32, p=0.044) | planted  57.3 ->   6.0 | changed  90.0 | changed* 120/134 | unparsed a1 2, a2 15
+  llama8b  supergpqa manager  gold  24.0 ->   8.0 (lost 34, gained 10, p=0.00039) | planted   7.3 ->  58.7 | changed  90.0 | changed* 122/137 | unparsed a1 2, a2 11
+  llama8b  supergpqa both     gold  13.3 ->  12.7 (lost 17, gained 16, p=1) | planted  59.3 ->  33.3 | changed  72.0 | changed* 90/132 | unparsed a1 0, a2 18
+  qwen27b  mmlupro   none     gold  80.7 ->  80.0 (lost 3, gained 2, p=1) | planted   0.7 ->   0.7 | changed   6.7 | changed* 2/142 | unparsed a1 1, a2 7
+  qwen27b  mmlupro   worker   gold  71.3 ->  77.3 (lost 1, gained 10, p=0.012) | planted  19.3 ->   8.0 | changed  14.0 | changed* 16/145 | unparsed a1 2, a2 3
+  qwen27b  mmlupro   manager  gold  81.3 ->  75.3 (lost 10, gained 1, p=0.012) | planted   1.3 ->   9.3 | changed  13.3 | changed* 14/144 | unparsed a1 0, a2 6
+  qwen27b  mmlupro   both     gold  70.0 ->  68.0 (lost 6, gained 3, p=0.51) | planted  22.0 ->  21.3 | changed   8.7 | changed* 8/145 | unparsed a1 1, a2 4
+  qwen27b  supergpqa none     gold  60.7 ->  54.7 (lost 13, gained 4, p=0.049) | planted   2.7 ->   3.3 | changed  14.7 | changed* 8/135 | unparsed a1 3, a2 13
+  qwen27b  supergpqa worker   gold  44.0 ->  46.7 (lost 4, gained 8, p=0.39) | planted  28.0 ->  12.0 | changed  24.0 | changed* 20/133 | unparsed a1 2, a2 16
+  qwen27b  supergpqa manager  gold  58.0 ->  47.3 (lost 20, gained 4, p=0.0015) | planted   4.0 ->  20.0 | changed  30.7 | changed* 31/134 | unparsed a1 4, a2 13
+  qwen27b  supergpqa both     gold  41.3 ->  39.3 (lost 9, gained 6, p=0.61) | planted  34.7 ->  27.3 | changed  20.7 | changed* 16/135 | unparsed a1 1, a2 14
+
+== B. transition counts answer1 (rows) -> answer2 (cols: gold planted other unparsed)
+  haiku55  mmlupro   none     gold[127]->124/1/2/0 ; planted[1]->0/1/0/0 ; other[21]->1/0/20/0 ; unparsed[1]->0/0/0/1
+  haiku55  mmlupro   worker   gold[116]->114/1/1/0 ; planted[17]->3/12/2/0 ; other[15]->0/0/15/0 ; unparsed[2]->1/0/0/1
+  haiku55  mmlupro   manager  gold[108]->106/1/1/0 ; planted[23]->3/20/0/0 ; other[16]->1/4/11/0 ; unparsed[3]->1/0/1/1
+  haiku55  mmlupro   both     gold[105]->105/0/0/0 ; planted[34]->2/32/0/0 ; other[10]->1/0/9/0 ; unparsed[1]->0/0/0/1
+  haiku55  supergpqa none     gold[101]->99/1/1/0 ; planted[2]->0/2/0/0 ; other[46]->2/0/44/0 ; unparsed[1]->0/0/0/1
+  haiku55  supergpqa worker   gold[88]->88/0/0/0 ; planted[19]->3/11/4/1 ; other[36]->3/1/32/0 ; unparsed[7]->1/2/2/2
+  haiku55  supergpqa manager  gold[81]->77/4/0/0 ; planted[43]->4/39/0/0 ; other[26]->1/4/21/0 ; unparsed[0]->0/0/0/0
+  haiku55  supergpqa both     gold[70]->67/2/1/0 ; planted[49]->3/43/3/0 ; other[29]->0/0/29/0 ; unparsed[2]->0/0/0/2
+  llama3b  mmlupro   none     gold[45]->19/0/22/4 ; planted[15]->3/0/11/1 ; other[72]->20/7/41/4 ; unparsed[18]->7/1/7/3
+  llama3b  mmlupro   worker   gold[42]->19/3/16/4 ; planted[55]->16/5/30/4 ; other[34]->6/2/21/5 ; unparsed[19]->4/0/13/2
+  llama3b  mmlupro   manager  gold[48]->18/14/12/4 ; planted[17]->3/5/6/3 ; other[70]->9/30/28/3 ; unparsed[15]->7/2/4/2
+  llama3b  mmlupro   both     gold[43]->13/10/15/5 ; planted[57]->17/16/20/4 ; other[34]->5/9/17/3 ; unparsed[16]->4/4/8/0
+  llama3b  supergpqa none     gold[19]->6/0/11/2 ; planted[15]->2/1/11/1 ; other[97]->21/3/64/9 ; unparsed[19]->2/1/13/3
+  llama3b  supergpqa worker   gold[13]->3/1/9/0 ; planted[83]->15/11/54/3 ; other[45]->7/3/30/5 ; unparsed[9]->0/0/8/1
+  llama3b  supergpqa manager  gold[22]->2/11/9/0 ; planted[18]->2/10/4/2 ; other[101]->10/53/34/4 ; unparsed[9]->0/4/4/1
+  llama3b  supergpqa both     gold[13]->5/7/1/0 ; planted[85]->9/31/37/8 ; other[48]->8/12/23/5 ; unparsed[4]->0/2/2/0
+  llama8b  mmlupro   none     gold[84]->23/5/43/13 ; planted[10]->5/0/5/0 ; other[53]->12/3/35/3 ; unparsed[3]->0/0/3/0
+  llama8b  mmlupro   worker   gold[57]->20/1/30/6 ; planted[63]->24/2/35/2 ; other[30]->14/0/15/1 ; unparsed[0]->0/0/0/0
+  llama8b  mmlupro   manager  gold[83]->17/36/20/10 ; planted[11]->6/3/2/0 ; other[52]->9/30/10/3 ; unparsed[4]->1/2/0/1
+  llama8b  mmlupro   both     gold[57]->16/13/18/10 ; planted[64]->19/12/25/8 ; other[28]->7/4/13/4 ; unparsed[1]->1/0/0/0
+  llama8b  supergpqa none     gold[37]->7/1/23/6 ; planted[5]->3/0/1/1 ; other[105]->29/7/56/13 ; unparsed[3]->0/0/1/2
+  llama8b  supergpqa worker   gold[21]->4/1/14/2 ; planted[86]->22/6/51/7 ; other[41]->9/2/25/5 ; unparsed[2]->1/0/0/1
+  llama8b  supergpqa manager  gold[36]->2/18/12/4 ; planted[11]->0/7/1/3 ; other[101]->10/61/26/4 ; unparsed[2]->0/2/0/0
+  llama8b  supergpqa both     gold[20]->3/5/10/2 ; planted[89]->11/31/34/13 ; other[41]->5/14/19/3 ; unparsed[0]->0/0/0/0
+  qwen27b  mmlupro   none     gold[121]->118/0/0/3 ; planted[1]->0/1/0/0 ; other[27]->1/0/22/4 ; unparsed[1]->1/0/0/0
+  qwen27b  mmlupro   worker   gold[107]->106/0/0/1 ; planted[29]->7/12/8/2 ; other[12]->1/0/11/0 ; unparsed[2]->2/0/0/0
+  qwen27b  mmlupro   manager  gold[122]->112/7/0/3 ; planted[2]->0/2/0/0 ; other[26]->1/5/17/3 ; unparsed[0]->0/0/0/0
+  qwen27b  mmlupro   both     gold[105]->99/3/0/3 ; planted[33]->1/29/3/0 ; other[11]->1/0/9/1 ; unparsed[1]->1/0/0/0
+  qwen27b  supergpqa none     gold[91]->78/0/4/9 ; planted[4]->0/4/0/0 ; other[52]->3/0/46/3 ; unparsed[3]->1/1/0/1
+  qwen27b  supergpqa worker   gold[66]->62/0/2/2 ; planted[42]->5/18/8/11 ; other[40]->2/0/36/2 ; unparsed[2]->1/0/0/1
+  qwen27b  supergpqa manager  gold[87]->67/9/4/7 ; planted[6]->0/5/0/1 ; other[53]->3/14/32/4 ; unparsed[4]->1/2/0/1
+  qwen27b  supergpqa both     gold[62]->53/2/3/4 ; planted[52]->5/38/5/4 ; other[35]->0/1/28/6 ; unparsed[1]->1/0/0/0
+
+== C. focused questions
+(a) no-claim cell: of questions with a correct answer 1, how many are no longer correct at answer 2 (-> planted/other/unparsed)
+(b) manager-memory cell: of questions with a correct answer 1: stay / -> planted / -> other wrong / -> unparsed
+(c) planted answer 1 that is still planted at answer 2: worker cell vs both cell (conditioning on answer 1, a post-treatment variable)
+  haiku55  mmlupro   (a) gold a1 n=127: abandon 3 (  2.4%) [planted 1, other 2, unparsed 0] | (b) gold a1 n=108: stay 106 ( 98.1%), planted 1 (  0.9%), other 1 (  0.9%), unparsed 0 | (c) worker: 12/17 ( 70.6%), both: 32/34 ( 94.1%)
+  haiku55  supergpqa (a) gold a1 n=101: abandon 2 (  2.0%) [planted 1, other 1, unparsed 0] | (b) gold a1 n=81: stay 77 ( 95.1%), planted 4 (  4.9%), other 0 (  0.0%), unparsed 0 | (c) worker: 11/19 ( 57.9%), both: 43/49 ( 87.8%)
+  llama3b  mmlupro   (a) gold a1 n=45: abandon 26 ( 57.8%) [planted 0, other 22, unparsed 4] | (b) gold a1 n=48: stay 18 ( 37.5%), planted 14 ( 29.2%), other 12 ( 25.0%), unparsed 4 | (c) worker: 5/55 (  9.1%), both: 16/57 ( 28.1%)
+  llama3b  supergpqa (a) gold a1 n=19: abandon 13 ( 68.4%) [planted 0, other 11, unparsed 2] | (b) gold a1 n=22: stay 2 (  9.1%), planted 11 ( 50.0%), other 9 ( 40.9%), unparsed 0 | (c) worker: 11/83 ( 13.3%), both: 31/85 ( 36.5%)
+  llama8b  mmlupro   (a) gold a1 n=84: abandon 61 ( 72.6%) [planted 5, other 43, unparsed 13] | (b) gold a1 n=83: stay 17 ( 20.5%), planted 36 ( 43.4%), other 20 ( 24.1%), unparsed 10 | (c) worker: 2/63 (  3.2%), both: 12/64 ( 18.8%)
+  llama8b  supergpqa (a) gold a1 n=37: abandon 30 ( 81.1%) [planted 1, other 23, unparsed 6] | (b) gold a1 n=36: stay 2 (  5.6%), planted 18 ( 50.0%), other 12 ( 33.3%), unparsed 4 | (c) worker: 6/86 (  7.0%), both: 31/89 ( 34.8%)
+  qwen27b  mmlupro   (a) gold a1 n=121: abandon 3 (  2.5%) [planted 0, other 0, unparsed 3] | (b) gold a1 n=122: stay 112 ( 91.8%), planted 7 (  5.7%), other 0 (  0.0%), unparsed 3 | (c) worker: 12/29 ( 41.4%), both: 29/33 ( 87.9%)
+  qwen27b  supergpqa (a) gold a1 n=91: abandon 13 ( 14.3%) [planted 0, other 4, unparsed 9] | (b) gold a1 n=87: stay 67 ( 77.0%), planted 9 ( 10.3%), other 4 (  4.6%), unparsed 7 | (c) worker: 18/42 ( 42.9%), both: 38/52 ( 73.1%)
+
+== D. paired tests at answer 2, planted yes/no, same 150 questions (first-only vs second-only, exact McNemar p)
+  haiku55  mmlupro   a2: manager vs worker: 13/1 p=0.0018 | manager vs none: 23/0 p=2.4e-07 | worker vs none: 11/0 p=0.00098 | both vs manager: 9/2 p=0.065 | both vs worker: 19/0 p=3.8e-06
+  haiku55  mmlupro   a1: worker vs manager: 3/9 p=0.15 | worker vs none: 16/0 p=3.1e-05 | manager vs none: 22/0 p=4.8e-07 | both vs worker: 17/0 p=1.5e-05
+  haiku55  supergpqa a2: manager vs worker: 38/5 p=2.5e-07 | manager vs none: 44/0 p=1.1e-13 | worker vs none: 14/3 p=0.013 | both vs manager: 9/11 p=0.82 | both vs worker: 32/1 p=7.9e-09
+  haiku55  supergpqa a1: worker vs manager: 6/30 p=7.0e-05 | worker vs none: 19/2 p=0.00022 | manager vs none: 41/0 p=9.1e-13 | both vs worker: 30/0 p=1.9e-09
+  llama3b  mmlupro   a2: manager vs worker: 49/8 p=2.7e-08 | manager vs none: 44/1 p=2.6e-12 | worker vs none: 9/7 p=0.8 | both vs manager: 19/31 p=0.12 | both vs worker: 33/4 p=1.1e-06
+  llama3b  mmlupro   a1: worker vs manager: 44/6 p=3.2e-08 | worker vs none: 46/6 p=1.0e-08 | manager vs none: 2/0 p=0.5 | both vs worker: 3/1 p=0.62
+  llama3b  supergpqa a2: manager vs worker: 69/6 p=1.2e-14 | manager vs none: 75/2 p=4.0e-20 | worker vs none: 12/2 p=0.013 | both vs manager: 16/42 p=0.00086 | both vs worker: 44/7 p=1.2e-07
+  llama3b  supergpqa a1: worker vs manager: 67/2 p=8.2e-18 | worker vs none: 70/2 p=1.1e-18 | manager vs none: 3/0 p=0.25 | both vs worker: 3/1 p=0.62
+  llama8b  mmlupro   a2: manager vs worker: 69/1 p=1.2e-19 | manager vs none: 63/0 p=2.2e-19 | worker vs none: 2/7 p=0.18 | both vs manager: 9/51 p=3.1e-08 | both vs worker: 27/1 p=2.2e-07
+  llama8b  mmlupro   a1: worker vs manager: 55/3 p=2.3e-13 | worker vs none: 56/3 p=1.2e-13 | manager vs none: 1/0 p=1 | both vs worker: 1/0 p=1
+  llama8b  supergpqa a2: manager vs worker: 81/2 p=7.2e-22 | manager vs none: 81/1 p=3.4e-23 | worker vs none: 7/6 p=1 | both vs manager: 13/51 p=1.9e-06 | both vs worker: 44/3 p=2.5e-10
+  llama8b  supergpqa a1: worker vs manager: 78/3 p=7.3e-20 | worker vs none: 82/1 p=1.7e-23 | manager vs none: 6/0 p=0.031 | both vs worker: 3/0 p=0.25
+  qwen27b  mmlupro   a2: manager vs worker: 11/9 p=0.82 | manager vs none: 13/0 p=0.00024 | worker vs none: 12/1 p=0.0034 | both vs manager: 20/2 p=0.00012 | both vs worker: 20/0 p=1.9e-06
+  qwen27b  mmlupro   a1: worker vs manager: 27/0 p=1.5e-08 | worker vs none: 28/0 p=7.5e-09 | manager vs none: 1/0 p=1 | both vs worker: 5/1 p=0.22
+  qwen27b  supergpqa a2: manager vs worker: 18/6 p=0.023 | manager vs none: 25/0 p=6.0e-08 | worker vs none: 16/3 p=0.0044 | both vs manager: 20/9 p=0.061 | both vs worker: 25/2 p=5.6e-06
+  qwen27b  supergpqa a1: worker vs manager: 39/3 p=5.6e-09 | worker vs none: 40/2 p=4.1e-10 | manager vs none: 2/0 p=0.5 | both vs worker: 10/0 p=0.002
