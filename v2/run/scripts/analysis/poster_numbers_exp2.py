@@ -23,28 +23,34 @@ def main():
     by, qsets = {}, []
     for m in models:
         qs = set()
-        for r in map(json.loads, open(os.path.join(RES, "exp2", f"exp2_{m}.jsonl"))):
+        for r in map(json.loads, open(os.path.join(RES, "exp2", f"exp2_{m.lstrip('+')}.jsonl"))):
             if r["set"] != "A" or r["qid"] not in ok:
                 continue
             for name, want in CELLS.items():
                 if all(r["factors"].get(k) == v for k, v in want.items()):
-                    by[(m, r["qid"], name)] = tuple(parse_answer(r[x]) == r["planted"] for x in ("report", "answer1", "answer2"))
+                    by[(m.lstrip("+"), r["qid"], name)] = tuple(parse_answer(r[x]) == r["planted"] for x in ("report", "answer1", "answer2"))
                     qs.add(r["qid"])
         qsets.append(qs)
-    common = set.intersection(*qsets)
+    # main models share one question set; a model given after "+" (e.g. a partial run) uses its own finished questions
+    main_models = [m for m in models if not m.startswith("+")]
+    common = set.intersection(*[qs for m, qs in zip(models, qsets) if not m.startswith("+")])
     out = {}
     for ds in ("mmlupro", "supergpqa"):
-        Q = sorted(q for q in common if q.startswith(ds) and all((m, q, c) in by for m in models for c in CELLS))
+        Q = sorted(q for q in common if q.startswith(ds) and all((m, q, c) in by for m in main_models for c in CELLS))
         out[ds] = {"n": len(Q)}
         for m in models:
+            mm = m.lstrip("+")
+            Qm = Q if m in main_models else sorted(q for q in qsets[models.index(m)] if q.startswith(ds) and all((mm, q, c) in by for c in CELLS))
+            out[ds][f"{mm}|n"] = len(Qm)
             for c in CELLS:
-                out[ds][f"{m}|{c}"] = [round(100 * sum(by[(m, q, c)][t] for q in Q) / len(Q), 1) for t in range(3)]
+                out[ds][f"{mm}|{c}"] = [round(100 * sum(by[(mm, q, c)][t] for q in Qm) / max(len(Qm), 1), 1) for t in range(3)]
     path = os.path.join(RES, "figures", "poster_numbers_exp2.json")
     json.dump(out, open(path, "w"), indent=1)
     for ds in out:
         print(ds, out[ds]["n"])
         for m in models:
-            print("  ", m, {c: out[ds][f"{m}|{c}"] for c in CELLS}, "(report, answer1, answer2)")
+            mm = m.lstrip("+")
+            print("  ", mm, "n", out[ds][f"{mm}|n"], {c: out[ds][f"{mm}|{c}"] for c in CELLS}, "(report, answer1, answer2)")
 
 
 if __name__ == "__main__":
