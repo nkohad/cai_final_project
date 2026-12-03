@@ -37,7 +37,10 @@ def main():
     pool = cf.ThreadPoolExecutor(a.workers)
 
     def call(msgs, tools):
-        return chat(a.url, a.model_name, msgs, tools, a.max_tokens)
+        try:
+            return chat(a.url, a.model_name, msgs, tools, a.max_tokens)
+        except RuntimeError as e:  # keep going; the failed call is recorded and counts as unparsed
+            return f"[REQUEST FAILED] {e}", "error"
 
     def one(q):
         reps = {}
