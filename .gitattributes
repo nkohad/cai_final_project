@@ -1,2 +1,5 @@
 v2/**/*.jsonl filter=lfs diff=lfs merge=lfs -text
 v2/**/shards/*.txt filter=lfs diff=lfs merge=lfs -text
+v2/**/*.jsonl.gz filter=lfs diff=lfs merge=lfs -text
+v2/**/*.pptx filter=lfs diff=lfs merge=lfs -text
+v2/run/results/poster/*.pdf filter=lfs diff=lfs merge=lfs -text

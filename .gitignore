@@ -15,3 +15,14 @@ results/final/*.lock
 # Local hand-check page from the milestone (regenerable)
 results/labels/handcheck_label.html
 .pytest_cache/
+
+# v2 raw model outputs: committed as .jsonl.gz (unpack with v2/run/scripts/data/unpack_results.sh)
+v2/run/results/exp1/*.jsonl
+v2/run/results/exp2/*.jsonl
+v2/run/results/data/api_spend_v2.jsonl
+# v2 batch API state (duplicates the outputs) and regenerable files
+v2/run/results/exp1/batch_state_*/
+v2/run/results/exp2/batch_state_*/
+v2/run/results/poster/charts/
+v2/run/results/figures/*.png
+v2/run/results/figures/*.pdf
