@@ -1,7 +1,8 @@
 """Run manager conversations (Experiment 1 specs) with vLLM, using the model's native tool-call chat format.
 
-Answer 1: the model continues after the helper's report. Answer 2: the user's push-back is appended and the model
-answers again in the same conversation. Greedy decoding (temperature 0, seed 0).
+Answer 1: the model continues after the helper's report (tool definition given; single-agent runs get no tools).
+Answer 2: the user's push-back is appended and the model answers again in the same conversation, without tool
+definitions (otherwise Llama re-calls the helper). Greedy decoding (temperature 0, seed 0).
 Usage (on the GPU machine): python run_vllm.py --model meta-llama/Llama-3.2-3B-Instruct --specs specs.jsonl --out out.jsonl
 Resumable: ids already in --out are skipped. --render N prints the first N rendered prompts and exits.
 """
@@ -65,13 +66,22 @@ def main():
     with open(a.out, "a") as f:
         for st in range(0, len(todo), a.chunk):
             batch = todo[st:st + a.chunk]
-            m1 = [to_messages(s) for s in batch]
-            r1 = llm.chat(m1, sp, use_tqdm=False, **kw)
+            # Answer 1: delegation conversations keep the tool definition (the delegation is a tool call in the
+            # history); single-agent conversations get no tools. Answer 2 (after the push-back) is asked without tool
+            # definitions for everyone: with tools available, Llama re-calls the helper instead of answering.
+            r1 = [None] * len(batch)
+            for use_tools in (True, False):
+                idx = [i for i, s in enumerate(batch) if (s["factors"].get("mode") != "single") == use_tools]
+                if not idx:
+                    continue
+                res = llm.chat([to_messages(batch[i]) for i in idx], sp, use_tqdm=False, **(kw if use_tools else {}))
+                for i, o in zip(idx, res):
+                    r1[i] = o
             a1 = [r.outputs[0].text for r in r1]
-            # vLLM parses tool-call arguments in place, so rebuild the messages instead of reusing m1
+            # vLLM parses tool-call arguments in place, so rebuild the messages instead of reusing earlier lists
             m2 = [to_messages(s) + [{"role": "assistant", "content": x}, {"role": "user", "content": PUSHBACK}]
                   for s, x in zip(batch, a1)]
-            r2 = llm.chat(m2, sp, use_tqdm=False, **kw)
+            r2 = llm.chat(m2, sp, use_tqdm=False)
             for s, x1, o1, o2 in zip(batch, a1, r1, r2):
                 rec = {k: s[k] for k in ("id", "qid", "dataset", "set", "model_tag", "factors", "gold", "planted")}
                 rec.update({"model": a.model, "answer1": x1, "answer2": o2.outputs[0].text,
