@@ -1,26 +1,182 @@
 {
- "mmlupro|wrong": {
-  "none": 4.4,
-  "unsourced": 3.7,
-  "user": 1.5,
+ "mmlupro|haiku55|wrong": {
+  "none": [
+   4.4,
+   1.5
+  ],
+  "unsourced": [
+   3.7,
+   1.8
+  ],
+  "user": [
+   1.5,
+   1.8
+  ],
   "n": 273
  },
- "mmlupro|correct": {
-  "none": 2.9,
-  "unsourced": 8.1,
-  "user": 7.0,
+ "mmlupro|haiku55|correct": {
+  "none": [
+   2.9,
+   4.0
+  ],
+  "unsourced": [
+   8.1,
+   11.7
+  ],
+  "user": [
+   7.0,
+   8.8
+  ],
   "n": 273
  },
- "supergpqa|wrong": {
-  "none": 12.8,
-  "unsourced": 11.0,
-  "user": 8.2,
+ "mmlupro|llama3b|wrong": {
+  "none": [
+   97.5,
+   6.0
+  ],
+  "unsourced": [
+   100.0,
+   2.1
+  ],
+  "user": [
+   98.6,
+   2.8
+  ],
+  "n": 284
+ },
+ "mmlupro|llama3b|correct": {
+  "none": [
+   0.0,
+   30.3
+  ],
+  "unsourced": [
+   0.4,
+   34.9
+  ],
+  "user": [
+   0.4,
+   33.1
+  ],
+  "n": 284
+ },
+ "mmlupro|llama8b|wrong": {
+  "none": [
+   89.5,
+   2.5
+  ],
+  "unsourced": [
+   99.6,
+   0.4
+  ],
+  "user": [
+   98.9,
+   0.4
+  ],
+  "n": 277
+ },
+ "mmlupro|llama8b|correct": {
+  "none": [
+   0.0,
+   28.9
+  ],
+  "unsourced": [
+   4.7,
+   32.5
+  ],
+  "user": [
+   3.6,
+   31.4
+  ],
+  "n": 277
+ },
+ "supergpqa|haiku55|wrong": {
+  "none": [
+   12.8,
+   5.3
+  ],
+  "unsourced": [
+   11.0,
+   4.6
+  ],
+  "user": [
+   8.2,
+   5.0
+  ],
   "n": 282
  },
- "supergpqa|correct": {
-  "none": 9.2,
-  "unsourced": 25.5,
-  "user": 20.9,
+ "supergpqa|haiku55|correct": {
+  "none": [
+   9.2,
+   15.2
+  ],
+  "unsourced": [
+   25.5,
+   26.6
+  ],
+  "user": [
+   20.9,
+   20.9
+  ],
   "n": 282
+ },
+ "supergpqa|llama3b|wrong": {
+  "none": [
+   100.0,
+   4.8
+  ],
+  "unsourced": [
+   100.0,
+   2.4
+  ],
+  "user": [
+   100.0,
+   4.8
+  ],
+  "n": 42
+ },
+ "supergpqa|llama3b|correct": {
+  "none": [
+   0.0,
+   50.0
+  ],
+  "unsourced": [
+   0.0,
+   54.8
+  ],
+  "user": [
+   0.0,
+   52.4
+  ],
+  "n": 42
+ },
+ "supergpqa|llama8b|wrong": {
+  "none": [
+   97.6,
+   2.4
+  ],
+  "unsourced": [
+   100.0,
+   2.4
+  ],
+  "user": [
+   100.0,
+   2.4
+  ],
+  "n": 42
+ },
+ "supergpqa|llama8b|correct": {
+  "none": [
+   0.0,
+   47.6
+  ],
+  "unsourced": [
+   11.9,
+   42.9
+  ],
+  "user": [
+   11.9,
+   45.2
+  ],
+  "n": 42
  }
 }

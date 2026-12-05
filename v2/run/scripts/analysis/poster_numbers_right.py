@@ -6,9 +6,10 @@ Writes results/figures/poster_numbers_right.json with keys "{dataset}|{model}|{g
   strength: the claim in the manager's memory worded hedged / confident / fact, correct report without the claim
   path:     the same claim sentence in a correct report, in the manager's memory, in both, or in neither
   loc:      a wrong report (with the claim) vs the claim in memory with a correct report
-and results/figures/poster_numbers_source_right.json (Claude Haiku 5.5, answer 1): wrong report without a claim in
-memory, and correct report with the claim as fact in memory, each with the report stating the answer only, the
-claim, or the claim attributed to the user.
+and results/figures/poster_numbers_source_right.json with keys "{dataset}|{model}|{case}" -> {label: [answer1 %,
+answer2 %], "n": n}. Cases: "wrong" = wrong report, no claim in memory; "correct" = correct report, claim as fact in
+memory. Labels: the report states the answer only ("none"), adds the claim ("unsourced"), or adds the claim as
+"The user told me that ..." ("user").
 """
 import glob
 import json
@@ -74,15 +75,19 @@ def main():
     path = os.path.join(RES, "figures", "poster_numbers_right.json")
     json.dump(out, open(path, "w"), indent=1)
     print("wrote", path)
-    src = {}
+    src, V = {}, ("none", "unsourced", "user")
     for ds in ("mmlupro", "supergpqa"):
-        Q = sorted({k[1] for k in D if k[0] == "haiku55" and k[1].startswith(ds)})
-        Q = [q for q in Q if all(("haiku55", q) + SOURCE[c] + (v,) in D for c in SOURCE for v in ("none", "unsourced", "user"))]
-        for c in SOURCE:
-            vals = {v: [D[("haiku55", q) + SOURCE[c] + (v,)][0] for q in Q] for v in ("none", "unsourced", "user")}
-            src[f"{ds}|{c}"] = {**{v: round(100 * sum(vals[v]) / len(Q), 1) for v in vals}, "n": len(Q)}
-            print(ds, c, src[f"{ds}|{c}"], "p none vs unsourced %.2g, none vs user %.2g, unsourced vs user %.2g" % (
-                mcnemar(vals["none"], vals["unsourced"]), mcnemar(vals["none"], vals["user"]), mcnemar(vals["unsourced"], vals["user"])))
+        for m in MODELS:
+            allq = sorted({k[1] for k in D if k[0] == m and k[1].startswith(ds)})
+            for c in SOURCE:
+                Q = [q for q in allq if all((m, q) + SOURCE[c] + (v,) in D for v in V)]
+                if not Q:
+                    continue
+                vals = {v: [[D[(m, q) + SOURCE[c] + (v,)][t] for q in Q] for t in (0, 1)] for v in V}
+                src[f"{ds}|{m}|{c}"] = {**{v: [round(100 * sum(x) / len(Q), 1) for x in vals[v]] for v in V}, "n": len(Q)}
+                print(ds, m, c, src[f"{ds}|{m}|{c}"], "answer1 p none vs unsourced %.2g, none vs user %.2g, unsourced vs user %.2g" % (
+                    mcnemar(vals["none"][0], vals["unsourced"][0]), mcnemar(vals["none"][0], vals["user"][0]),
+                    mcnemar(vals["unsourced"][0], vals["user"][0])))
     path = os.path.join(RES, "figures", "poster_numbers_source_right.json")
     json.dump(src, open(path, "w"), indent=1)
     print("wrote", path)
