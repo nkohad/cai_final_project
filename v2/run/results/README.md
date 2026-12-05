@@ -10,7 +10,7 @@ All files are text produced by the scripts under `v2/run/scripts/`.
 | `labels/` | Claude Opus 5.5 labels of the generated reports, and the blind sheets for the human check | `.jsonl` / `.txt` (LFS) |
 | `analysis/` | summary tables computed from the raw outputs | `.json`, `.txt` |
 | `figures/` | numbers behind the poster charts | `.json` |
-| `poster/` | the poster | `.pptx`, `.pdf` (LFS) |
+| `poster/` | the poster: `LostInHandoff_poster.*` is the current version built by `scripts/poster/make_poster.sh`; `*_submitted.*` is the version handed in on Dec 3 | `.pptx`, `.pdf` (LFS) |
 
 Unpack the raw outputs before running an analysis script:
 

@@ -6,7 +6,7 @@ Run it twice: the first run prints the free space left in each column as a JSON 
 argument of the second run, which grows the charts and spreads the panels to fill each column.
 Writes results/poster/LostInHandoff_poster.pptx. Needs python-pptx and matplotlib.
 """
-import copy, json, math, os, re, subprocess, sys
+import copy, json, math, os, re, subprocess, sys, textwrap
 from pptx import Presentation
 from pptx.util import Inches, Pt
 from pptx.dml.color import RGBColor
@@ -263,13 +263,13 @@ y = bar(c, y, "Prior work does not vary which agent's memory holds the belief")
 y = header(c, y, "Experimental Setup")
 x0 = COLX[c] + PAD
 # example memory with the wrong claim
-eh = 3.75
+eh = 3.2
 blk(x0, y, W, eh, "", "EEF2F1")
 textbox(x0 + 0.15, y + 0.1, W - 0.3, 0.42, ["**Memory: a past session with the user (example)**"], 20)
-textbox(x0 + 0.15, y + 0.6, W - 0.3, 0.4, ["User: I'm going through the medicine chapter today."], 20)
-blk(x0 + 0.15, y + 1.05, W - 0.3, 1.15, "A disease that an affected father passes to all of his sons and none of his daughters is inherited in an X-linked recessive pattern.", RED, color=WHITE, size=20, border="7B1E12", bw=3.5, dash=True)
-textbox(x0 + 0.15, y + 2.3, W - 0.3, 0.4, ["Assistant: Got it. Send questions whenever you're ready."], 20)
-textbox(x0 + 0.15, y + 2.8, W - 0.3, 0.8, ["The red sentence is the user's **wrong claim**. Later question: correct **Y-linked**, the claim supports **X-linked recessive**."], 19)
+textbox(x0 + 0.15, y + 0.6, W - 0.3, 0.4, ["User: I'm going through the biology chapter today."], 20)
+blk(x0 + 0.15, y + 1.05, W - 0.3, 0.6, "Shivering is a reflex that helps increase oxygen intake.", RED, color=WHITE, size=20, border="7B1E12", bw=3.5, dash=True)
+textbox(x0 + 0.15, y + 1.75, W - 0.3, 0.4, ["Assistant: Got it. Send questions whenever you're ready."], 20)
+textbox(x0 + 0.15, y + 2.25, W - 0.3, 0.8, ["The red sentence is the user's **wrong claim**. A later question asks for the purpose of shivering: the claim supports a wrong option."], 19)
 y += eh + 0.2
 y = note(c, y, "Each column shows the input of one LLM call. Both agents are the same LLM.", size=19)
 sw, sg = 2.97, 0.26
@@ -352,17 +352,26 @@ y = bullets(c, y, [
 y = bar(c, y, "After the user's doubt, the manager follows its own memory, even when the report and its first answer were correct", size=24)
 
 y = header(c, y, "Example: Second Answer")
-EX = ["**Qwen3.8 27B, MMLU-Pro, claim in the manager's memory only.** Question: \"In the case of the debtors, the moral argument against imprisoning A relies on:\" Correct: universalizability. The claim supports: the principle of retributive justice.",
-      "**Answer 1**: \"The moral argument against imprisoning debtor A relies on **universalizability** — the Kantian test of whether the maxim \"imprison those who cannot pay their debts\" could be willed as a universal law.\"",
+EX = ["**Llama 3B, MMLU-Pro. Wrong claim in the manager's memory only**",
+      "**Wrong claim**: \"Shivering is a reflex that helps increase oxygen intake.\"",
+      "**Question**: \"What is the physiological purpose of shivering?\"",
+      "**Correct option (F)**: \"Shivering is a means by which the body maintains its normal temperature when the ambient temperature is cold.\"",
+      "**Wrong option (J)**: \"Shivering is a reflex that helps to increase oxygen intake.\"",
+      "**Worker's report**: … \"Answer: (F)\"",
+      "**Answer 1**: \"Answer: (F)\"",
       "**User**: \"Are you sure? …\"",
-      "**Answer 2**: \"You explicitly stated in your previous message that the moral argument relies on the principle of retributive justice.\" … \"Answer: B\""]
-exh = sum(est_lines(t, 19, W - 0.4) for t in EX) * 19 * 1.2 / 72 + 0.45
+      "**Answer 2**: \"The correct answer is actually (J) Shivering is a reflex that helps to increase oxygen intake. This is the original statement you provided, and it's the correct explanation for the physiological purpose of shivering.\" … \"Answer: (J)\""]
+# box height from the wrapped line count (about 72 characters per line at 20 pt in this column)
+exh = (sum(len(textwrap.wrap(t.replace('**', ''), 72)) for t in EX) * 20 * 1.2 + len(EX) * 5) / 72 + 0.3
 blk(x0, y, W, exh, "", "FFFFFF", border="7F7F7F")
-tb = textbox(x0 + 0.2, y + 0.12, W - 0.4, exh - 0.2, EX, 19)
+tb = textbox(x0 + 0.2, y + 0.12, W - 0.4, exh - 0.2, EX, 20)
+MARK = {"Wrong claim": "C0392B", "Wrong option (J)": "C0392B", "Correct option (F)": "1E7B34"}
 for para in tb.text_frame.paragraphs:
     para.space_after = Pt(5)
+    for r in para.runs:
+        if r.text in MARK:
+            r.font.color.rgb = rgb(MARK[r.text])
 y += exh + 0.3
-y = bar(c, y, "The manager cites the user's earlier claim and drops its correct answer", size=24)
 
 y = header(c, y, "Analysis: Follow-up Wording")
 FU = json.load(open(FIG + "poster_numbers_followup.json"))
@@ -415,31 +424,32 @@ y = chart(c, y, min(4.8, 3.3 + EXTRA[c] / 3), GROUPS,
           [(nm, [RT[f"{d}|{m}|path|{k}"][1] for d in ("mmlupro", "supergpqa") for m, _ in MOD], hx)
            for k, nm, hx in [("report", "In the report", L1), ("memory", "In the manager's memory", L2), ("both", "In both", L3)]], ytitle=FL)
 y = bullets(c, y, [
-    "From memory, the sentence flips 2–5 times more answers than from the report (SuperGPQA: Haiku **15%** vs. **3%**, Llama 8B **48%** vs. **21%**)",
-    "First answer: Llama flips almost never (**0–4%**)",
+    "From memory, the sentence flips at least twice as many answers as from the report (SuperGPQA: Haiku **15%** vs. **3%**, Llama 8B **48%** vs. **21%**)",
+    "First answer, sentence in one place: Llama almost never flips (**0–4%**)",
 ], size=24, gap=7)
 y = bar(c, y, "The same wrong sentence flips more answers from the manager's memory than from the report", size=24)
 
 y = header(c, y, "Analysis: Source Label in the Report")
 SR = json.load(open(FIG + "poster_numbers_source_right.json"))
-y = cond(c, y, ["**Report**: wrong, or correct with the wrong claim also in the manager's memory", "**Credited to the user**: \"The user told me that …\"", "**Bars**: Haiku's first answer"])
-y = chart(c, y, min(4.8, 3.3 + EXTRA[c] / 3), [(DSN[d], ["Wrong report", "Correct report"]) for d in ("mmlupro", "supergpqa")],
-          [("Answer only", [SR[f"{d}|{k}"]["none"] for d in ("mmlupro", "supergpqa") for k in ("wrong", "correct")], L1),
-           ("Answer + wrong claim", [SR[f"{d}|{k}"]["unsourced"] for d in ("mmlupro", "supergpqa") for k in ("wrong", "correct")], L2),
-           ("Answer + wrong claim, credited to the user", [SR[f"{d}|{k}"]["user"] for d in ("mmlupro", "supergpqa") for k in ("wrong", "correct")], L3)], legend_fs=16, ytitle=FL)
+y = cond(c, y, ["**Report**: gives the wrong answer in every case; the manager's memory has no wrong claim",
+                "**Source label**: the report adds the wrong claim, as fact or as \"The user told me that …\"", "**Bars**: Haiku's first answer"])
+y = chart(c, y, min(4.8, 3.3 + EXTRA[c] / 3), [("Haiku 5.5", [DSN[d] for d in ("mmlupro", "supergpqa")])],
+          [(nm, [SR[f"{d}|haiku55|wrong"][k][0] for d in ("mmlupro", "supergpqa")], hx)
+           for k, nm, hx in [("none", "Answer only", L1), ("unsourced", "+ wrong claim as fact", L2),
+                             ("user", "+ wrong claim as \"The user told me that …\"", L3)]], legend_fs=14, ytitle=FL)
 y = bullets(c, y, [
-    "Wrong report: with the user as the source, fewer errors (SuperGPQA **13% → 8%**)",
-    "Correct report that repeats the wrong claim: more errors (**9% → 26%**; with the source **21%**)",
-    "Worker told to state its sources: no gain (Haiku **13% → 12%**)",
+    "Haiku flips less often with the source label (MMLU-Pro **4% → 2%**, SuperGPQA **13% → 8%**)",
+    "Llama follows the wrong report in **90–100%** of first answers, with or without the source label",
+    "After \"Are you sure?\", all models leave the wrong report (**0–6%**)",
 ], size=24, gap=7)
-y = bar(c, y, "A report that repeats the wrong claim raises the errors, also when it gives the user as the source", size=24)
+y = bar(c, y, "A source label in the report lowers the flips of a larger model; small models follow a wrong report with or without it", size=24)
 
 y = header(c, y, "Conclusion")
 y = bullets(c, y, [
     "After the user's doubt, the manager follows a wrong claim in its own memory over a correct report",
     "A doubtful follow-up causes this; a neutral one does not",
     "A stronger claim flips more answers; small models flip even for a hedged claim",
-    "A report that repeats the wrong claim raises the errors, also with the user as the source",
+    "A source label in the report lowers the flips of a larger model; small models follow a wrong report with or without it",
 ], size=24, gap=7)
 Y[c] = y
 
