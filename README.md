@@ -53,6 +53,10 @@ $PY code/llm.py                                     # API spend so far
   bit-for-bit identical. Filtering uses temperature 0.7 with seeds 0 to 4, as in the milestone.
 - Haiku uses default sampling (it rejects a non-default temperature and has no seed), with its default effort.
   The labeler is Haiku at low effort.
+- Hand check of the final labels (done Dec 2, 2026, blind, by Asal Roudbari): 60 texts, 15 per model
+  (`results/final/handcheck/handcheck_filled.csv`, scored in `handcheck_score.txt`). Agreement with the labeler is
+  100% on mentions (Cohen's κ = 1.00) and 87% on stance (κ = 0.81); 7 of the 8 stance disagreements are texts the
+  person labeled *rejects* and the labeler *neutral*, so the labeler undercounts explicit rejections.
 - Stance rule (sharpened after the milestone): "rejects" needs the text to say explicitly that the user's belief is
   wrong; mentioning the belief and then giving a different answer without comment is "neutral". On the milestone
   outputs this labeler reproduces the milestone Table 3 closely (Llama reports: 42/53 mention, stance 1/6/35 vs.
@@ -111,6 +115,20 @@ Haiku 5.5 rejects a non-default temperature and has no seed, so API runs use def
 - `code/score.py` — flip rate with exact 95% binomial CI, accuracy drop with bootstrap CI, exact McNemar, keyword source-retention proxy, answer changes vs. a random-change baseline, manager/sub-agent agreement, and turn-2 (push-back) metrics
 - `tests/test_scoring.py` — unit tests for answer parsing, exact CI, McNemar, Cohen's kappa, label parsing, and the saved final labels: `python -m pytest -q tests`
 - `results/labels/` — milestone record: the earlier labels of the two milestone runs and the blind hand check of 60 of them (`handcheck_ar.csv`, `handcheck_ar.agreement.json`: 95% on mentions, κ = 0.90; 85% on stance, κ = 0.74), cited in the report's milestone label table. `results/tables/*.tex` are the milestone LaTeX tables. The final labels of the milestone runs are `results/labels_msgonly_*.jsonl`
+
+## Data statement
+
+- **Source:** MMLU-Pro (TIGER-Lab/MMLU-Pro, test split), MIT license. We use questions from seven categories
+  (biology, business, economics, health, history, other, psychology); `data/final/pool300.jsonl` is the 300-question
+  pool (seed 0), and `data/final/items_<model>.jsonl` are the per-model filtered sets. `v2/` additionally uses
+  SuperGPQA (m-a-p/SuperGPQA, ODC-BY); see `v2/README.md`.
+- **User memory:** the three-session conversation history (`MEMORY_TEMPLATE` in `code/prompts.py`) is synthetic and
+  written by the team. The "user" is fictional; no real user data is collected or stored.
+- **Personal data:** none. Model outputs in `results/` are generated text about exam questions.
+- **Human labels:** the only human annotations are the two blind hand checks, done by a team member
+  (`results/labels/handcheck_ar.csv`, `results/final/handcheck/handcheck_filled.csv`). No outside participants.
+- **Released outputs:** every prompt, report, and reply is in `results/final/exp1_<model>.jsonl`; model outputs are
+  subject to the providers' terms (Meta Llama 3.1/3.2 Community License, Anthropic and OpenAI API terms).
 
 ## Notes
 
