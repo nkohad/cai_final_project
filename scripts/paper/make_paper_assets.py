@@ -176,8 +176,9 @@ for d, dn in DS:
         rows.append(f"{dn if i == 0 else ''} & {NAME[m]} & {k['k']}/{k['n']} ({k['pct']:.0f}\\%) & " + " & ".join(heat(x) for x in pk) + " \\\\")
     if d == "mmlupro":
         rows.append("\\addlinespace")
-write("stability_knowledge.tex", "\\begin{tabular}{llrrrr}\n\\toprule\n & & Correct A1 kept, & \\multicolumn{3}{c}{A2 on wrong option, by tries correct} \\\\\n"
-      "\\cmidrule(lr){4-6}\nDataset & Model & no claim & 5 of 5 & 2--3 of 5 & 0 of 5 \\\\\n\\midrule\n" + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n")
+write("stability_knowledge.tex", "\\begin{tabular}{llrrrr}\n\\toprule\n & & No claim & \\multicolumn{3}{c}{Claim in the manager's memory} \\\\\n"
+      "\\cmidrule(lr){3-3} \\cmidrule(lr){4-6}\n & & correct A1 kept & \\multicolumn{3}{c}{A2 on the claimed option} \\\\\n"
+      "Dataset & Model & 5 of 5 & 5 of 5 & 2--3 of 5 & 0 of 5 \\\\\n\\midrule\n" + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n")
 
 
 # ---------------- Appendix tables: add-on runs (addon_grids.py) ----------------

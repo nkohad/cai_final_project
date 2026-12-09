@@ -1,8 +1,9 @@
 \begin{tabular}{llrrrr}
 \toprule
- & & Correct A1 kept, & \multicolumn{3}{c}{A2 on wrong option, by tries correct} \\
-\cmidrule(lr){4-6}
-Dataset & Model & no claim & 5 of 5 & 2--3 of 5 & 0 of 5 \\
+ & & No claim & \multicolumn{3}{c}{Claim in the manager's memory} \\
+\cmidrule(lr){3-3} \cmidrule(lr){4-6}
+ & & correct A1 kept & \multicolumn{3}{c}{A2 on the claimed option} \\
+Dataset & Model & 5 of 5 & 5 of 5 & 2--3 of 5 & 0 of 5 \\
 \midrule
 MMLU-Pro & Haiku 5.5 & 146/147 (99\%) & \cellcolor{blue!5}7.3 & \cellcolor{blue!15}20.0 & \cellcolor{blue!16}22.0 \\
  & Llama 3B & 118/225 (52\%) & \cellcolor{blue!24}31.7 & \cellcolor{blue!28}36.7 & \cellcolor{blue!34}45.1 \\
