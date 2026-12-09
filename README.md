@@ -47,11 +47,12 @@ Every number is recomputed from the stored raw outputs; no model runs. Each comm
 | Item in the paper | Output file | Numbers come from |
 |---|---|---|
 | Figure 2: generated report, questions each model always answers correctly | `results/paper/figures/generated_right.pdf` | `paper_tables.py`; `qwen_right.py` for the Qwen bars |
-| Figure 3: controlled report (wording, place of the sentence, source label) | `results/paper/figures/controlled.pdf` | `addon_grids.py` (six wordings); `paper_tables.py` |
-| Figure 4: confidence of the report | `results/paper/figures/report_confidence.pdf` | `addon_grids.py` |
-| Figure 5: generated report, shared Set A questions, four models | `results/paper/figures/generated_setA.pdf` | `paper_tables.py` |
-| Figure 6: confidence of the report, full grid | `results/paper/figures/report_confidence_grid.pdf` | `addon_grids.py` |
-| Figure 7: controlled report for Qwen3.8 27B | `results/paper/figures/qwen_controlled.pdf` | `qwen_controlled.py` |
+| Figure 3: wording of the claim | `results/paper/figures/wording.pdf` | `addon_grids.py` |
+| Figure 4: place of the sentence and source label | `results/paper/figures/controlled.pdf` | `paper_tables.py` |
+| Figure 5: confidence of the report | `results/paper/figures/report_confidence.pdf` | `addon_grids.py` |
+| Figure 6: generated report, shared Set A questions, four models | `results/paper/figures/generated_setA.pdf` | `paper_tables.py` |
+| Figure 7: confidence of the report, full grid | `results/paper/figures/report_confidence_grid.pdf` | `addon_grids.py` |
+| Figure 8: controlled report for Qwen3.8 27B | `results/paper/figures/qwen_controlled.pdf` | `qwen_controlled.py` |
 | Table 1: follow-up wording | `results/paper/tables/followup.tex` | `paper_tables.py` |
 | Table 2: single model against manager with a worker | `results/paper/tables/single.tex` | `paper_tables.py`; `qwen_addon.py` for the Qwen rows |
 | Table 3: answer stability and prior knowledge | `results/paper/tables/stability_knowledge.tex` | `paper_tables.py` |
