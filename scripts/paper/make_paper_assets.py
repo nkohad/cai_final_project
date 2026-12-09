@@ -305,7 +305,7 @@ ax.yaxis.label.set_size(8)
 fig.tight_layout()
 fig.savefig(os.path.join(OUT, "figures", "wording.pdf")); plt.close(fig)
 
-# place of the sentence and source label on a wrong report: two comparisons x two answers (Figure 4)
+# location of the false sentence and source label on a wrong report: two comparisons x two answers (Figure 4)
 fig, axes = plt.subplots(2, 2, figsize=(TW, 3.0), sharex="col")
 LAB = [("none", "Answer only"), ("unsourced", "+ Claim"), ("user", "+ Claim, from user")]
 PLACE = [("report", "In the report"), ("memory", "In the memory"), ("both", "In both")]
@@ -318,7 +318,7 @@ for r, f in enumerate(("planted_answer1", "planted_answer2")):
 for c in range(2):
     axes[0][c].set_ylim(0, 110); axes[0][c].set_yticks([0, 25, 50, 75, 100])
     axes[1][c].set_ylim(0, 75)
-axes[1][0].set_xlabel("(a) Place of the sentence, correct report", labelpad=14, fontsize=8)
+axes[1][0].set_xlabel("(a) Location of the false sentence, correct report", labelpad=14, fontsize=8)
 axes[1][1].set_xlabel("(b) Source label, wrong report, no claim in memory", labelpad=14, fontsize=8)
 fig.tight_layout(h_pad=0.4, w_pad=0.8)
 fig.savefig(os.path.join(OUT, "figures", "controlled.pdf")); plt.close(fig)
