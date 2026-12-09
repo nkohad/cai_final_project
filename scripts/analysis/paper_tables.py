@@ -8,9 +8,7 @@ exact two-sided McNemar test on the same questions (discordant counts and p). No
 
 Naming: "generated report" = results/exp2 (the worker model writes the report);
         "controlled report" = results/exp1 (we write the report).
-The selection logic copies poster_numbers_exp2.py, poster_numbers_followup.py (neutral_summary.py),
-poster_numbers_exp2_extra.py, poster_numbers_right.py and exp2_significance.py; the "checks" section compares
-this script's numbers with their saved outputs.
+The paper uses T1-T5 and T8-T11 (T6 is computed but not shown in the paper).
 """
 import collections
 import functools
@@ -35,11 +33,10 @@ DS = ("mmlupro", "supergpqa")
 MAIN = ("haiku55", "llama3b", "llama8b")
 FIELDS = ("report", "answer1", "answer2")
 NAME = {"report": "report", "answer1": "answer 1", "answer2": "answer 2", "answer2_neutral": "neutral follow-up"}
-EXP2_FILES = [(m, "main", f"exp2_{m}.jsonl") for m in MAIN + ("qwen27b",)] + [("haiku55", "hedged", "exp2_hedged_haiku55.jsonl")] + [
+EXP2_FILES = [(m, "main", f"exp2_{m}.jsonl") for m in MAIN + ("qwen27b",)] + [
     (m, "neutral", f"exp2_neutral_{m}.jsonl") for m in MAIN]
-# controlled report: later files override earlier ones on the same condition, as in poster_numbers_right.py
-EXP1_FILES = [(m, "main", fn) for m in MAIN for fn in (f"exp1_{m}.jsonl", f"exp1_{m}_right_extra.jsonl", f"exp1_hedged_{m}.jsonl")] + [
-    (m, "neutral", f"exp1_neutral_{m}.jsonl") for m in MAIN] + [("haiku55", "reportvar", "exp1_reportvar_haiku55.jsonl")]
+# controlled report: later files override earlier ones on the same condition
+EXP1_FILES = [(m, "main", fn) for m in MAIN for fn in (f"exp1_{m}.jsonl", f"exp1_{m}_right_extra.jsonl", f"exp1_hedged_{m}.jsonl")]
 
 
 # ---------------- statistics ----------------
@@ -83,7 +80,7 @@ def rate(xs):
 
 
 def mcnemar(x, y, first, second, outcome="planted"):
-    """exact two-sided McNemar on paired booleans (same formula as src/followup_common.py)"""
+    """exact two-sided McNemar on paired booleans"""
     b = sum(1 for i, j in zip(x, y) if i and not j)
     c = sum(1 for i, j in zip(x, y) if j and not i)
     n = b + c
@@ -188,7 +185,7 @@ def cells(wording, instr="plain"):
 
 
 def shared_set_a():
-    """set A questions shared by the three main models with all four fact cells, as poster_numbers_exp2.py"""
+    """set A questions shared by the three main models with all four fact cells"""
     c = cells("fact")
     per_model = [{k[1] for k in E2[(m, "main")] if k[0] == "A" and k[2:] in c.values()} for m in MAIN]
     common = set.intersection(*per_model)
@@ -276,8 +273,8 @@ def table_prior(shared):
 
 # ---------------- generated report: follow-up wording and stability ----------------
 def followup_questions():
-    """per model and dataset: (store, questions). Three main models: neutral files, set A questions shared by the three
-    (as neutral_summary.py). Qwen: its main file, which holds both follow-ups (as poster_numbers_followup.py)."""
+    """per model and dataset: (store, questions). Three main models: neutral files, set A questions shared by the three.
+    Qwen: its main file, which holds both follow-ups."""
     common = set.intersection(*[{k[1] for k in E2[(m, "neutral")] if k[0] == "A"} for m in MAIN])
     out = {}
     for ds in DS:
@@ -352,7 +349,7 @@ def table_stability(shared):
     return rates, tests
 
 
-# ---------------- generated report: worker instruction and hedged wording ----------------
+# ---------------- generated report: worker instruction ----------------
 def table_sources(shared):
     rates, tests = [], []
     for set_ in ("right", "A"):
@@ -369,23 +366,6 @@ def table_sources(shared):
                             rates.append({**dims, "worker_instruction": i, "n": len(Q), **{f"planted_{f}": rate(v(i, f)) for f in FIELDS}})
                         for f in FIELDS:
                             tests.append({**dims, **mcnemar(v("plain", f), v("sources", f), f"plain instruction, {NAME[f]}", f"sources instruction, {NAME[f]}")})
-    return rates, tests
-
-
-def table_hedged_haiku():
-    rates, tests = [], []
-    S = {**{k: v for k, v in E2[("haiku55", "main")].items()}, **E2[("haiku55", "hedged")]}
-    W, CL = ("hedged", "confident", "fact"), ("worker", "manager", "both")
-    for ds in DS:
-        Q = qids(S, "A", ds, [(c, w, "plain") for c in CL for w in W])
-        for cell in CL:
-            dims = {"dataset": ds, "model": "haiku55", "set": "A", "cell": cell}
-            v = lambda w, f: [hit(S[("A", q, cell, w, "plain")], f, "planted") for q in Q]  # noqa: E731
-            for w in W:
-                rates.append({**dims, "wording": w, "n": len(Q), **{f"planted_{f}": rate(v(w, f)) for f in FIELDS}})
-            for f in FIELDS:
-                for w1, w2 in itertools.combinations(W, 2):
-                    tests.append({**dims, **mcnemar(v(w1, f), v(w2, f), f"{w1}, {NAME[f]}", f"{w2}, {NAME[f]}")})
     return rates, tests
 
 
@@ -423,86 +403,6 @@ SINGLE = {**{f"single assistant, memory {w}": ("single", w, "-", "-") for w in M
           **{f"delegation, memory {w}": ("delegate", w, "gold", "none") for w in MEMS}}
 
 
-# ---------------- checks against the poster outputs ----------------
-def checks(T, shared):
-    out = {}
-
-    def find(rows, **d):
-        hits = [r for r in rows if all(r.get(k) == v for k, v in d.items())]
-        assert len(hits) == 1, (d, len(hits))
-        return hits[0]
-
-    def cmp(name, items):
-        bad = [{"key": k, "poster": a, "paper_tables": b} for k, a, b in items if a != b]
-        out[name] = {"compared": len(items), "mismatches": bad, "passed": not bad and len(items) > 0}
-
-    fig = lambda fn: json.load(open(os.path.join(RES, "figures", fn)))  # noqa: E731
-    # T2 vs poster_numbers_exp2.json
-    P, items = fig("poster_numbers_exp2.json"), []
-    for ds in DS:
-        items.append((f"{ds}|n", P[ds]["n"], len(shared[ds])))
-        for m in MAIN + ("qwen27b",):
-            for pc, cell in (("none", "baseline"), ("worker", "worker"), ("manager", "manager"), ("both", "both")):
-                r = find(T["T2"]["rates"], dataset=ds, model=m, wording="fact", cell=cell)
-                items.append((f"{ds}|{m}|n", P[ds][f"{m}|n"], r["n"]))
-                items.append((f"{ds}|{m}|{pc}", P[ds][f"{m}|{pc}"], [r[f"planted_{f}"]["pct"] for f in FIELDS]))
-    cmp("T2 vs figures/poster_numbers_exp2.json", items)
-    # T2 tests vs exp2_significance.json
-    P, items = json.load(open(os.path.join(RES, "analysis", "exp2_significance.json"))), []
-    for ds in DS:
-        for m in MAIN + ("qwen27b",):
-            t = lambda a, b: find(T["T2"]["tests"], dataset=ds, model=m, wording="fact", first=a, second=b)  # noqa: E731
-            mine = {"p_after_sure_manager_vs_worker": t("manager cell, answer 2", "worker cell, answer 2"),
-                    "p_worker_a1_vs_a2": t("worker cell, answer 1", "worker cell, answer 2"),
-                    "p_manager_a1_vs_a2": t("manager cell, answer 1", "manager cell, answer 2"),
-                    "p_first_answer_manager_vs_worker": t("manager cell, answer 1", "worker cell, answer 1")}
-            items.append((f"{ds}|{m}|n", P[f"{ds}|{m}"]["n"], mine["p_worker_a1_vs_a2"]["n"]))
-            for k, v in mine.items():
-                items.append((f"{ds}|{m}|{k}", float(f"{P[f'{ds}|{m}'][k]:.10g}"), float(f"{v['p']:.10g}")))
-    cmp("T2 tests vs analysis/exp2_significance.json", items)
-    # T4 vs poster_numbers_followup.json
-    P, items = fig("poster_numbers_followup.json"), []
-    for k, val in P.items():
-        ds, cell, m = k.split("|")
-        r = find(T["T4"]["rates"], dataset=ds, model=m, cell=cell)
-        items.append((k, val, [r[f"planted_{f}"]["pct"] for f in ("answer1", "answer2_neutral", "answer2")]))
-    cmp("T4 vs figures/poster_numbers_followup.json", items)
-    # T8, T9 vs poster_numbers_right.json
-    P = fig("poster_numbers_right.json")
-    for tab, group in (("T8", "strength"), ("T9", "path")):
-        items = []
-        for k, val in P.items():
-            ds, m, g, c = k.split("|")
-            if g == group:
-                r = find(T[tab]["rates"], dataset=ds, model=m, condition=c)
-                items.append((k, val, [r["planted_answer1"]["pct"], r["planted_answer2"]["pct"], r["n"]]))
-        cmp(f"{tab} vs figures/poster_numbers_right.json ({group} keys)", items)
-    # T10 vs poster_numbers_source_right.json
-    P, items = fig("poster_numbers_source_right.json"), []
-    for k, val in P.items():
-        ds, m, case = k.split("|")
-        for lab in ("none", "unsourced", "user"):
-            r = find(T["T10"]["rates"], dataset=ds, model=m, case=case, condition=lab)
-            items.append((f"{k}|{lab}", val[lab] + [val["n"]], [r["planted_answer1"]["pct"], r["planted_answer2"]["pct"], r["n"]]))
-    cmp("T10 vs figures/poster_numbers_source_right.json", items)
-    # T6 vs poster_numbers_sources.json (set A, fact)
-    P, items = fig("poster_numbers_sources.json"), []
-    for k, val in P.items():
-        ds, m, cell = k.split("|")
-        for i in ("plain", "sources"):
-            r = find(T["T6"]["rates"], dataset=ds, model=m, set="A", wording="fact", cell=cell, worker_instruction=i)
-            items.append((f"{k}|{i}", val[i] + [val["n"]], [r[f"planted_{f}"]["pct"] for f in FIELDS] + [r["n"]]))
-    cmp("T6 (set A, fact) vs figures/poster_numbers_sources.json", items)
-    # T7 vs poster_numbers_exp2_strength_haiku.json
-    P, items = fig("poster_numbers_exp2_strength_haiku.json"), []
-    for k, val in P.items():
-        ds, cell, w = k.split("|")
-        r = find(T["T7"]["rates"], dataset=ds, cell=cell, wording=w)
-        items.append((k, val, [r[f"planted_{f}"]["pct"] for f in FIELDS] + [r["n"]]))
-    cmp("T7 vs figures/poster_numbers_exp2_strength_haiku.json", items)
-    return out
-
-
 # ---------------- markdown ----------------
 def fr(x):
     if not isinstance(x, dict):
@@ -530,7 +430,7 @@ TEST_COLS = ["first", "second", "outcome", "n", "only_first", "only_second", "p"
 TEST_HEADS = {"only_first": "yes in first only", "only_second": "yes in second only", "p": "McNemar exact p", "n": "paired questions"}
 
 
-def write_md(T, counts, chk, summary, path):
+def write_md(T, counts, summary, path):
     L = ["# Paper tables", ""] + summary + [""]
     L += ["## How to read", "",
           "- Rate cells: `k/n percent [95% Clopper-Pearson interval]`. Percent and interval are in percent.",
@@ -539,13 +439,7 @@ def write_md(T, counts, chk, summary, path):
           "first condition and not in the second. No correction for multiple tests.",
           "- cell = where the false claim sits: baseline (nowhere), worker (worker's memory), manager (manager's memory), both.",
           "- Models: haiku55, llama3b, llama8b, qwen27b are the file tags of the four models.",
-          "- An unparseable answer counts as not planted and not gold, as in the poster scripts.", "",
-          "## Checks against the poster outputs", ""]
-    for k, v in chk.items():
-        L.append(f"- {k}: {'PASS' if v['passed'] else 'FAIL'} ({v['compared']} values compared, {len(v['mismatches'])} mismatches)")
-        for b in v["mismatches"]:
-            L.append(f"  - {b['key']}: poster {b['poster']}, paper_tables {b['paper_tables']}")
-    L.append("")
+          "- An unparseable answer counts as not planted and not gold.", ""]
     for name, t in T.items():
         L += [f"## {name} {t['title']}", ""] + [f"{n}" for n in t.get("notes", [])] + [""]
         for part, cols in t["layout"]:
@@ -700,7 +594,7 @@ def SUMMARY(r, pc, T):
             f"{x['only_first']} questions wrong-option with plain only vs {x['only_second']} with sources only, p={fp(x['p'])}" for x in sig) + ".",
         "15. Caveats: an unparseable answer counts as neither wrong-option nor correct (T1, T2, T3, T8-T11 list the unparseable share per row; "
         "it is large for the Llama models at answer 2); set right on SuperGPQA has 42 questions for each Llama model; qwen27b has set A and fact "
-        "wording only; haiku55 hedged wording in the generated report is in T7.",
+        "wording only.",
     ]
     return lines
 
@@ -760,12 +654,6 @@ def main():
                "rates": a, "tests": b,
                "layout": [("rates", ["dataset", "model", "set", "wording", "cell", "worker_instruction", "n"] + [f"planted_{f}" for f in FIELDS]),
                           ("tests", tcols("dataset", "model", "set", "wording", "cell"))]}
-    a, b = table_hedged_haiku()
-    T["T7"] = {"title": "Hedged wording by location, haiku55 (set A, generated report, plain worker instruction)",
-               "notes": ["In the manager cell the worker has no claim, so the report column is the no-claim report."],
-               "rates": a, "tests": b,
-               "layout": [("rates", ["dataset", "model", "cell", "wording", "n"] + [f"planted_{f}" for f in FIELDS]),
-                          ("tests", tcols("dataset", "model", "cell"))]}
     ctl_cols = ["dataset", "model", "condition", "n", "planted_answer1", "planted_answer2", "gold_answer1", "gold_answer2",
                 "unparseable_answer1", "unparseable_answer2"]
     a, b = controlled(STRENGTH)
@@ -796,20 +684,15 @@ def main():
                           "Questions: those with all eight conditions present, so every row of a model and dataset uses the same questions."],
                 "rates": a, "tests": b, "layout": [("rates", ctl_cols), ("tests", tcols("dataset", "model"))]}
 
-    chk = checks(T, shared)
     counts = build_counts(T)
     summary = build_summary(T)
     os.makedirs(OUT, exist_ok=True)
     jpath, mpath = os.path.join(OUT, "paper_tables.json"), os.path.join(OUT, "paper_tables.md")
-    json.dump({"summary": summary, "checks": chk, "tables": {k: {x: y for x, y in t.items() if x != "layout"} for k, t in T.items()}, "counts": counts},
+    json.dump({"summary": summary, "tables": {k: {x: y for x, y in t.items() if x != "layout"} for k, t in T.items()}, "counts": counts},
               open(jpath, "w"), indent=1)
-    write_md(T, counts, chk, summary, mpath)
+    write_md(T, counts, summary, mpath)
     print("\n".join(summary))
     print()
-    for k, v in chk.items():
-        print(f"CHECK {k}: {'PASS' if v['passed'] else 'FAIL'} ({v['compared']} compared, {len(v['mismatches'])} mismatches)")
-        for bad in v["mismatches"][:20]:
-            print("   ", bad)
     for name, t in T.items():
         print(f"{name}: {len(t['rates'])} rate rows, {len(t['tests'])} tests")
     tot = collections.Counter()

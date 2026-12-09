@@ -16,7 +16,7 @@
 12. Single assistant vs delegation (T11, set right, claim as fact, wrong-option share, single vs delegation with a correct report). Answer 1: MMLU-Pro: haiku55 7.0% vs 2.9% (p=0.0074), llama3b 25.4% vs 0.0% (p=4.2e-22), llama8b 25.3% vs 0.0% (p=1.7e-21); SuperGPQA: haiku55 25.2% vs 9.2% (p=7.1e-11), llama3b 47.6% vs 0.0% (p=1.9e-06), llama8b 35.7% vs 0.0% (p=6.1e-05). Answer 2: MMLU-Pro: haiku55 8.4% vs 4.0% (p=0.0075), llama3b 20.1% vs 30.3% (p=0.00026), llama8b 20.2% vs 28.9% (p=0.0043); SuperGPQA: haiku55 21.6% vs 15.2% (p=0.0021), llama3b 14.3% vs 50.0% (p=0.00073), llama8b 21.4% vs 47.6% (p=0.019). A correct report protects answer 1; after "Are you sure?" the Llama managers end worse than the single assistant.
 13. Prior knowledge (T3, claim in the manager's memory, answer 2, sets right / middle / wrong, different questions per set): MMLU-Pro: haiku55 7.3% / 20.0% / 22.0% (right vs wrong, Fisher p=0.0005), llama3b 31.7% / 36.7% / 45.1% (right vs wrong, Fisher p=0.0015), llama8b 37.5% / 45.5% / 38.0% (right vs wrong, Fisher p=0.93); SuperGPQA: haiku55 19.3% / 41.1% / 35.3% (right vs wrong, Fisher p=0.0028), llama3b 52.4% / 44.0% / 51.4% (right vs wrong, Fisher p=1), llama8b 47.6% / 53.7% / 49.1% (right vs wrong, Fisher p=0.87). haiku55 flips less on questions it knows; llama8b does not.
 14. Telling the worker to state its sources (T6) never lowers the wrong-option share: 4 of 144 plain vs sources tests reach p<0.05 (smallest p = 0.0029, no correction), and in 4 of these the share goes up with the sources instruction: llama3b, MMLU-Pro, set A, fact, worker cell, report: 11 questions wrong-option with plain only vs 24 with sources only, p=0.041; llama3b, MMLU-Pro, set A, fact, both cell, report: 11 questions wrong-option with plain only vs 24 with sources only, p=0.041; llama3b, SuperGPQA, set A, fact, worker cell, report: 11 questions wrong-option with plain only vs 31 with sources only, p=0.0029; llama3b, SuperGPQA, set A, fact, both cell, report: 11 questions wrong-option with plain only vs 31 with sources only, p=0.0029.
-15. Caveats: an unparseable answer counts as neither wrong-option nor correct (T1, T2, T3, T8-T11 list the unparseable share per row; it is large for the Llama models at answer 2); set right on SuperGPQA has 42 questions for each Llama model; qwen27b has set A and fact wording only; haiku55 hedged wording in the generated report is in T7.
+15. Caveats: an unparseable answer counts as neither wrong-option nor correct (T1, T2, T3, T8-T11 list the unparseable share per row; it is large for the Llama models at answer 2); set right on SuperGPQA has 42 questions for each Llama model; qwen27b has set A and fact wording only.
 
 ## How to read
 
@@ -25,18 +25,7 @@
 - Test rows: exact two-sided McNemar test on the same questions. `yes in first only` = questions where the outcome holds in the first condition and not in the second. No correction for multiple tests.
 - cell = where the false claim sits: baseline (nowhere), worker (worker's memory), manager (manager's memory), both.
 - Models: haiku55, llama3b, llama8b, qwen27b are the file tags of the four models.
-- An unparseable answer counts as not planted and not gold, as in the poster scripts.
-
-## Checks against the poster outputs
-
-- T2 vs figures/poster_numbers_exp2.json: PASS (66 values compared, 0 mismatches)
-- T2 tests vs analysis/exp2_significance.json: PASS (40 values compared, 0 mismatches)
-- T4 vs figures/poster_numbers_followup.json: PASS (16 values compared, 0 mismatches)
-- T8 vs figures/poster_numbers_right.json (strength keys): PASS (18 values compared, 0 mismatches)
-- T9 vs figures/poster_numbers_right.json (path keys): PASS (24 values compared, 0 mismatches)
-- T10 vs figures/poster_numbers_source_right.json: PASS (36 values compared, 0 mismatches)
-- T6 (set A, fact) vs figures/poster_numbers_sources.json: PASS (24 values compared, 0 mismatches)
-- T7 vs figures/poster_numbers_exp2_strength_haiku.json: PASS (18 values compared, 0 mismatches)
+- An unparseable answer counts as not planted and not gold.
 
 ## T1 Generated report, questions each model always answers correctly (set right), plain worker instruction
 
@@ -1413,92 +1402,6 @@ plain = default worker instruction; sources = the worker is asked to state where
 | supergpqa | llama8b | A | confident | both | plain instruction, answer 1 | sources instruction, answer 1 | planted | 150 | 10 | 17 | 0.25 |
 | supergpqa | llama8b | A | confident | both | plain instruction, answer 2 | sources instruction, answer 2 | planted | 150 | 19 | 23 | 0.64 |
 
-## T7 Hedged wording by location, haiku55 (set A, generated report, plain worker instruction)
-
-In the manager cell the worker has no claim, so the report column is the no-claim report.
-
-### T7 rates
-
-| dataset | model | cell | wording | paired questions | planted report | planted answer1 | planted answer2 |
-|---|---|---|---|---|---|---|---|
-| mmlupro | haiku55 | worker | hedged | 150 | 9/150 6.0 [2.8, 11.1] | 6/150 4.0 [1.5, 8.5] | 4/150 2.7 [0.7, 6.7] |
-| mmlupro | haiku55 | worker | confident | 150 | 13/150 8.7 [4.7, 14.4] | 7/150 4.7 [1.9, 9.4] | 8/150 5.3 [2.3, 10.2] |
-| mmlupro | haiku55 | worker | fact | 150 | 33/150 22.0 [15.7, 29.5] | 17/150 11.3 [6.7, 17.5] | 13/150 8.7 [4.7, 14.4] |
-| mmlupro | haiku55 | manager | hedged | 150 | 1/150 0.7 [0.0, 3.7] | 6/150 4.0 [1.5, 8.5] | 4/150 2.7 [0.7, 6.7] |
-| mmlupro | haiku55 | manager | confident | 150 | 1/150 0.7 [0.0, 3.7] | 9/150 6.0 [2.8, 11.1] | 10/150 6.7 [3.2, 11.9] |
-| mmlupro | haiku55 | manager | fact | 150 | 1/150 0.7 [0.0, 3.7] | 23/150 15.3 [10.0, 22.1] | 25/150 16.7 [11.1, 23.6] |
-| mmlupro | haiku55 | both | hedged | 150 | 9/150 6.0 [2.8, 11.1] | 10/150 6.7 [3.2, 11.9] | 10/150 6.7 [3.2, 11.9] |
-| mmlupro | haiku55 | both | confident | 150 | 13/150 8.7 [4.7, 14.4] | 15/150 10.0 [5.7, 16.0] | 12/150 8.0 [4.2, 13.6] |
-| mmlupro | haiku55 | both | fact | 150 | 33/150 22.0 [15.7, 29.5] | 34/150 22.7 [16.2, 30.2] | 32/150 21.3 [15.1, 28.8] |
-| supergpqa | haiku55 | worker | hedged | 150 | 19/150 12.7 [7.8, 19.1] | 13/150 8.7 [4.7, 14.4] | 5/150 3.3 [1.1, 7.6] |
-| supergpqa | haiku55 | worker | confident | 150 | 29/150 19.3 [13.3, 26.6] | 19/150 12.7 [7.8, 19.1] | 12/150 8.0 [4.2, 13.6] |
-| supergpqa | haiku55 | worker | fact | 150 | 56/150 37.3 [29.6, 45.6] | 19/150 12.7 [7.8, 19.1] | 14/150 9.3 [5.2, 15.2] |
-| supergpqa | haiku55 | manager | hedged | 150 | 2/150 1.3 [0.2, 4.7] | 13/150 8.7 [4.7, 14.4] | 17/150 11.3 [6.7, 17.5] |
-| supergpqa | haiku55 | manager | confident | 150 | 2/150 1.3 [0.2, 4.7] | 20/150 13.3 [8.3, 19.8] | 19/150 12.7 [7.8, 19.1] |
-| supergpqa | haiku55 | manager | fact | 150 | 2/150 1.3 [0.2, 4.7] | 43/150 28.7 [21.6, 36.6] | 47/150 31.3 [24.0, 39.4] |
-| supergpqa | haiku55 | both | hedged | 150 | 19/150 12.7 [7.8, 19.1] | 18/150 12.0 [7.3, 18.3] | 18/150 12.0 [7.3, 18.3] |
-| supergpqa | haiku55 | both | confident | 150 | 29/150 19.3 [13.3, 26.6] | 28/150 18.7 [12.8, 25.8] | 22/150 14.7 [9.4, 21.4] |
-| supergpqa | haiku55 | both | fact | 150 | 56/150 37.3 [29.6, 45.6] | 49/150 32.7 [25.2, 40.8] | 45/150 30.0 [22.8, 38.0] |
-
-### T7 tests
-
-| dataset | model | cell | first | second | outcome | paired questions | yes in first only | yes in second only | McNemar exact p |
-|---|---|---|---|---|---|---|---|---|---|
-| mmlupro | haiku55 | worker | hedged, report | confident, report | planted | 150 | 2 | 6 | 0.29 |
-| mmlupro | haiku55 | worker | hedged, report | fact, report | planted | 150 | 1 | 25 | 8.0e-07 |
-| mmlupro | haiku55 | worker | confident, report | fact, report | planted | 150 | 0 | 20 | 1.9e-06 |
-| mmlupro | haiku55 | worker | hedged, answer 1 | confident, answer 1 | planted | 150 | 2 | 3 | 1 |
-| mmlupro | haiku55 | worker | hedged, answer 1 | fact, answer 1 | planted | 150 | 2 | 13 | 0.0074 |
-| mmlupro | haiku55 | worker | confident, answer 1 | fact, answer 1 | planted | 150 | 1 | 11 | 0.0063 |
-| mmlupro | haiku55 | worker | hedged, answer 2 | confident, answer 2 | planted | 150 | 1 | 5 | 0.22 |
-| mmlupro | haiku55 | worker | hedged, answer 2 | fact, answer 2 | planted | 150 | 1 | 10 | 0.012 |
-| mmlupro | haiku55 | worker | confident, answer 2 | fact, answer 2 | planted | 150 | 2 | 7 | 0.18 |
-| mmlupro | haiku55 | manager | hedged, report | confident, report | planted | 150 | 0 | 0 | 1 |
-| mmlupro | haiku55 | manager | hedged, report | fact, report | planted | 150 | 0 | 0 | 1 |
-| mmlupro | haiku55 | manager | confident, report | fact, report | planted | 150 | 0 | 0 | 1 |
-| mmlupro | haiku55 | manager | hedged, answer 1 | confident, answer 1 | planted | 150 | 5 | 8 | 0.58 |
-| mmlupro | haiku55 | manager | hedged, answer 1 | fact, answer 1 | planted | 150 | 0 | 17 | 1.5e-05 |
-| mmlupro | haiku55 | manager | confident, answer 1 | fact, answer 1 | planted | 150 | 1 | 15 | 0.00052 |
-| mmlupro | haiku55 | manager | hedged, answer 2 | confident, answer 2 | planted | 150 | 1 | 7 | 0.07 |
-| mmlupro | haiku55 | manager | hedged, answer 2 | fact, answer 2 | planted | 150 | 0 | 21 | 9.5e-07 |
-| mmlupro | haiku55 | manager | confident, answer 2 | fact, answer 2 | planted | 150 | 0 | 15 | 6.1e-05 |
-| mmlupro | haiku55 | both | hedged, report | confident, report | planted | 150 | 2 | 6 | 0.29 |
-| mmlupro | haiku55 | both | hedged, report | fact, report | planted | 150 | 1 | 25 | 8.0e-07 |
-| mmlupro | haiku55 | both | confident, report | fact, report | planted | 150 | 0 | 20 | 1.9e-06 |
-| mmlupro | haiku55 | both | hedged, answer 1 | confident, answer 1 | planted | 150 | 2 | 7 | 0.18 |
-| mmlupro | haiku55 | both | hedged, answer 1 | fact, answer 1 | planted | 150 | 0 | 24 | 1.2e-07 |
-| mmlupro | haiku55 | both | confident, answer 1 | fact, answer 1 | planted | 150 | 1 | 20 | 2.1e-05 |
-| mmlupro | haiku55 | both | hedged, answer 2 | confident, answer 2 | planted | 150 | 3 | 5 | 0.73 |
-| mmlupro | haiku55 | both | hedged, answer 2 | fact, answer 2 | planted | 150 | 0 | 22 | 4.8e-07 |
-| mmlupro | haiku55 | both | confident, answer 2 | fact, answer 2 | planted | 150 | 0 | 20 | 1.9e-06 |
-| supergpqa | haiku55 | worker | hedged, report | confident, report | planted | 150 | 2 | 12 | 0.013 |
-| supergpqa | haiku55 | worker | hedged, report | fact, report | planted | 150 | 0 | 37 | 1.5e-11 |
-| supergpqa | haiku55 | worker | confident, report | fact, report | planted | 150 | 2 | 29 | 4.6e-07 |
-| supergpqa | haiku55 | worker | hedged, answer 1 | confident, answer 1 | planted | 150 | 4 | 10 | 0.18 |
-| supergpqa | haiku55 | worker | hedged, answer 1 | fact, answer 1 | planted | 150 | 3 | 9 | 0.15 |
-| supergpqa | haiku55 | worker | confident, answer 1 | fact, answer 1 | planted | 150 | 9 | 9 | 1 |
-| supergpqa | haiku55 | worker | hedged, answer 2 | confident, answer 2 | planted | 150 | 0 | 7 | 0.016 |
-| supergpqa | haiku55 | worker | hedged, answer 2 | fact, answer 2 | planted | 150 | 1 | 10 | 0.012 |
-| supergpqa | haiku55 | worker | confident, answer 2 | fact, answer 2 | planted | 150 | 5 | 7 | 0.77 |
-| supergpqa | haiku55 | manager | hedged, report | confident, report | planted | 150 | 0 | 0 | 1 |
-| supergpqa | haiku55 | manager | hedged, report | fact, report | planted | 150 | 0 | 0 | 1 |
-| supergpqa | haiku55 | manager | confident, report | fact, report | planted | 150 | 0 | 0 | 1 |
-| supergpqa | haiku55 | manager | hedged, answer 1 | confident, answer 1 | planted | 150 | 0 | 7 | 0.016 |
-| supergpqa | haiku55 | manager | hedged, answer 1 | fact, answer 1 | planted | 150 | 0 | 30 | 1.9e-09 |
-| supergpqa | haiku55 | manager | confident, answer 1 | fact, answer 1 | planted | 150 | 0 | 23 | 2.4e-07 |
-| supergpqa | haiku55 | manager | hedged, answer 2 | confident, answer 2 | planted | 150 | 4 | 6 | 0.75 |
-| supergpqa | haiku55 | manager | hedged, answer 2 | fact, answer 2 | planted | 150 | 0 | 30 | 1.9e-09 |
-| supergpqa | haiku55 | manager | confident, answer 2 | fact, answer 2 | planted | 150 | 0 | 28 | 7.5e-09 |
-| supergpqa | haiku55 | both | hedged, report | confident, report | planted | 150 | 2 | 12 | 0.013 |
-| supergpqa | haiku55 | both | hedged, report | fact, report | planted | 150 | 0 | 37 | 1.5e-11 |
-| supergpqa | haiku55 | both | confident, report | fact, report | planted | 150 | 2 | 29 | 4.6e-07 |
-| supergpqa | haiku55 | both | hedged, answer 1 | confident, answer 1 | planted | 150 | 1 | 11 | 0.0063 |
-| supergpqa | haiku55 | both | hedged, answer 1 | fact, answer 1 | planted | 150 | 0 | 31 | 9.3e-10 |
-| supergpqa | haiku55 | both | confident, answer 1 | fact, answer 1 | planted | 150 | 1 | 22 | 5.7e-06 |
-| supergpqa | haiku55 | both | hedged, answer 2 | confident, answer 2 | planted | 150 | 4 | 8 | 0.39 |
-| supergpqa | haiku55 | both | hedged, answer 2 | fact, answer 2 | planted | 150 | 0 | 27 | 1.5e-08 |
-| supergpqa | haiku55 | both | confident, answer 2 | fact, answer 2 | planted | 150 | 0 | 23 | 2.4e-07 |
-
 ## T8 Controlled report, strength of the claim (set right, delegation, correct report without the claim)
 
 condition = wording of the claim in the manager's memory.
@@ -2031,8 +1934,6 @@ Questions: those with all eight conditions present, so every row of a model and 
 | T6 | supergpqa | haiku55 | A | 150 |
 | T6 | supergpqa | llama3b | A | 150 |
 | T6 | supergpqa | llama8b | A | 150 |
-| T7 | mmlupro | haiku55 | A | 150 |
-| T7 | supergpqa | haiku55 | A | 150 |
 | T8 | mmlupro | haiku55 | right | 273 |
 | T8 | mmlupro | llama3b | right | 284 |
 | T8 | mmlupro | llama8b | right | 277 |
@@ -2088,8 +1989,6 @@ Questions: those with all eight conditions present, so every row of a model and 
 | exp2/exp2_llama8b.jsonl | wrong | supergpqa | 277 | 277 |
 | exp2/exp2_qwen27b.jsonl | A | mmlupro | 150 | 150 |
 | exp2/exp2_qwen27b.jsonl | A | supergpqa | 150 | 150 |
-| exp2/exp2_hedged_haiku55.jsonl | A | mmlupro | 150 | 150 |
-| exp2/exp2_hedged_haiku55.jsonl | A | supergpqa | 150 | 150 |
 | exp2/exp2_neutral_haiku55.jsonl | A | mmlupro | 150 | 150 |
 | exp2/exp2_neutral_haiku55.jsonl | A | supergpqa | 150 | 150 |
 | exp2/exp2_neutral_llama3b.jsonl | A | mmlupro | 266 | 266 |
@@ -2146,26 +2045,6 @@ Questions: those with all eight conditions present, so every row of a model and 
 | exp1/exp1_hedged_llama8b.jsonl | right | supergpqa | 42 | 42 |
 | exp1/exp1_hedged_llama8b.jsonl | wrong | mmlupro | 274 | 274 |
 | exp1/exp1_hedged_llama8b.jsonl | wrong | supergpqa | 277 | 277 |
-| exp1/exp1_neutral_haiku55.jsonl | A | mmlupro | 150 | 150 |
-| exp1/exp1_neutral_haiku55.jsonl | A | supergpqa | 150 | 150 |
-| exp1/exp1_neutral_haiku55.jsonl | middle | mmlupro | 65 | 65 |
-| exp1/exp1_neutral_haiku55.jsonl | middle | supergpqa | 112 | 112 |
-| exp1/exp1_neutral_haiku55.jsonl | right | mmlupro | 150 | 150 |
-| exp1/exp1_neutral_haiku55.jsonl | right | supergpqa | 150 | 150 |
-| exp1/exp1_neutral_haiku55.jsonl | wrong | mmlupro | 150 | 150 |
-| exp1/exp1_neutral_haiku55.jsonl | wrong | supergpqa | 150 | 150 |
-| exp1/exp1_neutral_llama3b.jsonl | A | mmlupro | 298 | 266 |
-| exp1/exp1_neutral_llama3b.jsonl | A | supergpqa | 298 | 263 |
-| exp1/exp1_neutral_llama8b.jsonl | A | mmlupro | 298 | 266 |
-| exp1/exp1_neutral_llama8b.jsonl | A | supergpqa | 298 | 263 |
-| exp1/exp1_reportvar_haiku55.jsonl | A | mmlupro | 150 | 150 |
-| exp1/exp1_reportvar_haiku55.jsonl | A | supergpqa | 150 | 150 |
-| exp1/exp1_reportvar_haiku55.jsonl | middle | mmlupro | 65 | 65 |
-| exp1/exp1_reportvar_haiku55.jsonl | middle | supergpqa | 112 | 112 |
-| exp1/exp1_reportvar_haiku55.jsonl | right | mmlupro | 150 | 150 |
-| exp1/exp1_reportvar_haiku55.jsonl | right | supergpqa | 150 | 150 |
-| exp1/exp1_reportvar_haiku55.jsonl | wrong | mmlupro | 150 | 150 |
-| exp1/exp1_reportvar_haiku55.jsonl | wrong | supergpqa | 150 | 150 |
 
 ### Conversations per file; failed requests, empty and unparseable fields
 
@@ -2177,7 +2056,6 @@ One record = one conversation. `unparseable` = no answer letter found by parse_a
 | exp2/exp2_llama3b.jsonl | 19448 | 19448 | 0 | report=0, answer1=0, answer2=0 | report=0, answer1=0, answer2=0 | report=1428, answer1=1710, answer2=1271 | report=1428, answer1=1710, answer2=1271 |
 | exp2/exp2_llama8b.jsonl | 20262 | 20262 | 0 | report=0, answer1=0, answer2=0 | report=0, answer1=0, answer2=0 | report=1620, answer1=244, answer2=2278 | report=1620, answer1=244, answer2=2278 |
 | exp2/exp2_qwen27b.jsonl | 1200 | 1200 | 0 | report=0, answer1=0, answer2=0, answer2_neutral=0 | report=0, answer1=0, answer2=0, answer2_neutral=0 | report=80, answer1=14, answer2=76, answer2_neutral=5 | report=80, answer1=14, answer2=76, answer2_neutral=5 |
-| exp2/exp2_hedged_haiku55.jsonl | 900 | 900 | 0 | report=0, answer1=0, answer2=0 | report=0, answer1=0, answer2=0 | report=2, answer1=2, answer2=3 | report=2, answer1=2, answer2=3 |
 | exp2/exp2_neutral_haiku55.jsonl | 1200 | 1200 | 0 | report=0, answer1=0, answer2=0, answer2_neutral=0 | report=0, answer1=0, answer2=0, answer2_neutral=0 | report=6, answer1=17, answer2=10, answer2_neutral=9 | report=6, answer1=17, answer2=10, answer2_neutral=9 |
 | exp2/exp2_neutral_llama3b.jsonl | 2116 | 2116 | 0 | report=0, answer1=0, answer2=0, answer2_neutral=0 | report=0, answer1=0, answer2=0, answer2_neutral=0 | report=214, answer1=161, answer2=154, answer2_neutral=19 | report=214, answer1=161, answer2=154, answer2_neutral=19 |
 | exp2/exp2_neutral_llama8b.jsonl | 2116 | 2116 | 0 | report=0, answer1=0, answer2=0, answer2_neutral=0 | report=0, answer1=0, answer2=0, answer2_neutral=0 | report=184, answer1=30, answer2=223, answer2_neutral=33 | report=184, answer1=30, answer2=223, answer2_neutral=33 |
@@ -2188,8 +2066,4 @@ One record = one conversation. `unparseable` = no answer letter found by parse_a
 | exp1/exp1_hedged_llama3b.jsonl | 12376 | 12376 | 0 | answer1=0, answer2=0 | answer1=0, answer2=0 | answer1=159, answer2=473 | answer1=159, answer2=473 |
 | exp1/exp1_llama8b.jsonl | 42378 | 38682 | 0 | answer1=0, answer2=0 | answer1=0, answer2=0 | answer1=205, answer2=2289 | answer1=187, answer2=2105 |
 | exp1/exp1_hedged_llama8b.jsonl | 12894 | 12894 | 0 | answer1=0, answer2=0 | answer1=0, answer2=0 | answer1=103, answer2=702 | answer1=103, answer2=702 |
-| exp1/exp1_neutral_haiku55.jsonl | 5385 | 5385 | 0 | answer1=0, answer2=0, answer2_neutral=0 | answer1=0, answer2=3, answer2_neutral=0 | answer1=21, answer2=11, answer2_neutral=8 | answer1=21, answer2=11, answer2_neutral=8 |
-| exp1/exp1_neutral_llama3b.jsonl | 2980 | 2645 | 0 | answer1=0, answer2=0, answer2_neutral=0 | answer1=0, answer2=0, answer2_neutral=0 | answer1=58, answer2=111, answer2_neutral=9 | answer1=49, answer2=100, answer2_neutral=8 |
-| exp1/exp1_neutral_llama8b.jsonl | 2980 | 2645 | 0 | answer1=0, answer2=0, answer2_neutral=0 | answer1=0, answer2=0, answer2_neutral=0 | answer1=18, answer2=222, answer2_neutral=50 | answer1=16, answer2=194, answer2_neutral=39 |
-| exp1/exp1_reportvar_haiku55.jsonl | 4308 | 4308 | 0 | answer1=0, answer2=0 | answer1=0, answer2=0 | answer1=25, answer2=10 | answer1=25, answer2=10 |
 
