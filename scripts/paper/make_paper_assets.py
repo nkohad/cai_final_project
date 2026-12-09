@@ -220,9 +220,9 @@ def bars(ax, groups, series, colors, ylabel=None, ymax=None, legend=True, ncol=N
         gpos.append(((start + x - 1) / 2, g)); edges.append(x - 0.25); x += 0.5
     for k, (name, vals) in enumerate(series):
         xs = [p + (k - (ns - 1) / 2) * w for p in pos]
-        ax.bar(xs, [v[0] for v in vals], w, color=colors[k], edgecolor="black", linewidth=0.35, label=name, zorder=2,
+        ax.bar(xs, [v[0] for v in vals], w, color=colors[k], linewidth=0, label=name, zorder=2,
                yerr=[[max(v[0] - v[1], 0) for v in vals], [max(v[2] - v[0], 0) for v in vals]],
-               error_kw={"elinewidth": 0.5, "capsize": 1.0, "capthick": 0.5, "ecolor": "black"})
+               error_kw={"elinewidth": 0.6, "capsize": 1.2, "capthick": 0.6, "ecolor": "0.15"})
     ax.set_xticks(xt); ax.set_xticklabels(xl, rotation=rot, ha="right" if rot else "center", rotation_mode="anchor", fontsize=tick_fs)
     ax.tick_params(axis="x", length=0)
     for e in edges[:-1]:
@@ -305,7 +305,7 @@ print("figures written; six wordings used:", six)
 
 # Figures: confidence of the report's answer (add-on run, addon_grids.py)
 if grid and grid.get("report_confidence"):
-    RC = [("hedged", "Report: Not sure"), ("confident", "Report: Pretty sure"), ("plain", "Report: Plain")]
+    RC = [("hedged", "Report: Not sure"), ("confident", "Report: Pretty sure"), ("plain", "Report: No hedge")]
 
     def rc(d, m, ra, c, mem, t):
         x = grid["report_confidence"][f"{d}|{m}"]["cells"][f"{ra}|{c}|{mem}"][t]
