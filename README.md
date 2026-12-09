@@ -57,7 +57,7 @@ Every number is recomputed from the stored raw outputs; no model runs. Each comm
 
 - `make_paper_assets.py` also writes `generated_right.tex`, `generated_setA.tex`, `generated_right_ci.tex`,
   `report_confidence.tex` and `wordings.tex`. Figure 1 is drawn in the paper source.
-- The paper uses tables T1-T5 and T8-T11 of `paper_tables.json`; T6 (worker asked for sources) is computed but not shown.
+- The paper uses tables T1-T6 and T8-T11 of `paper_tables.json`; T6 (worker asked for sources) backs one sentence of the Analysis.
 - One sentence of the Analysis uses the Claude Opus 5.5 labels of the Claude Haiku 5.5 worker reports:
   `.venv/bin/python scripts/labels/score_report_labels.py --model haiku55`
   (-> `results/labels/exp2_reports_haiku55/summary_haiku55.json`).
