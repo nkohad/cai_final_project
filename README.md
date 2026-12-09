@@ -209,7 +209,7 @@ modules): `.venv/bin/python scripts/docs/dump_prompts.py` (needs the unpacked ou
 
 **API spend: $40.39** for all Claude Haiku 5.5 calls (155,990 calls, 204.8 M input and 107.8 M output tokens), from
 the ledger `results/data/api_spend_v2.jsonl.gz`. Prices: $0.10 / $0.50 per million input / output tokens; the
-Message Batches API costs half. Three rows are runs whose outputs are not in this repository (marked *).
+Message Batches API costs half.
 
 | Purpose | Calls | USD |
 |---|---|---|
@@ -218,7 +218,7 @@ Message Batches API costs half. Three rows are runs whose outputs are not in thi
 | Experiment 2: more wordings ("I'm sure", professor, AI assistant) | 3,330 | 1.54 |
 | Experiment 2: confidence of the report | 17,760 | 4.21 |
 | Experiment 1: main run / neutral follow-up | 29,079 / 1,200 | 7.55 / 0.21 |
-| * two more report versions / controlled-report neutral follow-up / generated-report hedged wording | 8,616 / 5,385 / 2,100 | 2.23 / 0.93 / 0.53 |
+| Intermediate experiments not used in the paper | 16,101 | 3.69 |
 | Total | 155,990 | 40.39 |
 
 Rows are rounded to cents, so they add up to one cent more than the total.
