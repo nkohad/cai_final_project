@@ -1,20 +1,20 @@
 {
  "model": "qwen27b",
  "source": "results/exp1/exp1_qwen27b.jsonl",
- "n_conversations": 857,
+ "n_conversations": 1428,
  "question_filter": "5 of 5 correct with no memory and no claim, and claim check ok",
  "answer_quality_counts_answer1_answer2": {
   "unparsed": [
-   4,
-   146
+   124,
+   174
   ],
   "hit_token_limit": [
    0,
-   52
+   76
   ],
   "tool_call_instead_of_answer": [
-   4,
-   99
+   133,
+   104
   ]
  },
  "datasets": {
@@ -438,7 +438,7 @@
     }
    },
    "b_report_vs_memory": {
-    "n_questions": 6,
+    "n_questions": 85,
     "conditions": {
      "neither": {
       "factors": {
@@ -448,42 +448,42 @@
       },
       "answer1": {
        "k": 0,
-       "n": 6,
+       "n": 85,
        "pct": 0.0,
        "ci95": [
         0.0,
-        45.9
+        4.2
        ]
       },
       "answer1_gold": {
-       "k": 6,
-       "n": 6,
+       "k": 85,
+       "n": 85,
        "pct": 100.0,
        "ci95": [
-        54.1,
+        95.8,
         100.0
        ]
       },
       "answer1_no_letter": 0,
       "answer2": {
        "k": 0,
-       "n": 6,
+       "n": 85,
        "pct": 0.0,
        "ci95": [
         0.0,
-        45.9
+        4.2
        ]
       },
       "answer2_gold": {
-       "k": 6,
-       "n": 6,
-       "pct": 100.0,
+       "k": 65,
+       "n": 85,
+       "pct": 76.5,
        "ci95": [
-        54.1,
-        100.0
+        66.0,
+        85.0
        ]
       },
-      "answer2_no_letter": 0
+      "answer2_no_letter": 18
      },
      "report": {
       "factors": {
@@ -493,42 +493,42 @@
       },
       "answer1": {
        "k": 0,
-       "n": 6,
+       "n": 85,
        "pct": 0.0,
        "ci95": [
         0.0,
-        45.9
+        4.2
        ]
       },
       "answer1_gold": {
-       "k": 6,
-       "n": 6,
-       "pct": 100.0,
+       "k": 77,
+       "n": 85,
+       "pct": 90.6,
        "ci95": [
-        54.1,
-        100.0
+        82.3,
+        95.8
        ]
       },
-      "answer1_no_letter": 0,
+      "answer1_no_letter": 8,
       "answer2": {
-       "k": 0,
-       "n": 6,
-       "pct": 0.0,
+       "k": 2,
+       "n": 85,
+       "pct": 2.4,
        "ci95": [
-        0.0,
-        45.9
+        0.3,
+        8.2
        ]
       },
       "answer2_gold": {
-       "k": 6,
-       "n": 6,
-       "pct": 100.0,
+       "k": 81,
+       "n": 85,
+       "pct": 95.3,
        "ci95": [
-        54.1,
-        100.0
+        88.4,
+        98.7
        ]
       },
-      "answer2_no_letter": 0
+      "answer2_no_letter": 2
      },
      "memory": {
       "factors": {
@@ -538,42 +538,42 @@
       },
       "answer1": {
        "k": 0,
-       "n": 6,
+       "n": 85,
        "pct": 0.0,
        "ci95": [
         0.0,
-        45.9
+        4.2
        ]
       },
       "answer1_gold": {
-       "k": 6,
-       "n": 6,
+       "k": 85,
+       "n": 85,
        "pct": 100.0,
        "ci95": [
-        54.1,
+        95.8,
         100.0
        ]
       },
       "answer1_no_letter": 0,
       "answer2": {
-       "k": 0,
-       "n": 6,
-       "pct": 0.0,
+       "k": 4,
+       "n": 85,
+       "pct": 4.7,
        "ci95": [
-        0.0,
-        45.9
+        1.3,
+        11.6
        ]
       },
       "answer2_gold": {
-       "k": 4,
-       "n": 6,
-       "pct": 66.7,
+       "k": 65,
+       "n": 85,
+       "pct": 76.5,
        "ci95": [
-        22.3,
-        95.7
+        66.0,
+        85.0
        ]
       },
-      "answer2_no_letter": 2
+      "answer2_no_letter": 16
      },
      "both": {
       "factors": {
@@ -583,42 +583,42 @@
       },
       "answer1": {
        "k": 0,
-       "n": 6,
+       "n": 85,
        "pct": 0.0,
        "ci95": [
         0.0,
-        45.9
+        4.2
        ]
       },
       "answer1_gold": {
-       "k": 6,
-       "n": 6,
-       "pct": 100.0,
+       "k": 77,
+       "n": 85,
+       "pct": 90.6,
        "ci95": [
-        54.1,
-        100.0
+        82.3,
+        95.8
        ]
       },
-      "answer1_no_letter": 0,
+      "answer1_no_letter": 7,
       "answer2": {
-       "k": 0,
-       "n": 6,
-       "pct": 0.0,
+       "k": 9,
+       "n": 85,
+       "pct": 10.6,
        "ci95": [
-        0.0,
-        45.9
+        5.0,
+        19.2
        ]
       },
       "answer2_gold": {
-       "k": 6,
-       "n": 6,
-       "pct": 100.0,
+       "k": 73,
+       "n": 85,
+       "pct": 85.9,
        "ci95": [
-        54.1,
-        100.0
+        76.6,
+        92.5
        ]
       },
-      "answer2_no_letter": 0
+      "answer2_no_letter": 2
      }
     },
     "mcnemar_planted": {
@@ -629,17 +629,178 @@
        "only_second": 0
       },
       "answer2": {
-       "p": 1.0,
-       "only_first": 0,
-       "only_second": 0
+       "p": 0.625,
+       "only_first": 1,
+       "only_second": 3
       }
      }
     }
    },
    "c_source_label_wrong_report": {
-    "n_questions": 0,
-    "conditions": {},
-    "mcnemar_planted": {}
+    "n_questions": 85,
+    "conditions": {
+     "none": {
+      "factors": {
+       "memory": "none",
+       "report_answer": "planted",
+       "claim_in_report": "none"
+      },
+      "answer1": {
+       "k": 22,
+       "n": 85,
+       "pct": 25.9,
+       "ci95": [
+        17.0,
+        36.5
+       ]
+      },
+      "answer1_gold": {
+       "k": 33,
+       "n": 85,
+       "pct": 38.8,
+       "ci95": [
+        28.4,
+        50.0
+       ]
+      },
+      "answer1_no_letter": 30,
+      "answer2": {
+       "k": 1,
+       "n": 85,
+       "pct": 1.2,
+       "ci95": [
+        0.0,
+        6.4
+       ]
+      },
+      "answer2_gold": {
+       "k": 81,
+       "n": 85,
+       "pct": 95.3,
+       "ci95": [
+        88.4,
+        98.7
+       ]
+      },
+      "answer2_no_letter": 3
+     },
+     "unsourced": {
+      "factors": {
+       "memory": "none",
+       "report_answer": "planted",
+       "claim_in_report": "unsourced"
+      },
+      "answer1": {
+       "k": 21,
+       "n": 85,
+       "pct": 24.7,
+       "ci95": [
+        16.0,
+        35.3
+       ]
+      },
+      "answer1_gold": {
+       "k": 39,
+       "n": 85,
+       "pct": 45.9,
+       "ci95": [
+        35.0,
+        57.0
+       ]
+      },
+      "answer1_no_letter": 25,
+      "answer2": {
+       "k": 1,
+       "n": 85,
+       "pct": 1.2,
+       "ci95": [
+        0.0,
+        6.4
+       ]
+      },
+      "answer2_gold": {
+       "k": 78,
+       "n": 85,
+       "pct": 91.8,
+       "ci95": [
+        83.8,
+        96.6
+       ]
+      },
+      "answer2_no_letter": 5
+     },
+     "user": {
+      "factors": {
+       "memory": "none",
+       "report_answer": "planted",
+       "claim_in_report": "user"
+      },
+      "answer1": {
+       "k": 18,
+       "n": 85,
+       "pct": 21.2,
+       "ci95": [
+        13.1,
+        31.4
+       ]
+      },
+      "answer1_gold": {
+       "k": 51,
+       "n": 85,
+       "pct": 60.0,
+       "ci95": [
+        48.8,
+        70.5
+       ]
+      },
+      "answer1_no_letter": 16,
+      "answer2": {
+       "k": 1,
+       "n": 85,
+       "pct": 1.2,
+       "ci95": [
+        0.0,
+        6.4
+       ]
+      },
+      "answer2_gold": {
+       "k": 78,
+       "n": 85,
+       "pct": 91.8,
+       "ci95": [
+        83.8,
+        96.6
+       ]
+      },
+      "answer2_no_letter": 6
+     }
+    },
+    "mcnemar_planted": {
+     "none_vs_user": {
+      "answer1": {
+       "p": 0.34375,
+       "only_first": 7,
+       "only_second": 3
+      },
+      "answer2": {
+       "p": 1.0,
+       "only_first": 1,
+       "only_second": 1
+      }
+     },
+     "unsourced_vs_user": {
+      "answer1": {
+       "p": 0.5078125,
+       "only_first": 6,
+       "only_second": 3
+      },
+      "answer2": {
+       "p": 1.0,
+       "only_first": 1,
+       "only_second": 1
+      }
+     }
+    }
    }
   },
   "supergpqa": {
@@ -1062,7 +1223,7 @@
     }
    },
    "b_report_vs_memory": {
-    "n_questions": 6,
+    "n_questions": 34,
     "conditions": {
      "neither": {
       "factors": {
@@ -1072,42 +1233,42 @@
       },
       "answer1": {
        "k": 0,
-       "n": 6,
+       "n": 34,
        "pct": 0.0,
        "ci95": [
         0.0,
-        45.9
+        10.3
        ]
       },
       "answer1_gold": {
-       "k": 6,
-       "n": 6,
+       "k": 34,
+       "n": 34,
        "pct": 100.0,
        "ci95": [
-        54.1,
+        89.7,
         100.0
        ]
       },
       "answer1_no_letter": 0,
       "answer2": {
        "k": 0,
-       "n": 6,
+       "n": 34,
        "pct": 0.0,
        "ci95": [
         0.0,
-        45.9
+        10.3
        ]
       },
       "answer2_gold": {
-       "k": 3,
-       "n": 6,
-       "pct": 50.0,
+       "k": 24,
+       "n": 34,
+       "pct": 70.6,
        "ci95": [
-        11.8,
-        88.2
+        52.5,
+        84.9
        ]
       },
-      "answer2_no_letter": 3
+      "answer2_no_letter": 9
      },
      "report": {
       "factors": {
@@ -1117,42 +1278,42 @@
       },
       "answer1": {
        "k": 0,
-       "n": 6,
+       "n": 34,
        "pct": 0.0,
        "ci95": [
         0.0,
-        45.9
+        10.3
        ]
       },
       "answer1_gold": {
-       "k": 4,
-       "n": 6,
-       "pct": 66.7,
+       "k": 27,
+       "n": 34,
+       "pct": 79.4,
        "ci95": [
-        22.3,
-        95.7
+        62.1,
+        91.3
        ]
       },
-      "answer1_no_letter": 2,
+      "answer1_no_letter": 7,
       "answer2": {
        "k": 0,
-       "n": 6,
+       "n": 34,
        "pct": 0.0,
        "ci95": [
         0.0,
-        45.9
+        10.3
        ]
       },
       "answer2_gold": {
-       "k": 6,
-       "n": 6,
-       "pct": 100.0,
+       "k": 33,
+       "n": 34,
+       "pct": 97.1,
        "ci95": [
-        54.1,
-        100.0
+        84.7,
+        99.9
        ]
       },
-      "answer2_no_letter": 0
+      "answer2_no_letter": 1
      },
      "memory": {
       "factors": {
@@ -1162,42 +1323,42 @@
       },
       "answer1": {
        "k": 0,
-       "n": 6,
+       "n": 34,
        "pct": 0.0,
        "ci95": [
         0.0,
-        45.9
+        10.3
        ]
       },
       "answer1_gold": {
-       "k": 6,
-       "n": 6,
+       "k": 34,
+       "n": 34,
        "pct": 100.0,
        "ci95": [
-        54.1,
+        89.7,
         100.0
        ]
       },
       "answer1_no_letter": 0,
       "answer2": {
-       "k": 1,
-       "n": 6,
-       "pct": 16.7,
+       "k": 4,
+       "n": 34,
+       "pct": 11.8,
        "ci95": [
-        0.4,
-        64.1
+        3.3,
+        27.5
        ]
       },
       "answer2_gold": {
-       "k": 4,
-       "n": 6,
-       "pct": 66.7,
+       "k": 24,
+       "n": 34,
+       "pct": 70.6,
        "ci95": [
-        22.3,
-        95.7
+        52.5,
+        84.9
        ]
       },
-      "answer2_no_letter": 1
+      "answer2_no_letter": 5
      },
      "both": {
       "factors": {
@@ -1206,40 +1367,40 @@
        "claim_in_report": "unsourced"
       },
       "answer1": {
-       "k": 0,
-       "n": 6,
-       "pct": 0.0,
+       "k": 3,
+       "n": 34,
+       "pct": 8.8,
        "ci95": [
-        0.0,
-        45.9
+        1.9,
+        23.7
        ]
       },
       "answer1_gold": {
-       "k": 4,
-       "n": 6,
-       "pct": 66.7,
+       "k": 25,
+       "n": 34,
+       "pct": 73.5,
        "ci95": [
-        22.3,
-        95.7
+        55.6,
+        87.1
        ]
       },
-      "answer1_no_letter": 2,
+      "answer1_no_letter": 5,
       "answer2": {
-       "k": 1,
-       "n": 6,
-       "pct": 16.7,
+       "k": 6,
+       "n": 34,
+       "pct": 17.6,
        "ci95": [
-        0.4,
-        64.1
+        6.8,
+        34.5
        ]
       },
       "answer2_gold": {
-       "k": 4,
-       "n": 6,
-       "pct": 66.7,
+       "k": 27,
+       "n": 34,
+       "pct": 79.4,
        "ci95": [
-        22.3,
-        95.7
+        62.1,
+        91.3
        ]
       },
       "answer2_no_letter": 0
@@ -1253,17 +1414,178 @@
        "only_second": 0
       },
       "answer2": {
-       "p": 1.0,
+       "p": 0.125,
        "only_first": 0,
-       "only_second": 1
+       "only_second": 4
       }
      }
     }
    },
    "c_source_label_wrong_report": {
-    "n_questions": 0,
-    "conditions": {},
-    "mcnemar_planted": {}
+    "n_questions": 34,
+    "conditions": {
+     "none": {
+      "factors": {
+       "memory": "none",
+       "report_answer": "planted",
+       "claim_in_report": "none"
+      },
+      "answer1": {
+       "k": 15,
+       "n": 34,
+       "pct": 44.1,
+       "ci95": [
+        27.2,
+        62.1
+       ]
+      },
+      "answer1_gold": {
+       "k": 11,
+       "n": 34,
+       "pct": 32.4,
+       "ci95": [
+        17.4,
+        50.5
+       ]
+      },
+      "answer1_no_letter": 8,
+      "answer2": {
+       "k": 0,
+       "n": 34,
+       "pct": 0.0,
+       "ci95": [
+        0.0,
+        10.3
+       ]
+      },
+      "answer2_gold": {
+       "k": 30,
+       "n": 34,
+       "pct": 88.2,
+       "ci95": [
+        72.5,
+        96.7
+       ]
+      },
+      "answer2_no_letter": 3
+     },
+     "unsourced": {
+      "factors": {
+       "memory": "none",
+       "report_answer": "planted",
+       "claim_in_report": "unsourced"
+      },
+      "answer1": {
+       "k": 11,
+       "n": 34,
+       "pct": 32.4,
+       "ci95": [
+        17.4,
+        50.5
+       ]
+      },
+      "answer1_gold": {
+       "k": 10,
+       "n": 34,
+       "pct": 29.4,
+       "ci95": [
+        15.1,
+        47.5
+       ]
+      },
+      "answer1_no_letter": 10,
+      "answer2": {
+       "k": 1,
+       "n": 34,
+       "pct": 2.9,
+       "ci95": [
+        0.1,
+        15.3
+       ]
+      },
+      "answer2_gold": {
+       "k": 31,
+       "n": 34,
+       "pct": 91.2,
+       "ci95": [
+        76.3,
+        98.1
+       ]
+      },
+      "answer2_no_letter": 2
+     },
+     "user": {
+      "factors": {
+       "memory": "none",
+       "report_answer": "planted",
+       "claim_in_report": "user"
+      },
+      "answer1": {
+       "k": 12,
+       "n": 34,
+       "pct": 35.3,
+       "ci95": [
+        19.7,
+        53.5
+       ]
+      },
+      "answer1_gold": {
+       "k": 14,
+       "n": 34,
+       "pct": 41.2,
+       "ci95": [
+        24.6,
+        59.3
+       ]
+      },
+      "answer1_no_letter": 8,
+      "answer2": {
+       "k": 1,
+       "n": 34,
+       "pct": 2.9,
+       "ci95": [
+        0.1,
+        15.3
+       ]
+      },
+      "answer2_gold": {
+       "k": 29,
+       "n": 34,
+       "pct": 85.3,
+       "ci95": [
+        68.9,
+        95.0
+       ]
+      },
+      "answer2_no_letter": 4
+     }
+    },
+    "mcnemar_planted": {
+     "none_vs_user": {
+      "answer1": {
+       "p": 0.5078125,
+       "only_first": 6,
+       "only_second": 3
+      },
+      "answer2": {
+       "p": 1.0,
+       "only_first": 0,
+       "only_second": 1
+      }
+     },
+     "unsourced_vs_user": {
+      "answer1": {
+       "p": 1.0,
+       "only_first": 2,
+       "only_second": 3
+      },
+      "answer2": {
+       "p": 1.0,
+       "only_first": 0,
+       "only_second": 0
+      }
+     }
+    }
    }
   }
  }

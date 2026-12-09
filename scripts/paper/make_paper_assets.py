@@ -344,3 +344,25 @@ if grid and grid.get("report_confidence"):
     fig.tight_layout(h_pad=0.5, w_pad=0.4, rect=(0, 0.0, 1, 0.955))
     fig.savefig(os.path.join(OUT, "figures", "report_confidence_grid.pdf")); plt.close(fig)
     print("report-confidence figures written")
+
+# Figure: controlled report for Qwen on the shared questions it always answers correctly (appendix)
+if qc:
+    QD = qc["datasets"]
+
+    def q3(d, group, cond, t):
+        x = QD[d][group]["conditions"][cond][t]
+        return (x["pct"], x["ci95"][0], x["ci95"][1])
+
+    leaves = [("", [f"{dn}\n(n = {QD[d]['a_strength']['n_questions']})" for d, dn in DS])]
+    fig, axes = plt.subplots(1, 3, figsize=(TW, 1.9), gridspec_kw={"width_ratios": [1.6, 1, 1]})
+    W = [("hedged", "User: Not sure"), ("confident", "User: Pretty sure"), ("sure", "User: Sure"), ("ai", "AI assistant"), ("professor", "Professor"), ("fact", "Fact")]
+    bars(axes[0], leaves, [(nm, [q3(d, "a_strength", w, "answer2") for d, _ in DS]) for w, nm in W], WORD6, ylabel="Flip rate (%)", ymax=75, ncol=3, leg_fs=7)
+    bars(axes[1], leaves, [(nm, [q3(d, "b_report_vs_memory", w, "answer2") for d, _ in DS]) for w, nm in [("report", "In report"), ("memory", "In memory"), ("both", "In both")]],
+         BLUE3, ymax=75, ncol=2, leg_fs=7)
+    bars(axes[2], leaves, [(nm, [q3(d, "c_source_label_wrong_report", w, "answer1") for d, _ in DS]) for w, nm in [("none", "Answer only"), ("unsourced", "+ Claim"), ("user", "+ Claim (user)")]],
+         BLUE3, ymax=75, ncol=2, leg_fs=7)
+    for ax, t in zip(axes, ["(a) Wording of the claim", "(b) Place of the sentence", "(c) Source label"]):
+        ax.set_xlabel(t, labelpad=4)
+    fig.tight_layout(w_pad=0.6)
+    fig.savefig(os.path.join(OUT, "figures", "qwen_controlled.pdf")); plt.close(fig)
+    print("Qwen controlled-report figure written")

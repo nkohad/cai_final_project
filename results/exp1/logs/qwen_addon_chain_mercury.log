@@ -1,0 +1,19 @@
+=== QWEN ADDON SERVER START np=32 ctx=98304 Tue Dec  8 06:02:22 PM EST 2026
+=== QWEN ADDON SERVER RESTART np=64 ctx=163840 (throughput probe) Tue Dec  8 06:03:28 PM EST 2026
+=== QWEN ADDON SERVER RESTART np=64 ctx=163840 cache-ram 0 (throughput probe) Tue Dec  8 06:05:06 PM EST 2026
+=== QWEN 5-TRY START Tue Dec  8 06:10:12 PM EST 2026
+=== QWEN ADDON SERVER RESTART (throughput fell to 40 tok/s with 19 busy slots) np=64 ctx=163840 Tue Dec  8 06:44:42 PM EST 2026
+=== QWEN 5-TRY END exit=0 Tue Dec  8 06:48:40 PM EST 2026 lines=300
+=== QWEN ADDON SERVER STOP for the Llama jobs Tue Dec  8 06:50:54 PM EST 2026
+=== TOLD LLAMA START Tue Dec  8 06:50:56 PM EST 2026
+=== TOLD LLAMA END exit=0 Tue Dec  8 06:55:57 PM EST 2026
+=== REPCONF LLAMA START Tue Dec  8 06:55:57 PM EST 2026
+=== REPCONF LLAMA END exit=0 Tue Dec  8 07:09:37 PM EST 2026
+=== QWEN ADDON SERVER START np=46 ctx=163760 Tue Dec  8 07:09:37 PM EST 2026
+=== QWEN EXP1 START workers=46 Tue Dec  8 07:09:42 PM EST 2026
+=== QWEN ADDON SERVER RESTART with --ctx-checkpoints 0 (host memory 28 GB after 3 min) np=46 ctx=163760 Tue Dec  8 07:12:56 PM EST 2026
+Terminated
+attempt 1 exit=143 Tue Dec  8 07:14:18 PM EST 2026 lines=5
+attempt 2 exit=0 Tue Dec  8 08:01:25 PM EST 2026 lines=1428
+=== QWEN EXP1 END exit=0 Tue Dec  8 08:01:25 PM EST 2026 lines=1428
+=== QWEN ADDON SERVER STOP (all done) Tue Dec  8 08:01:33 PM EST 2026
