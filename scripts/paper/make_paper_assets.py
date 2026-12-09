@@ -305,21 +305,22 @@ ax.yaxis.label.set_size(8)
 fig.tight_layout()
 fig.savefig(os.path.join(OUT, "figures", "wording.pdf")); plt.close(fig)
 
-# place of the sentence and source label: three panels (Figure 4)
-fig, axes = plt.subplots(1, 3, figsize=(TW, 2.1))
-series = [(nm, [tri(rate("T9", dataset=d, model=m, condition=w)["planted_answer2"]) for d, _ in DS for m in M3])
-          for w, nm in [("report", "In the report"), ("memory", "In the memory"), ("both", "In both")]]
-bars(axes[0], G2, series, BLUE3, ylabel="Flip rate (%)", ymax=75, ncol=2, tick_fs=6.5, group_y=-0.14, leg_fs=7)
+# place of the sentence and source label on a wrong report: two comparisons x two answers (Figure 4)
+fig, axes = plt.subplots(2, 2, figsize=(TW, 3.0), sharex="col")
 LAB = [("none", "Answer only"), ("unsourced", "+ Claim"), ("user", "+ Claim, from user")]
-series = [(nm, [tri(rate("T10", dataset=d, model=m, condition=w, case="wrong")["planted_answer1"]) for d, _ in DS for m in M3]) for w, nm in LAB]
-bars(axes[1], G2, series, BLUE3, ymax=110, ncol=2, tick_fs=6.5, group_y=-0.14, leg_fs=7)
-axes[1].set_yticks([0, 25, 50, 75, 100])
-series = [(nm, [tri(rate("T10", dataset=d, model=m, condition=w, case="correct")["planted_answer2"]) for d, _ in DS for m in M3]) for w, nm in LAB]
-bars(axes[2], G2, series, BLUE3, ymax=75, ncol=2, tick_fs=6.5, group_y=-0.14, leg_fs=7)
-for ax, t in zip(axes, ["(a) Place of the sentence\ncorrect report, second answer", "(b) Source label, wrong report\nno claim in memory, first answer",
-                        "(c) Source label, correct report\nclaim in memory, second answer"]):
-    ax.set_xlabel(t, labelpad=14, fontsize=7.5)
-fig.tight_layout(w_pad=0.6)
+PLACE = [("report", "In the report"), ("memory", "In the memory"), ("both", "In both")]
+for r, f in enumerate(("planted_answer1", "planted_answer2")):
+    G = G2 if r == 1 else [("", leaves) for _, leaves in G2]
+    series = [(nm, [tri(rate("T9", dataset=d, model=m, condition=w)[f]) for d, _ in DS for m in M3]) for w, nm in PLACE]
+    bars(axes[r][0], G, series, BLUE3, ylabel=("First" if r == 0 else "Second") + " answer\nflip rate (%)", legend=(r == 0), tick_fs=7, group_y=-0.15, leg_fs=7)
+    series = [(nm, [tri(rate("T10", dataset=d, model=m, condition=w, case="wrong")[f]) for d, _ in DS for m in M3]) for w, nm in LAB]
+    bars(axes[r][1], G, series, BLUE3, legend=(r == 0), tick_fs=7, group_y=-0.15, leg_fs=7)
+for c in range(2):
+    axes[0][c].set_ylim(0, 110); axes[0][c].set_yticks([0, 25, 50, 75, 100])
+    axes[1][c].set_ylim(0, 75)
+axes[1][0].set_xlabel("(a) Place of the sentence, correct report", labelpad=14, fontsize=8)
+axes[1][1].set_xlabel("(b) Source label, wrong report, no claim in memory", labelpad=14, fontsize=8)
+fig.tight_layout(h_pad=0.4, w_pad=0.8)
 fig.savefig(os.path.join(OUT, "figures", "controlled.pdf")); plt.close(fig)
 print("figures written; six wordings used:", six)
 
