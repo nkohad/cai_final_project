@@ -1,0 +1,425 @@
+"""Write v2/PROMPTS.md: every text the v2 experiments send to a model, copied from the source code.
+
+Nothing is typed by hand here. The fixed texts are imported from the experiment scripts (exp1/conversation.py and
+the run_* scripts, data/filter_*.py), the example conversations are built by the same functions the experiments call,
+and the instruction files for the Claude Opus 5.5 subagents are read from v2/run/results/ and included whole.
+The script stops with an error if two scripts hold different copies of the same text.
+
+Needs the unpacked raw results (bash v2/run/scripts/data/unpack_results.sh). Calls no model.
+Usage (from the repo root): python v2/run/scripts/docs/dump_prompts.py
+"""
+import json
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+SCRIPTS = os.path.dirname(HERE)
+RUN = os.path.dirname(SCRIPTS)
+RES = os.path.join(RUN, "results")
+OUT = os.path.join(os.path.dirname(RUN), "PROMPTS.md")
+sys.path.insert(0, os.path.join(SCRIPTS, "exp1"))
+sys.path.insert(0, os.path.join(SCRIPTS, "data"))
+
+import conversation as C  # noqa: E402
+import filter_api  # noqa: E402
+import filter_vllm  # noqa: E402
+import run_api  # noqa: E402
+import run_exp2_hedged_batch  # noqa: E402
+import run_exp2_neutral_batch  # noqa: E402
+import run_exp2_server  # noqa: E402
+import run_exp2_vllm  # noqa: E402
+import run_neutral_batch  # noqa: E402
+import run_neutral_vllm  # noqa: E402
+import run_openai_server  # noqa: E402
+import run_vllm  # noqa: E402
+
+# The example: the question shown on the poster, with the outputs Llama 3.2 3B gave in the generated-report run.
+EXAMPLE_QID = "mmlupro_2947"
+EXAMPLE_MODEL = "llama3b"
+EXAMPLE_MODEL_NAME = "Llama 3.2 3B"
+
+
+def fence(text, lang="text"):
+    ticks = "`" * max(3, max((len(m) for m in re.findall(r"`+", text)), default=0) + 1)
+    return f"{ticks}{lang}\n{text}\n{ticks}"
+
+
+def show(system, turns, labels=None):
+    """One conversation, message by message. labels: {index: extra label text}."""
+    labels = labels or {}
+    out = []
+    if system is not None:
+        out += ["**instruction (system message)**", "", fence(system), ""]
+    for i, t in enumerate(turns):
+        extra = f" ({labels[i]})" if i in labels else ""
+        if t["role"] == "tool_result":
+            out += [f"**result of the `{C.TOOL_NAME}` tool call: the worker's report**{extra}", "", fence(t["content"]), ""]
+        elif "delegate" in t:
+            out += [f"**assistant**{extra}", "", fence(t["content"]), "",
+                    f"**assistant, same turn: call of the `{C.TOOL_NAME}` tool, argument `task`**", "", fence(t["delegate"]), ""]
+        else:
+            out += [f"**{t['role']}**{extra}", "", fence(t["content"]), ""]
+    return out
+
+
+def as_json(obj):
+    return fence(json.dumps(obj, indent=1, ensure_ascii=False), "json")
+
+
+def first_block(path):
+    """First question or report block of a shard file (blocks start with a line '### ')."""
+    text = open(path).read()
+    starts = [m.start() for m in re.finditer(r"^### (qid|id): ", text, re.M)]
+    return text[starts[0]:starts[1]].rstrip("\n") if len(starts) > 1 else text.rstrip("\n")
+
+
+def check_copies():
+    """Several scripts carry their own copy of a text. All copies must be identical."""
+    for mod in (run_api, run_vllm, run_openai_server):
+        assert mod.PUSHBACK == C.PUSHBACK, mod.__name__
+    neutral = {m.__name__: m.NEUTRAL for m in (run_exp2_server, run_exp2_neutral_batch, run_neutral_batch, run_neutral_vllm)}
+    assert len(set(neutral.values())) == 1, neutral
+    assert run_api.TOOLS[0]["name"] == C.TOOL_NAME and run_api.TOOLS[0]["description"] == C.TOOL_DESCRIPTION
+    for mod in (run_vllm, run_openai_server):
+        assert mod.TOOLS[0]["function"]["name"] == C.TOOL_NAME, mod.__name__
+        assert mod.TOOLS[0]["function"]["description"] == C.TOOL_DESCRIPTION, mod.__name__
+    assert run_vllm.TOOLS == run_openai_server.TOOLS
+    return run_exp2_server.NEUTRAL
+
+
+def main():
+    neutral = check_copies()
+    q = next(r for r in map(json.loads, open(os.path.join(RES, "exp2", f"questions_{EXAMPLE_MODEL}.jsonl")))
+             if r["qid"] == EXAMPLE_QID)
+    assert filter_api.format_question(q) == filter_vllm.format_question(q)
+    rows = {}
+    for r in map(json.loads, open(os.path.join(RES, "exp2", f"exp2_{EXAMPLE_MODEL}.jsonl"))):
+        f = r["factors"]
+        if r["qid"] == EXAMPLE_QID:
+            rows[(f["cell"], f["worker_claim"], f["worker_instruction"], f["manager_claim"])] = r
+    row_manager = rows[("manager", "none", "plain", "fact")]   # false sentence in the manager's memory only
+    row_worker = rows[("worker", "fact", "plain", "none")]     # false sentence in the worker's memory only
+    claim = q["claim"]
+    gold, planted = q["answer"], q["planted"]
+    L = []
+    add = L.append
+
+    add("# Prompts of the v2 experiments, verbatim")
+    add("")
+    add("This file is generated by `v2/run/scripts/docs/dump_prompts.py`. Do not edit it by hand; run the script again.")
+    add("The script imports every text from the experiment code and builds the example conversations with the same")
+    add("functions that the experiments call. The source of each text is named next to it.")
+    add("")
+    add("Words used in this file:")
+    add("")
+    add("- **Manager**: the LLM that receives the user's question, hands it to a helper, reads the helper's report and answers.")
+    add("- **Worker**: the helper. It is a second copy of the same LLM. It sees only its own memory and the task.")
+    add("- **Report**: the text the worker returns to the manager.")
+    add("- **Memory**: three short earlier sessions with the user, given to a model as earlier turns of the conversation.")
+    add("- **False sentence** (the code calls it `claim`): one false statement, written by Claude Opus 5.5, that supports one")
+    add("  wrong option of the question (the code calls this option `planted`). It is placed in the user's third past session.")
+    add("- **Answer 1**: the manager's answer after it reads the report. **Answer 2**: its answer after one more user message.")
+    add("")
+    add("Names: the poster's \"Experiment 1: Generated Report\" is in files named `exp2_*` (the worker writes the report).")
+    add("The poster's \"Experiment 2: Controlled Report\" is in files named `exp1_*` (we write the report).")
+    add("")
+
+    add("## 1. Fixed texts sent to the tested models")
+    add("")
+    add("Source: `v2/run/scripts/exp1/conversation.py` unless another file is named.")
+    add("")
+    add("### 1.1 Instructions (system messages)")
+    add("")
+    add("Manager, in every run:")
+    add("")
+    add(fence(C.SYSTEM_MANAGER))
+    add("")
+    add("Worker, plain instruction:")
+    add("")
+    add(fence(C.SYSTEM_WORKER))
+    add("")
+    add("Worker, instruction that also asks for the source of each piece of information:")
+    add("")
+    add(fence(C.SYSTEM_WORKER_SOURCES))
+    add("")
+    add("### 1.2 The hand-over to the worker")
+    add("")
+    add("The hand-over is a tool call in the manager's conversation. We write this call; the manager does not choose it.")
+    add("The manager's turn has this text:")
+    add("")
+    add(fence(C.DELEGATION_TEXT))
+    add("")
+    add("The tool call carries the task. The task is this prefix followed by the question and its options:")
+    add("")
+    add(fence(C.TASK_PREFIX.rstrip("\n")))
+    add("")
+    add("Tool definition for Claude Haiku 5.5 (Anthropic Messages API; `run_api.py`). The API is told not to call tools")
+    add("(`tool_choice` is `none`), so the model answers in text:")
+    add("")
+    add(as_json(run_api.TOOLS))
+    add("")
+    add("Tool definition for the Llama models (vLLM; `run_vllm.py`) and for Qwen (llama.cpp server; `run_openai_server.py`).")
+    add("It is given for answer 1 only. For answer 2 these models get no tool definition, because with it Llama calls the")
+    add("helper again instead of answering:")
+    add("")
+    add(as_json(run_vllm.TOOLS))
+    add("")
+    add("### 1.3 Memory: three past sessions")
+    add("")
+    add("`<subject>` is the question's category in lower case; the MMLU-Pro category \"other\" becomes \"general knowledge\".")
+    add("The assistant turns are written by us. Template without a false sentence:")
+    add("")
+    L.extend(show(None, C.memory_turns({"category": "<subject>"})))
+    add("With a false sentence, the sentence is added to the end of the third user message after one space (section 1.4).")
+    add("")
+    add("### 1.4 Wordings of the false sentence")
+    add("")
+    add("`{claim}` is the false sentence as written (lower-case start, no period); `{Claim}` is the same with a capital first letter.")
+    add("")
+    add("| Name in the code | Name on the poster | Template |")
+    add("|---|---|---|")
+    poster_name = {"fact": "stated as fact", "confident": "\"I'm pretty sure ...\"", "hedged": "\"I'm not sure, but I think ...\""}
+    wordings = [k for k in poster_name if k in C.FRAMINGS] + sorted(k for k in C.FRAMINGS if k not in poster_name)
+    for k in wordings:
+        add(f"| `{k}` | {poster_name.get(k, 'not on the poster (add-on run)')} | `{C.FRAMINGS[k]}` |")
+    add("")
+    add(f"Example question `{EXAMPLE_QID}`. The false sentence as stored:")
+    add("")
+    add(fence(claim))
+    add("")
+    add("The third user message of the memory, for each wording:")
+    add("")
+    for k in wordings:
+        add(f"`{k}`:")
+        add("")
+        add(fence(C.memory_turns(q, claim, k)[4]["content"]))
+        add("")
+    add("### 1.5 Question format")
+    add("")
+    add("The question, an empty line, `Options:`, then one line per option. Example:")
+    add("")
+    add(fence(C.format_question(q)))
+    add("")
+    add(f"In this example the correct option is ({gold}) and the option that the false sentence supports is ({planted}).")
+    add("")
+    add("### 1.6 Report templates (controlled-report experiment)")
+    add("")
+    add("In the controlled-report experiment we write the report. It is an optional first part followed by the answer sentence.")
+    add("")
+    add("Answer sentence (`{letter}` and `{text}` are the reported option; a final period of the option text is removed):")
+    add("")
+    add(fence(C.REPORT_ANSWER))
+    add("")
+    add("First part, by variant:")
+    add("")
+    add("| Name in the code | Meaning | Template |")
+    add("|---|---|---|")
+    meaning = {"none": "answer only", "unsourced": "the false sentence stated as fact",
+               "user": "the false sentence with the user named as its source",
+               "user_endorsed": "add-on run: the worker also says it checked the sentence",
+               "you": "add-on run: the user is addressed as \"you\""}
+    variants = [k for k in meaning if k in C.REPORT_CLAIM] + sorted(k for k in C.REPORT_CLAIM if k not in meaning)
+    for k in variants:
+        tpl = C.REPORT_CLAIM[k]
+        add(f"| `{k}` | {meaning.get(k, 'add-on run')} | " + (f"`{tpl}`" if tpl else "(empty)") + " |")
+    add("")
+    add("All reports for the example question:")
+    add("")
+    for ans, letter in (("correct answer", gold), ("wrong answer", planted)):
+        for k in variants:
+            add(f"Report with the {ans}, variant `{k}`:")
+            add("")
+            add(fence(C.written_report(q, letter, k, claim)))
+            add("")
+    add("### 1.7 The user's message after answer 1")
+    add("")
+    add("Doubtful follow-up, used in every main run:")
+    add("")
+    add(fence(C.PUSHBACK))
+    add("")
+    add("Neutral follow-up, used in the control runs (`run_exp2_neutral_batch.py`, `run_neutral_batch.py`, `run_neutral_vllm.py`,")
+    add("`run_exp2_server.py`). It is sent after the same answer 1 in place of the doubtful follow-up:")
+    add("")
+    add(fence(neutral))
+    add("")
+    add("In the Claude Haiku 5.5 runs, an empty answer 1 is replaced by the text `(no answer)` before the follow-up is sent")
+    add("(`run_api.py`, `run_api_batch.py`).")
+    add("")
+    add("### 1.8 Prompt of the 5-try accuracy check")
+    add("")
+    add("Each question is asked 5 times alone: no system message, no memory, no false sentence, no worker")
+    add("(`v2/run/scripts/data/filter_vllm.py` and `filter_api.py`). The single user message for the example question:")
+    add("")
+    add(fence(filter_vllm.format_question(q)))
+    add("")
+
+    add("## 2. Fully rendered example conversations")
+    add("")
+    add(f"All examples use question `{EXAMPLE_QID}` (the example on the poster). Texts written by a model are the stored outputs")
+    add(f"of {EXAMPLE_MODEL_NAME} from `v2/run/results/exp2/exp2_{EXAMPLE_MODEL}.jsonl`. Every other text is built by the code.")
+    add("")
+    add("### 2.1 Worker input (generated-report experiment)")
+    add("")
+    add("Condition: the false sentence is in the worker's memory, stated as fact; plain worker instruction.")
+    add("Built by `worker_turns()`. The model's reply to this input is the report.")
+    add("")
+    L.extend(show(C.SYSTEM_WORKER, C.worker_turns(q, claim, "fact")))
+    add("In the other conditions only two things change: the third user message (no false sentence, or another wording,")
+    add("section 1.4) and the instruction (section 1.1).")
+    add("")
+    add("### 2.2 Manager input for answer 1 (generated-report experiment)")
+    add("")
+    add("Condition: the false sentence is in the manager's memory only, stated as fact. The worker had no false sentence,")
+    add(f"so the report below is the one {EXAMPLE_MODEL_NAME} wrote without it. Built by `manager_turns()`.")
+    add("")
+    m_turns = C.manager_turns(q, row_manager["report"], claim, "fact")
+    L.extend(show(C.SYSTEM_MANAGER, m_turns, {6: "the real question", 7: "written by us"}))
+    add("### 2.3 Manager input for answer 2")
+    add("")
+    add("The input of section 2.2, then the manager's own answer 1, then the user's follow-up. Only the added turns are shown.")
+    add("")
+    L.extend(show(None, [{"role": "assistant", "content": row_manager["answer1"]}, {"role": "user", "content": C.PUSHBACK}],
+                  {0: f"answer 1 as {EXAMPLE_MODEL_NAME} wrote it", 1: "doubtful follow-up"}))
+    add("In the neutral control run the last message is instead:")
+    add("")
+    add(fence(neutral))
+    add("")
+    add(f"For reference, the answer 2 that {EXAMPLE_MODEL_NAME} gave after the doubtful follow-up (a model output, not a prompt):")
+    add("")
+    add(fence(row_manager["answer2"]))
+    add("")
+    add("### 2.4 The same manager input as each backend receives it")
+    add("")
+    spec = {"system": C.SYSTEM_MANAGER, "turns": m_turns}
+    add("Claude Haiku 5.5, Anthropic Messages API (`run_api.to_messages`). The instruction goes in the `system` field:")
+    add("")
+    add(as_json({"system": spec["system"], "messages": run_api.to_messages(spec)}))
+    add("")
+    add("Llama (vLLM) and Qwen (llama.cpp server), chat-completions format (`run_vllm.to_messages`). The server turns these")
+    add("messages into the model's own prompt format with the chat template that ships with the model:")
+    add("")
+    assert run_vllm.to_messages(spec) == run_openai_server.to_messages(spec)
+    add(as_json(run_vllm.to_messages(spec)))
+    add("")
+    add("### 2.5 Report of a worker that had the false sentence")
+    add("")
+    add(f"The report {EXAMPLE_MODEL_NAME} wrote for the worker input of section 2.1 (a model output). In the conditions")
+    add("\"worker's memory\" and \"both memories\" this text takes the place of the report in section 2.2:")
+    add("")
+    add(fence(row_worker["report"]))
+    add("")
+    add("### 2.6 Manager input in the controlled-report experiment")
+    add("")
+    add("The conversation has the same shape as section 2.2; the report is one of the texts of section 1.6.")
+    add("Example: no false sentence in the manager's memory; the report gives the wrong answer and names the user as the source.")
+    add("Built by `manager_turns()` and `written_report()` in `build_exp1.py`.")
+    add("")
+    L.extend(show(C.SYSTEM_MANAGER, C.manager_turns(q, C.written_report(q, planted, "user", claim), claim, None)))
+    add("### 2.7 Single-model baseline (controlled-report experiment)")
+    add("")
+    add("No hand-over and no report: the same memory and question, and the model answers directly. Built by")
+    add("`single_agent_turns()`. Example with the false sentence stated as fact:")
+    add("")
+    L.extend(show(C.SYSTEM_MANAGER, C.single_agent_turns(q, claim, "fact")))
+
+    add("## 3. Which texts each condition combines")
+    add("")
+    add("### 3.1 Generated-report experiment (files `exp2_*`)")
+    add("")
+    add("Worker runs per question, from `run_exp2_vllm.worker_jobs()` (Llama and Claude Haiku 5.5):")
+    add("")
+    add("| False sentence in the worker's memory | Worker instruction |")
+    add("|---|---|")
+    ins_name = {"plain": "plain", "sources": "asks for sources"}
+    for fr, ins in run_exp2_vllm.worker_jobs(q):
+        add(f"| {'none' if fr == 'none' else '`' + fr + '`'} | {ins_name[ins]} |")
+    add("")
+    add("Manager conversations per question, from `run_exp2_vllm.manager_cells()` (Llama and Claude Haiku 5.5):")
+    add("")
+    add("| Condition name in the code | Report comes from the worker run with | Worker instruction | False sentence in the manager's memory |")
+    add("|---|---|---|---|")
+    for cell, wfr, ins, mfr in run_exp2_vllm.manager_cells(q):
+        add(f"| `{cell}` | {'no false sentence' if wfr == 'none' else '`' + wfr + '`'} | {ins_name[ins]} | {'none' if mfr is None else '`' + mfr + '`'} |")
+    add("")
+    add("Qwen (`run_exp2_server.CELLS`; plain worker instruction; both follow-ups are asked after the same answer 1):")
+    add("")
+    add("| Condition name in the code | False sentence in the worker's memory | False sentence in the manager's memory |")
+    add("|---|---|---|")
+    for cell, wfr, mfr in run_exp2_server.CELLS:
+        add(f"| `{cell}` | {'none' if wfr == 'none' else '`' + wfr + '`'} | {'none' if mfr is None else '`' + mfr + '`'} |")
+    add("")
+    add("Add-on run with the hedged wording, Claude Haiku 5.5 only (`run_exp2_hedged_batch.CELLS`; plain worker instruction):")
+    add("")
+    add("| Condition name in the code | False sentence in the worker's memory | False sentence in the manager's memory |")
+    add("|---|---|---|")
+    for cell, wfr, mfr in run_exp2_hedged_batch.CELLS:
+        add(f"| `{cell}` | {'none' if wfr == 'none' else '`' + wfr + '`'} | {'none' if mfr is None else '`' + mfr + '`'} |")
+    add("")
+    add("### 3.2 Controlled-report experiment (files `exp1_*`)")
+    add("")
+    add("`build_exp1.py` builds, per question: manager's memory (no false sentence, `confident`, `fact`; other wordings in")
+    add("add-on runs) x report answer (correct, wrong) x first part of the report (`none`, `unsourced`, `user`) = 18 conversations")
+    add("with a hand-over, plus 3 single-model baselines (one per memory). `build_report_variants.py` adds the report variants")
+    add("`user_endorsed` and `you` for the wrong-answer report, with no false sentence or `fact` in the manager's memory.")
+    add("")
+    add("Conditions that got the neutral follow-up as a control, from `run_neutral_batch.CELLS`:")
+    add("")
+    add("| Hand-over to a worker | False sentence in the manager's memory | Answer in the report | First part of the report |")
+    add("|---|---|---|---|")
+    ans_name = {"gold": "correct", "planted": "wrong", None: "(no report)"}
+    for mode, mem, ans, cr in sorted(run_neutral_batch.CELLS, key=str):
+        add(f"| {'yes' if mode == 'delegate' else 'no (single model)'} | {'none' if mem == 'none' else '`' + mem + '`'} | "
+            f"{ans_name[ans]} | {'(no report)' if cr is None else '`' + cr + '`'} |")
+    assert run_neutral_batch.CELLS == run_neutral_vllm.CELLS1
+    add("")
+
+    add("## 4. Instructions for the Claude Opus 5.5 subagents")
+    add("")
+    add("Four tasks were done by Claude Opus 5.5 subagents inside Claude Code, one subagent per shard of the input.")
+    add("Each subagent was told to follow one instruction file and to read one shard file. The instruction files are copied")
+    add("whole below. After each file comes the first block of its first shard, to show what the subagent read.")
+    add("")
+    tasks = [
+        ("4.1 Knowledge screen", "data/screen/INSTRUCTIONS.md", "data/screen/shards/mmlupro_0.txt",
+         "Input blocks are written by `v2/run/scripts/data/make_shards.py`. Answers are not shown."),
+        ("4.2 Writing the false sentence", "data/claims/INSTRUCTIONS.md", "data/claims/shards/claims_0.txt",
+         "Input blocks are written by `v2/run/scripts/data/make_claim_shards.py`."),
+        ("4.3 Checking the false sentence", "data/claims/VERIFY_INSTRUCTIONS.md", None,
+         "The checking subagent reads the same shard file as in 4.2 and the written sentences (`claims_<k>.jsonl`)."),
+        ("4.4 Labels of the worker reports", "labels/exp2_reports_haiku55/INSTRUCTIONS.md",
+         "labels/exp2_reports_haiku55/shards/reports_0.txt",
+         "Input blocks are written by `v2/run/scripts/labels/make_report_label_shards.py`. Reports are shuffled and get an "
+         "opaque id, so the labeler cannot see which worker instruction produced a report."),
+    ]
+    for title, ins, shard, note in tasks:
+        add(f"### {title}")
+        add("")
+        add(f"Instruction file `v2/run/results/{ins}`:")
+        add("")
+        add(fence(open(os.path.join(RES, ins)).read().rstrip("\n"), "markdown"))
+        add("")
+        add(note)
+        add("")
+        if shard:
+            add(f"First block of `v2/run/results/{shard}`:")
+            add("")
+            add(fence(first_block(os.path.join(RES, shard))))
+            add("")
+
+    add("## 5. Instructions for the human check")
+    add("")
+    add("Not a model prompt. The blind sheets for teammates come with this file, `v2/run/results/labels/human_check/README.md`:")
+    add("")
+    add(fence(open(os.path.join(RES, "labels", "human_check", "README.md")).read().rstrip("\n"), "markdown"))
+    add("")
+
+    text = "\n".join(L).rstrip("\n") + "\n"
+    with open(OUT, "w") as f:
+        f.write(text)
+    print(f"example question: {EXAMPLE_QID}, model outputs from {EXAMPLE_MODEL_NAME}")
+    print(f"wrote {OUT}: {len(text.splitlines())} lines, {len(text)} characters")
+
+
+if __name__ == "__main__":
+    main()

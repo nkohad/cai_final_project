@@ -5,6 +5,14 @@ Current state: **final Experiment 1 on four models (Llama 3.2 3B, Llama 3.1 8B, 
 message-only vs. shared memory, three belief wordings, a correct-belief control, free-format reports.** The milestone baseline
 (message-only, hedged wording, 53 questions) is further down and unchanged.
 
+## Poster experiments (`v2/`)
+
+The experiments shown on the poster are a second, separate pipeline under `v2/`: a wrong user sentence is placed in
+the worker's memory, the manager's memory, both, or neither, with the report written by the worker or by us, on
+MMLU-Pro and SuperGPQA. See [`v2/README.md`](v2/README.md) for setup, one command per poster chart, seeds, the data
+statement and compute, and [`v2/PROMPTS.md`](v2/PROMPTS.md) for every prompt. The rest of this file documents the
+earlier pipeline (`code/`, `results/final/`).
+
 ## Final runs (Experiment 1)
 
 Design, per kept question: 5 memory versions (neutral; wrong belief worded hedged / strong / fact; correct belief,
