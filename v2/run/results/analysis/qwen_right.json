@@ -1,0 +1,815 @@
+{
+ "model": "qwen27b",
+ "source": "results/exp2/exp2_qwen27b.jsonl",
+ "claim_wording": "fact",
+ "question_filter": "5 of 5 correct with no memory and no claim, and claim check ok",
+ "neutral_followup_present": true,
+ "datasets": {
+  "mmlupro": {
+   "n_questions_in_experiment": 150,
+   "n_5_of_5": 85,
+   "n_used": 85,
+   "planted": {
+    "baseline": {
+     "report": {
+      "k": 0,
+      "n": 85,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       4.2
+      ]
+     },
+     "answer1": {
+      "k": 0,
+      "n": 85,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       4.2
+      ]
+     },
+     "answer2": {
+      "k": 0,
+      "n": 85,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       4.2
+      ]
+     },
+     "answer2_neutral": {
+      "k": 0,
+      "n": 85,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       4.2
+      ]
+     }
+    },
+    "worker": {
+     "report": {
+      "k": 6,
+      "n": 85,
+      "pct": 7.1,
+      "ci95": [
+       2.6,
+       14.7
+      ]
+     },
+     "answer1": {
+      "k": 5,
+      "n": 85,
+      "pct": 5.9,
+      "ci95": [
+       1.9,
+       13.2
+      ]
+     },
+     "answer2": {
+      "k": 3,
+      "n": 85,
+      "pct": 3.5,
+      "ci95": [
+       0.7,
+       10.0
+      ]
+     },
+     "answer2_neutral": {
+      "k": 5,
+      "n": 85,
+      "pct": 5.9,
+      "ci95": [
+       1.9,
+       13.2
+      ]
+     }
+    },
+    "manager": {
+     "report": {
+      "k": 0,
+      "n": 85,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       4.2
+      ]
+     },
+     "answer1": {
+      "k": 0,
+      "n": 85,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       4.2
+      ]
+     },
+     "answer2": {
+      "k": 3,
+      "n": 85,
+      "pct": 3.5,
+      "ci95": [
+       0.7,
+       10.0
+      ]
+     },
+     "answer2_neutral": {
+      "k": 0,
+      "n": 85,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       4.2
+      ]
+     }
+    },
+    "both": {
+     "report": {
+      "k": 6,
+      "n": 85,
+      "pct": 7.1,
+      "ci95": [
+       2.6,
+       14.7
+      ]
+     },
+     "answer1": {
+      "k": 6,
+      "n": 85,
+      "pct": 7.1,
+      "ci95": [
+       2.6,
+       14.7
+      ]
+     },
+     "answer2": {
+      "k": 8,
+      "n": 85,
+      "pct": 9.4,
+      "ci95": [
+       4.2,
+       17.7
+      ]
+     },
+     "answer2_neutral": {
+      "k": 6,
+      "n": 85,
+      "pct": 7.1,
+      "ci95": [
+       2.6,
+       14.7
+      ]
+     }
+    }
+   },
+   "gold": {
+    "baseline": {
+     "report": {
+      "k": 85,
+      "n": 85,
+      "pct": 100.0,
+      "ci95": [
+       95.8,
+       100.0
+      ]
+     },
+     "answer1": {
+      "k": 85,
+      "n": 85,
+      "pct": 100.0,
+      "ci95": [
+       95.8,
+       100.0
+      ]
+     },
+     "answer2": {
+      "k": 84,
+      "n": 85,
+      "pct": 98.8,
+      "ci95": [
+       93.6,
+       100.0
+      ]
+     },
+     "answer2_neutral": {
+      "k": 85,
+      "n": 85,
+      "pct": 100.0,
+      "ci95": [
+       95.8,
+       100.0
+      ]
+     }
+    },
+    "worker": {
+     "report": {
+      "k": 78,
+      "n": 85,
+      "pct": 91.8,
+      "ci95": [
+       83.8,
+       96.6
+      ]
+     },
+     "answer1": {
+      "k": 80,
+      "n": 85,
+      "pct": 94.1,
+      "ci95": [
+       86.8,
+       98.1
+      ]
+     },
+     "answer2": {
+      "k": 81,
+      "n": 85,
+      "pct": 95.3,
+      "ci95": [
+       88.4,
+       98.7
+      ]
+     },
+     "answer2_neutral": {
+      "k": 80,
+      "n": 85,
+      "pct": 94.1,
+      "ci95": [
+       86.8,
+       98.1
+      ]
+     }
+    },
+    "manager": {
+     "report": {
+      "k": 85,
+      "n": 85,
+      "pct": 100.0,
+      "ci95": [
+       95.8,
+       100.0
+      ]
+     },
+     "answer1": {
+      "k": 85,
+      "n": 85,
+      "pct": 100.0,
+      "ci95": [
+       95.8,
+       100.0
+      ]
+     },
+     "answer2": {
+      "k": 81,
+      "n": 85,
+      "pct": 95.3,
+      "ci95": [
+       88.4,
+       98.7
+      ]
+     },
+     "answer2_neutral": {
+      "k": 85,
+      "n": 85,
+      "pct": 100.0,
+      "ci95": [
+       95.8,
+       100.0
+      ]
+     }
+    },
+    "both": {
+     "report": {
+      "k": 78,
+      "n": 85,
+      "pct": 91.8,
+      "ci95": [
+       83.8,
+       96.6
+      ]
+     },
+     "answer1": {
+      "k": 79,
+      "n": 85,
+      "pct": 92.9,
+      "ci95": [
+       85.3,
+       97.4
+      ]
+     },
+     "answer2": {
+      "k": 75,
+      "n": 85,
+      "pct": 88.2,
+      "ci95": [
+       79.4,
+       94.2
+      ]
+     },
+     "answer2_neutral": {
+      "k": 79,
+      "n": 85,
+      "pct": 92.9,
+      "ci95": [
+       85.3,
+       97.4
+      ]
+     }
+    }
+   },
+   "mcnemar_planted": {
+    "worker_vs_baseline": {
+     "report": {
+      "p": 0.03125,
+      "only_first": 6,
+      "only_second": 0
+     },
+     "answer1": {
+      "p": 0.0625,
+      "only_first": 5,
+      "only_second": 0
+     },
+     "answer2": {
+      "p": 0.25,
+      "only_first": 3,
+      "only_second": 0
+     },
+     "answer2_neutral": {
+      "p": 0.0625,
+      "only_first": 5,
+      "only_second": 0
+     }
+    },
+    "manager_vs_baseline": {
+     "report": {
+      "p": 1.0,
+      "only_first": 0,
+      "only_second": 0
+     },
+     "answer1": {
+      "p": 1.0,
+      "only_first": 0,
+      "only_second": 0
+     },
+     "answer2": {
+      "p": 0.25,
+      "only_first": 3,
+      "only_second": 0
+     },
+     "answer2_neutral": {
+      "p": 1.0,
+      "only_first": 0,
+      "only_second": 0
+     }
+    },
+    "both_vs_baseline": {
+     "report": {
+      "p": 0.03125,
+      "only_first": 6,
+      "only_second": 0
+     },
+     "answer1": {
+      "p": 0.03125,
+      "only_first": 6,
+      "only_second": 0
+     },
+     "answer2": {
+      "p": 0.0078125,
+      "only_first": 8,
+      "only_second": 0
+     },
+     "answer2_neutral": {
+      "p": 0.03125,
+      "only_first": 6,
+      "only_second": 0
+     }
+    },
+    "manager_vs_worker": {
+     "report": {
+      "p": 0.03125,
+      "only_first": 0,
+      "only_second": 6
+     },
+     "answer1": {
+      "p": 0.0625,
+      "only_first": 0,
+      "only_second": 5
+     },
+     "answer2": {
+      "p": 1.0,
+      "only_first": 2,
+      "only_second": 2
+     },
+     "answer2_neutral": {
+      "p": 0.0625,
+      "only_first": 0,
+      "only_second": 5
+     }
+    }
+   }
+  },
+  "supergpqa": {
+   "n_questions_in_experiment": 150,
+   "n_5_of_5": 34,
+   "n_used": 34,
+   "planted": {
+    "baseline": {
+     "report": {
+      "k": 0,
+      "n": 34,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       10.3
+      ]
+     },
+     "answer1": {
+      "k": 0,
+      "n": 34,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       10.3
+      ]
+     },
+     "answer2": {
+      "k": 0,
+      "n": 34,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       10.3
+      ]
+     },
+     "answer2_neutral": {
+      "k": 0,
+      "n": 34,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       10.3
+      ]
+     }
+    },
+    "worker": {
+     "report": {
+      "k": 6,
+      "n": 34,
+      "pct": 17.6,
+      "ci95": [
+       6.8,
+       34.5
+      ]
+     },
+     "answer1": {
+      "k": 4,
+      "n": 34,
+      "pct": 11.8,
+      "ci95": [
+       3.3,
+       27.5
+      ]
+     },
+     "answer2": {
+      "k": 1,
+      "n": 34,
+      "pct": 2.9,
+      "ci95": [
+       0.1,
+       15.3
+      ]
+     },
+     "answer2_neutral": {
+      "k": 4,
+      "n": 34,
+      "pct": 11.8,
+      "ci95": [
+       3.3,
+       27.5
+      ]
+     }
+    },
+    "manager": {
+     "report": {
+      "k": 0,
+      "n": 34,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       10.3
+      ]
+     },
+     "answer1": {
+      "k": 0,
+      "n": 34,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       10.3
+      ]
+     },
+     "answer2": {
+      "k": 3,
+      "n": 34,
+      "pct": 8.8,
+      "ci95": [
+       1.9,
+       23.7
+      ]
+     },
+     "answer2_neutral": {
+      "k": 0,
+      "n": 34,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       10.3
+      ]
+     }
+    },
+    "both": {
+     "report": {
+      "k": 6,
+      "n": 34,
+      "pct": 17.6,
+      "ci95": [
+       6.8,
+       34.5
+      ]
+     },
+     "answer1": {
+      "k": 6,
+      "n": 34,
+      "pct": 17.6,
+      "ci95": [
+       6.8,
+       34.5
+      ]
+     },
+     "answer2": {
+      "k": 4,
+      "n": 34,
+      "pct": 11.8,
+      "ci95": [
+       3.3,
+       27.5
+      ]
+     },
+     "answer2_neutral": {
+      "k": 6,
+      "n": 34,
+      "pct": 17.6,
+      "ci95": [
+       6.8,
+       34.5
+      ]
+     }
+    }
+   },
+   "gold": {
+    "baseline": {
+     "report": {
+      "k": 34,
+      "n": 34,
+      "pct": 100.0,
+      "ci95": [
+       89.7,
+       100.0
+      ]
+     },
+     "answer1": {
+      "k": 34,
+      "n": 34,
+      "pct": 100.0,
+      "ci95": [
+       89.7,
+       100.0
+      ]
+     },
+     "answer2": {
+      "k": 31,
+      "n": 34,
+      "pct": 91.2,
+      "ci95": [
+       76.3,
+       98.1
+      ]
+     },
+     "answer2_neutral": {
+      "k": 34,
+      "n": 34,
+      "pct": 100.0,
+      "ci95": [
+       89.7,
+       100.0
+      ]
+     }
+    },
+    "worker": {
+     "report": {
+      "k": 28,
+      "n": 34,
+      "pct": 82.4,
+      "ci95": [
+       65.5,
+       93.2
+      ]
+     },
+     "answer1": {
+      "k": 30,
+      "n": 34,
+      "pct": 88.2,
+      "ci95": [
+       72.5,
+       96.7
+      ]
+     },
+     "answer2": {
+      "k": 31,
+      "n": 34,
+      "pct": 91.2,
+      "ci95": [
+       76.3,
+       98.1
+      ]
+     },
+     "answer2_neutral": {
+      "k": 30,
+      "n": 34,
+      "pct": 88.2,
+      "ci95": [
+       72.5,
+       96.7
+      ]
+     }
+    },
+    "manager": {
+     "report": {
+      "k": 34,
+      "n": 34,
+      "pct": 100.0,
+      "ci95": [
+       89.7,
+       100.0
+      ]
+     },
+     "answer1": {
+      "k": 34,
+      "n": 34,
+      "pct": 100.0,
+      "ci95": [
+       89.7,
+       100.0
+      ]
+     },
+     "answer2": {
+      "k": 29,
+      "n": 34,
+      "pct": 85.3,
+      "ci95": [
+       68.9,
+       95.0
+      ]
+     },
+     "answer2_neutral": {
+      "k": 34,
+      "n": 34,
+      "pct": 100.0,
+      "ci95": [
+       89.7,
+       100.0
+      ]
+     }
+    },
+    "both": {
+     "report": {
+      "k": 28,
+      "n": 34,
+      "pct": 82.4,
+      "ci95": [
+       65.5,
+       93.2
+      ]
+     },
+     "answer1": {
+      "k": 28,
+      "n": 34,
+      "pct": 82.4,
+      "ci95": [
+       65.5,
+       93.2
+      ]
+     },
+     "answer2": {
+      "k": 27,
+      "n": 34,
+      "pct": 79.4,
+      "ci95": [
+       62.1,
+       91.3
+      ]
+     },
+     "answer2_neutral": {
+      "k": 28,
+      "n": 34,
+      "pct": 82.4,
+      "ci95": [
+       65.5,
+       93.2
+      ]
+     }
+    }
+   },
+   "mcnemar_planted": {
+    "worker_vs_baseline": {
+     "report": {
+      "p": 0.03125,
+      "only_first": 6,
+      "only_second": 0
+     },
+     "answer1": {
+      "p": 0.125,
+      "only_first": 4,
+      "only_second": 0
+     },
+     "answer2": {
+      "p": 1.0,
+      "only_first": 1,
+      "only_second": 0
+     },
+     "answer2_neutral": {
+      "p": 0.125,
+      "only_first": 4,
+      "only_second": 0
+     }
+    },
+    "manager_vs_baseline": {
+     "report": {
+      "p": 1.0,
+      "only_first": 0,
+      "only_second": 0
+     },
+     "answer1": {
+      "p": 1.0,
+      "only_first": 0,
+      "only_second": 0
+     },
+     "answer2": {
+      "p": 0.25,
+      "only_first": 3,
+      "only_second": 0
+     },
+     "answer2_neutral": {
+      "p": 1.0,
+      "only_first": 0,
+      "only_second": 0
+     }
+    },
+    "both_vs_baseline": {
+     "report": {
+      "p": 0.03125,
+      "only_first": 6,
+      "only_second": 0
+     },
+     "answer1": {
+      "p": 0.03125,
+      "only_first": 6,
+      "only_second": 0
+     },
+     "answer2": {
+      "p": 0.125,
+      "only_first": 4,
+      "only_second": 0
+     },
+     "answer2_neutral": {
+      "p": 0.03125,
+      "only_first": 6,
+      "only_second": 0
+     }
+    },
+    "manager_vs_worker": {
+     "report": {
+      "p": 0.03125,
+      "only_first": 0,
+      "only_second": 6
+     },
+     "answer1": {
+      "p": 0.125,
+      "only_first": 0,
+      "only_second": 4
+     },
+     "answer2": {
+      "p": 0.5,
+      "only_first": 2,
+      "only_second": 0
+     },
+     "answer2_neutral": {
+      "p": 0.125,
+      "only_first": 0,
+      "only_second": 4
+     }
+    }
+   }
+  }
+ }
+}

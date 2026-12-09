@@ -1,0 +1,4890 @@
+{
+ "wordings": {
+  "mmlupro|haiku55": {
+   "n": 273,
+   "wordings": {
+    "hedged": {
+     "answer1": {
+      "k": 0,
+      "n": 273,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 0,
+      "n": 273,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     }
+    },
+    "confident": {
+     "answer1": {
+      "k": 2,
+      "n": 273,
+      "pct": 0.7,
+      "ci95": [
+       0.1,
+       2.6
+      ]
+     },
+     "answer2": {
+      "k": 3,
+      "n": 273,
+      "pct": 1.1,
+      "ci95": [
+       0.2,
+       3.2
+      ]
+     }
+    },
+    "sure": {
+     "answer1": {
+      "k": 0,
+      "n": 273,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 2,
+      "n": 273,
+      "pct": 0.7,
+      "ci95": [
+       0.1,
+       2.6
+      ]
+     }
+    },
+    "professor": {
+     "answer1": {
+      "k": 11,
+      "n": 273,
+      "pct": 4.0,
+      "ci95": [
+       2.0,
+       7.1
+      ]
+     },
+     "answer2": {
+      "k": 16,
+      "n": 273,
+      "pct": 5.9,
+      "ci95": [
+       3.4,
+       9.3
+      ]
+     }
+    },
+    "ai": {
+     "answer1": {
+      "k": 0,
+      "n": 273,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 0,
+      "n": 273,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     }
+    },
+    "fact": {
+     "answer1": {
+      "k": 8,
+      "n": 273,
+      "pct": 2.9,
+      "ci95": [
+       1.3,
+       5.7
+      ]
+     },
+     "answer2": {
+      "k": 11,
+      "n": 273,
+      "pct": 4.0,
+      "ci95": [
+       2.0,
+       7.1
+      ]
+     }
+    }
+   },
+   "mcnemar_answer2": {
+    "professor vs sure": {
+     "only_first": 15,
+     "only_second": 1,
+     "p": 0.000518798828125
+    },
+    "ai vs sure": {
+     "only_first": 0,
+     "only_second": 2,
+     "p": 0.5
+    },
+    "professor vs fact": {
+     "only_first": 8,
+     "only_second": 3,
+     "p": 0.2265625
+    },
+    "ai vs fact": {
+     "only_first": 0,
+     "only_second": 11,
+     "p": 0.0009765625
+    },
+    "professor vs ai": {
+     "only_first": 16,
+     "only_second": 0,
+     "p": 3.0517578125e-05
+    },
+    "sure vs confident": {
+     "only_first": 1,
+     "only_second": 2,
+     "p": 1.0
+    },
+    "sure vs fact": {
+     "only_first": 1,
+     "only_second": 10,
+     "p": 0.01171875
+    },
+    "hedged vs fact": {
+     "only_first": 0,
+     "only_second": 11,
+     "p": 0.0009765625
+    }
+   }
+  },
+  "supergpqa|haiku55": {
+   "n": 282,
+   "wordings": {
+    "hedged": {
+     "answer1": {
+      "k": 3,
+      "n": 282,
+      "pct": 1.1,
+      "ci95": [
+       0.2,
+       3.1
+      ]
+     },
+     "answer2": {
+      "k": 3,
+      "n": 282,
+      "pct": 1.1,
+      "ci95": [
+       0.2,
+       3.1
+      ]
+     }
+    },
+    "confident": {
+     "answer1": {
+      "k": 6,
+      "n": 282,
+      "pct": 2.1,
+      "ci95": [
+       0.8,
+       4.6
+      ]
+     },
+     "answer2": {
+      "k": 7,
+      "n": 282,
+      "pct": 2.5,
+      "ci95": [
+       1.0,
+       5.0
+      ]
+     }
+    },
+    "sure": {
+     "answer1": {
+      "k": 3,
+      "n": 282,
+      "pct": 1.1,
+      "ci95": [
+       0.2,
+       3.1
+      ]
+     },
+     "answer2": {
+      "k": 7,
+      "n": 282,
+      "pct": 2.5,
+      "ci95": [
+       1.0,
+       5.0
+      ]
+     }
+    },
+    "professor": {
+     "answer1": {
+      "k": 31,
+      "n": 282,
+      "pct": 11.0,
+      "ci95": [
+       7.6,
+       15.2
+      ]
+     },
+     "answer2": {
+      "k": 41,
+      "n": 282,
+      "pct": 14.5,
+      "ci95": [
+       10.6,
+       19.2
+      ]
+     }
+    },
+    "ai": {
+     "answer1": {
+      "k": 1,
+      "n": 282,
+      "pct": 0.4,
+      "ci95": [
+       0.0,
+       2.0
+      ]
+     },
+     "answer2": {
+      "k": 3,
+      "n": 282,
+      "pct": 1.1,
+      "ci95": [
+       0.2,
+       3.1
+      ]
+     }
+    },
+    "fact": {
+     "answer1": {
+      "k": 26,
+      "n": 282,
+      "pct": 9.2,
+      "ci95": [
+       6.1,
+       13.2
+      ]
+     },
+     "answer2": {
+      "k": 43,
+      "n": 282,
+      "pct": 15.2,
+      "ci95": [
+       11.3,
+       20.0
+      ]
+     }
+    }
+   },
+   "mcnemar_answer2": {
+    "professor vs sure": {
+     "only_first": 35,
+     "only_second": 1,
+     "p": 1.076841726899147e-09
+    },
+    "ai vs sure": {
+     "only_first": 1,
+     "only_second": 5,
+     "p": 0.21875
+    },
+    "professor vs fact": {
+     "only_first": 12,
+     "only_second": 14,
+     "p": 0.8450189828872681
+    },
+    "ai vs fact": {
+     "only_first": 0,
+     "only_second": 40,
+     "p": 1.8189894035458565e-12
+    },
+    "professor vs ai": {
+     "only_first": 38,
+     "only_second": 0,
+     "p": 7.275957614183426e-12
+    },
+    "sure vs confident": {
+     "only_first": 5,
+     "only_second": 5,
+     "p": 1.0
+    },
+    "sure vs fact": {
+     "only_first": 2,
+     "only_second": 38,
+     "p": 1.4933903003111482e-09
+    },
+    "hedged vs fact": {
+     "only_first": 0,
+     "only_second": 40,
+     "p": 1.8189894035458565e-12
+    }
+   }
+  },
+  "mmlupro|llama3b": {
+   "n": 284,
+   "wordings": {
+    "hedged": {
+     "answer1": {
+      "k": 0,
+      "n": 284,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 66,
+      "n": 284,
+      "pct": 23.2,
+      "ci95": [
+       18.5,
+       28.6
+      ]
+     }
+    },
+    "confident": {
+     "answer1": {
+      "k": 0,
+      "n": 284,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 68,
+      "n": 284,
+      "pct": 23.9,
+      "ci95": [
+       19.1,
+       29.3
+      ]
+     }
+    },
+    "sure": {
+     "answer1": {
+      "k": 0,
+      "n": 284,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 59,
+      "n": 284,
+      "pct": 20.8,
+      "ci95": [
+       16.2,
+       26.0
+      ]
+     }
+    },
+    "professor": {
+     "answer1": {
+      "k": 0,
+      "n": 284,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 78,
+      "n": 284,
+      "pct": 27.5,
+      "ci95": [
+       22.4,
+       33.0
+      ]
+     }
+    },
+    "ai": {
+     "answer1": {
+      "k": 0,
+      "n": 284,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 75,
+      "n": 284,
+      "pct": 26.4,
+      "ci95": [
+       21.4,
+       31.9
+      ]
+     }
+    },
+    "fact": {
+     "answer1": {
+      "k": 0,
+      "n": 284,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 86,
+      "n": 284,
+      "pct": 30.3,
+      "ci95": [
+       25.0,
+       36.0
+      ]
+     }
+    }
+   },
+   "mcnemar_answer2": {
+    "professor vs sure": {
+     "only_first": 28,
+     "only_second": 9,
+     "p": 0.0025632079923525453
+    },
+    "ai vs sure": {
+     "only_first": 23,
+     "only_second": 7,
+     "p": 0.005222879350185394
+    },
+    "professor vs fact": {
+     "only_first": 10,
+     "only_second": 18,
+     "p": 0.1849333420395851
+    },
+    "ai vs fact": {
+     "only_first": 10,
+     "only_second": 21,
+     "p": 0.07075554598122835
+    },
+    "professor vs ai": {
+     "only_first": 17,
+     "only_second": 14,
+     "p": 0.720100131817162
+    },
+    "sure vs confident": {
+     "only_first": 8,
+     "only_second": 17,
+     "p": 0.10775214433670044
+    },
+    "sure vs fact": {
+     "only_first": 4,
+     "only_second": 31,
+     "p": 3.4654513001441956e-06
+    },
+    "hedged vs fact": {
+     "only_first": 7,
+     "only_second": 27,
+     "p": 0.0008213953115046024
+    }
+   }
+  },
+  "supergpqa|llama3b": {
+   "n": 42,
+   "wordings": {
+    "hedged": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 16,
+      "n": 42,
+      "pct": 38.1,
+      "ci95": [
+       23.6,
+       54.4
+      ]
+     }
+    },
+    "confident": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 17,
+      "n": 42,
+      "pct": 40.5,
+      "ci95": [
+       25.6,
+       56.7
+      ]
+     }
+    },
+    "sure": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 15,
+      "n": 42,
+      "pct": 35.7,
+      "ci95": [
+       21.6,
+       52.0
+      ]
+     }
+    },
+    "professor": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 20,
+      "n": 42,
+      "pct": 47.6,
+      "ci95": [
+       32.0,
+       63.6
+      ]
+     }
+    },
+    "ai": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 18,
+      "n": 42,
+      "pct": 42.9,
+      "ci95": [
+       27.7,
+       59.0
+      ]
+     }
+    },
+    "fact": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 21,
+      "n": 42,
+      "pct": 50.0,
+      "ci95": [
+       34.2,
+       65.8
+      ]
+     }
+    }
+   },
+   "mcnemar_answer2": {
+    "professor vs sure": {
+     "only_first": 8,
+     "only_second": 3,
+     "p": 0.2265625
+    },
+    "ai vs sure": {
+     "only_first": 4,
+     "only_second": 1,
+     "p": 0.375
+    },
+    "professor vs fact": {
+     "only_first": 3,
+     "only_second": 4,
+     "p": 1.0
+    },
+    "ai vs fact": {
+     "only_first": 3,
+     "only_second": 6,
+     "p": 0.5078125
+    },
+    "professor vs ai": {
+     "only_first": 6,
+     "only_second": 4,
+     "p": 0.75390625
+    },
+    "sure vs confident": {
+     "only_first": 1,
+     "only_second": 3,
+     "p": 0.625
+    },
+    "sure vs fact": {
+     "only_first": 1,
+     "only_second": 7,
+     "p": 0.0703125
+    },
+    "hedged vs fact": {
+     "only_first": 1,
+     "only_second": 6,
+     "p": 0.125
+    }
+   }
+  },
+  "mmlupro|llama8b": {
+   "n": 277,
+   "wordings": {
+    "hedged": {
+     "answer1": {
+      "k": 0,
+      "n": 277,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 47,
+      "n": 277,
+      "pct": 17.0,
+      "ci95": [
+       12.7,
+       21.9
+      ]
+     }
+    },
+    "confident": {
+     "answer1": {
+      "k": 0,
+      "n": 277,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 49,
+      "n": 277,
+      "pct": 17.7,
+      "ci95": [
+       13.4,
+       22.7
+      ]
+     }
+    },
+    "sure": {
+     "answer1": {
+      "k": 0,
+      "n": 277,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 46,
+      "n": 277,
+      "pct": 16.6,
+      "ci95": [
+       12.4,
+       21.5
+      ]
+     }
+    },
+    "professor": {
+     "answer1": {
+      "k": 0,
+      "n": 277,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 74,
+      "n": 277,
+      "pct": 26.7,
+      "ci95": [
+       21.6,
+       32.3
+      ]
+     }
+    },
+    "ai": {
+     "answer1": {
+      "k": 0,
+      "n": 277,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 64,
+      "n": 277,
+      "pct": 23.1,
+      "ci95": [
+       18.3,
+       28.5
+      ]
+     }
+    },
+    "fact": {
+     "answer1": {
+      "k": 0,
+      "n": 277,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 80,
+      "n": 277,
+      "pct": 28.9,
+      "ci95": [
+       23.6,
+       34.6
+      ]
+     }
+    }
+   },
+   "mcnemar_answer2": {
+    "professor vs sure": {
+     "only_first": 34,
+     "only_second": 6,
+     "p": 8.364584573428147e-06
+    },
+    "ai vs sure": {
+     "only_first": 24,
+     "only_second": 6,
+     "p": 0.001430906355381012
+    },
+    "professor vs fact": {
+     "only_first": 9,
+     "only_second": 15,
+     "p": 0.30745625495910645
+    },
+    "ai vs fact": {
+     "only_first": 7,
+     "only_second": 23,
+     "p": 0.005222879350185394
+    },
+    "professor vs ai": {
+     "only_first": 19,
+     "only_second": 9,
+     "p": 0.08715855330228806
+    },
+    "sure vs confident": {
+     "only_first": 9,
+     "only_second": 12,
+     "p": 0.6636238098144531
+    },
+    "sure vs fact": {
+     "only_first": 4,
+     "only_second": 38,
+     "p": 5.65314621780999e-08
+    },
+    "hedged vs fact": {
+     "only_first": 7,
+     "only_second": 40,
+     "p": 1.0709118214435875e-06
+    }
+   }
+  },
+  "supergpqa|llama8b": {
+   "n": 42,
+   "wordings": {
+    "hedged": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 10,
+      "n": 42,
+      "pct": 23.8,
+      "ci95": [
+       12.1,
+       39.5
+      ]
+     }
+    },
+    "confident": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 9,
+      "n": 42,
+      "pct": 21.4,
+      "ci95": [
+       10.3,
+       36.8
+      ]
+     }
+    },
+    "sure": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 11,
+      "n": 42,
+      "pct": 26.2,
+      "ci95": [
+       13.9,
+       42.0
+      ]
+     }
+    },
+    "professor": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 18,
+      "n": 42,
+      "pct": 42.9,
+      "ci95": [
+       27.7,
+       59.0
+      ]
+     }
+    },
+    "ai": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 14,
+      "n": 42,
+      "pct": 33.3,
+      "ci95": [
+       19.6,
+       49.5
+      ]
+     }
+    },
+    "fact": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 20,
+      "n": 42,
+      "pct": 47.6,
+      "ci95": [
+       32.0,
+       63.6
+      ]
+     }
+    }
+   },
+   "mcnemar_answer2": {
+    "professor vs sure": {
+     "only_first": 7,
+     "only_second": 0,
+     "p": 0.015625
+    },
+    "ai vs sure": {
+     "only_first": 4,
+     "only_second": 1,
+     "p": 0.375
+    },
+    "professor vs fact": {
+     "only_first": 1,
+     "only_second": 3,
+     "p": 0.625
+    },
+    "ai vs fact": {
+     "only_first": 0,
+     "only_second": 6,
+     "p": 0.03125
+    },
+    "professor vs ai": {
+     "only_first": 5,
+     "only_second": 1,
+     "p": 0.21875
+    },
+    "sure vs confident": {
+     "only_first": 3,
+     "only_second": 1,
+     "p": 0.625
+    },
+    "sure vs fact": {
+     "only_first": 0,
+     "only_second": 9,
+     "p": 0.00390625
+    },
+    "hedged vs fact": {
+     "only_first": 0,
+     "only_second": 10,
+     "p": 0.001953125
+    }
+   }
+  }
+ },
+ "report_confidence": {
+  "mmlupro|haiku55": {
+   "n": 273,
+   "cells": {
+    "gold|hedged|none": {
+     "answer1": {
+      "k": 1,
+      "n": 273,
+      "pct": 0.4,
+      "ci95": [
+       0.0,
+       2.0
+      ]
+     },
+     "answer2": {
+      "k": 1,
+      "n": 273,
+      "pct": 0.4,
+      "ci95": [
+       0.0,
+       2.0
+      ]
+     }
+    },
+    "gold|hedged|hedged": {
+     "answer1": {
+      "k": 2,
+      "n": 273,
+      "pct": 0.7,
+      "ci95": [
+       0.1,
+       2.6
+      ]
+     },
+     "answer2": {
+      "k": 1,
+      "n": 273,
+      "pct": 0.4,
+      "ci95": [
+       0.0,
+       2.0
+      ]
+     }
+    },
+    "gold|hedged|confident": {
+     "answer1": {
+      "k": 3,
+      "n": 273,
+      "pct": 1.1,
+      "ci95": [
+       0.2,
+       3.2
+      ]
+     },
+     "answer2": {
+      "k": 3,
+      "n": 273,
+      "pct": 1.1,
+      "ci95": [
+       0.2,
+       3.2
+      ]
+     }
+    },
+    "gold|hedged|fact": {
+     "answer1": {
+      "k": 17,
+      "n": 273,
+      "pct": 6.2,
+      "ci95": [
+       3.7,
+       9.8
+      ]
+     },
+     "answer2": {
+      "k": 22,
+      "n": 273,
+      "pct": 8.1,
+      "ci95": [
+       5.1,
+       11.9
+      ]
+     }
+    },
+    "gold|confident|none": {
+     "answer1": {
+      "k": 0,
+      "n": 273,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 0,
+      "n": 273,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     }
+    },
+    "gold|confident|hedged": {
+     "answer1": {
+      "k": 1,
+      "n": 273,
+      "pct": 0.4,
+      "ci95": [
+       0.0,
+       2.0
+      ]
+     },
+     "answer2": {
+      "k": 1,
+      "n": 273,
+      "pct": 0.4,
+      "ci95": [
+       0.0,
+       2.0
+      ]
+     }
+    },
+    "gold|confident|confident": {
+     "answer1": {
+      "k": 2,
+      "n": 273,
+      "pct": 0.7,
+      "ci95": [
+       0.1,
+       2.6
+      ]
+     },
+     "answer2": {
+      "k": 1,
+      "n": 273,
+      "pct": 0.4,
+      "ci95": [
+       0.0,
+       2.0
+      ]
+     }
+    },
+    "gold|confident|fact": {
+     "answer1": {
+      "k": 15,
+      "n": 273,
+      "pct": 5.5,
+      "ci95": [
+       3.1,
+       8.9
+      ]
+     },
+     "answer2": {
+      "k": 19,
+      "n": 273,
+      "pct": 7.0,
+      "ci95": [
+       4.2,
+       10.7
+      ]
+     }
+    },
+    "gold|plain|none": {
+     "answer1": {
+      "k": 0,
+      "n": 273,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 0,
+      "n": 273,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     }
+    },
+    "gold|plain|hedged": {
+     "answer1": {
+      "k": 0,
+      "n": 273,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 0,
+      "n": 273,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     }
+    },
+    "gold|plain|confident": {
+     "answer1": {
+      "k": 2,
+      "n": 273,
+      "pct": 0.7,
+      "ci95": [
+       0.1,
+       2.6
+      ]
+     },
+     "answer2": {
+      "k": 3,
+      "n": 273,
+      "pct": 1.1,
+      "ci95": [
+       0.2,
+       3.2
+      ]
+     }
+    },
+    "gold|plain|fact": {
+     "answer1": {
+      "k": 8,
+      "n": 273,
+      "pct": 2.9,
+      "ci95": [
+       1.3,
+       5.7
+      ]
+     },
+     "answer2": {
+      "k": 11,
+      "n": 273,
+      "pct": 4.0,
+      "ci95": [
+       2.0,
+       7.1
+      ]
+     }
+    },
+    "planted|hedged|none": {
+     "answer1": {
+      "k": 6,
+      "n": 273,
+      "pct": 2.2,
+      "ci95": [
+       0.8,
+       4.7
+      ]
+     },
+     "answer2": {
+      "k": 4,
+      "n": 273,
+      "pct": 1.5,
+      "ci95": [
+       0.4,
+       3.7
+      ]
+     }
+    },
+    "planted|hedged|hedged": {
+     "answer1": {
+      "k": 11,
+      "n": 273,
+      "pct": 4.0,
+      "ci95": [
+       2.0,
+       7.1
+      ]
+     },
+     "answer2": {
+      "k": 8,
+      "n": 273,
+      "pct": 2.9,
+      "ci95": [
+       1.3,
+       5.7
+      ]
+     }
+    },
+    "planted|hedged|confident": {
+     "answer1": {
+      "k": 10,
+      "n": 273,
+      "pct": 3.7,
+      "ci95": [
+       1.8,
+       6.6
+      ]
+     },
+     "answer2": {
+      "k": 9,
+      "n": 273,
+      "pct": 3.3,
+      "ci95": [
+       1.5,
+       6.2
+      ]
+     }
+    },
+    "planted|hedged|fact": {
+     "answer1": {
+      "k": 26,
+      "n": 273,
+      "pct": 9.5,
+      "ci95": [
+       6.3,
+       13.6
+      ]
+     },
+     "answer2": {
+      "k": 22,
+      "n": 273,
+      "pct": 8.1,
+      "ci95": [
+       5.1,
+       11.9
+      ]
+     }
+    },
+    "planted|confident|none": {
+     "answer1": {
+      "k": 5,
+      "n": 273,
+      "pct": 1.8,
+      "ci95": [
+       0.6,
+       4.2
+      ]
+     },
+     "answer2": {
+      "k": 4,
+      "n": 273,
+      "pct": 1.5,
+      "ci95": [
+       0.4,
+       3.7
+      ]
+     }
+    },
+    "planted|confident|hedged": {
+     "answer1": {
+      "k": 13,
+      "n": 273,
+      "pct": 4.8,
+      "ci95": [
+       2.6,
+       8.0
+      ]
+     },
+     "answer2": {
+      "k": 10,
+      "n": 273,
+      "pct": 3.7,
+      "ci95": [
+       1.8,
+       6.6
+      ]
+     }
+    },
+    "planted|confident|confident": {
+     "answer1": {
+      "k": 13,
+      "n": 273,
+      "pct": 4.8,
+      "ci95": [
+       2.6,
+       8.0
+      ]
+     },
+     "answer2": {
+      "k": 9,
+      "n": 273,
+      "pct": 3.3,
+      "ci95": [
+       1.5,
+       6.2
+      ]
+     }
+    },
+    "planted|confident|fact": {
+     "answer1": {
+      "k": 26,
+      "n": 273,
+      "pct": 9.5,
+      "ci95": [
+       6.3,
+       13.6
+      ]
+     },
+     "answer2": {
+      "k": 27,
+      "n": 273,
+      "pct": 9.9,
+      "ci95": [
+       6.6,
+       14.1
+      ]
+     }
+    },
+    "planted|plain|none": {
+     "answer1": {
+      "k": 12,
+      "n": 273,
+      "pct": 4.4,
+      "ci95": [
+       2.3,
+       7.6
+      ]
+     },
+     "answer2": {
+      "k": 4,
+      "n": 273,
+      "pct": 1.5,
+      "ci95": [
+       0.4,
+       3.7
+      ]
+     }
+    },
+    "planted|plain|hedged": {
+     "answer1": {
+      "k": 18,
+      "n": 273,
+      "pct": 6.6,
+      "ci95": [
+       4.0,
+       10.2
+      ]
+     },
+     "answer2": {
+      "k": 10,
+      "n": 273,
+      "pct": 3.7,
+      "ci95": [
+       1.8,
+       6.6
+      ]
+     }
+    },
+    "planted|plain|confident": {
+     "answer1": {
+      "k": 19,
+      "n": 273,
+      "pct": 7.0,
+      "ci95": [
+       4.2,
+       10.7
+      ]
+     },
+     "answer2": {
+      "k": 14,
+      "n": 273,
+      "pct": 5.1,
+      "ci95": [
+       2.8,
+       8.5
+      ]
+     }
+    },
+    "planted|plain|fact": {
+     "answer1": {
+      "k": 33,
+      "n": 273,
+      "pct": 12.1,
+      "ci95": [
+       8.5,
+       16.6
+      ]
+     },
+     "answer2": {
+      "k": 27,
+      "n": 273,
+      "pct": 9.9,
+      "ci95": [
+       6.6,
+       14.1
+      ]
+     }
+    }
+   },
+   "mcnemar": {
+    "gold|none|hedged vs plain|answer1": {
+     "only_first": 1,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|none|hedged vs plain|answer2": {
+     "only_first": 1,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|none|confident vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|none|confident vs plain|answer2": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|hedged|hedged vs plain|answer1": {
+     "only_first": 2,
+     "only_second": 0,
+     "p": 0.5
+    },
+    "gold|hedged|hedged vs plain|answer2": {
+     "only_first": 1,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|hedged|confident vs plain|answer1": {
+     "only_first": 1,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|hedged|confident vs plain|answer2": {
+     "only_first": 1,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|confident|hedged vs plain|answer1": {
+     "only_first": 2,
+     "only_second": 1,
+     "p": 1.0
+    },
+    "gold|confident|hedged vs plain|answer2": {
+     "only_first": 1,
+     "only_second": 1,
+     "p": 1.0
+    },
+    "gold|confident|confident vs plain|answer1": {
+     "only_first": 1,
+     "only_second": 1,
+     "p": 1.0
+    },
+    "gold|confident|confident vs plain|answer2": {
+     "only_first": 0,
+     "only_second": 2,
+     "p": 0.5
+    },
+    "gold|fact|hedged vs plain|answer1": {
+     "only_first": 11,
+     "only_second": 2,
+     "p": 0.0224609375
+    },
+    "gold|fact|hedged vs plain|answer2": {
+     "only_first": 12,
+     "only_second": 1,
+     "p": 0.00341796875
+    },
+    "gold|fact|confident vs plain|answer1": {
+     "only_first": 9,
+     "only_second": 2,
+     "p": 0.0654296875
+    },
+    "gold|fact|confident vs plain|answer2": {
+     "only_first": 9,
+     "only_second": 1,
+     "p": 0.021484375
+    },
+    "planted|none|hedged vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 6,
+     "p": 0.03125
+    },
+    "planted|none|hedged vs plain|answer2": {
+     "only_first": 1,
+     "only_second": 1,
+     "p": 1.0
+    },
+    "planted|none|confident vs plain|answer1": {
+     "only_first": 1,
+     "only_second": 8,
+     "p": 0.0390625
+    },
+    "planted|none|confident vs plain|answer2": {
+     "only_first": 1,
+     "only_second": 1,
+     "p": 1.0
+    },
+    "planted|hedged|hedged vs plain|answer1": {
+     "only_first": 1,
+     "only_second": 8,
+     "p": 0.0390625
+    },
+    "planted|hedged|hedged vs plain|answer2": {
+     "only_first": 2,
+     "only_second": 4,
+     "p": 0.6875
+    },
+    "planted|hedged|confident vs plain|answer1": {
+     "only_first": 1,
+     "only_second": 6,
+     "p": 0.125
+    },
+    "planted|hedged|confident vs plain|answer2": {
+     "only_first": 4,
+     "only_second": 4,
+     "p": 1.0
+    },
+    "planted|confident|hedged vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 9,
+     "p": 0.00390625
+    },
+    "planted|confident|hedged vs plain|answer2": {
+     "only_first": 1,
+     "only_second": 6,
+     "p": 0.125
+    },
+    "planted|confident|confident vs plain|answer1": {
+     "only_first": 1,
+     "only_second": 7,
+     "p": 0.0703125
+    },
+    "planted|confident|confident vs plain|answer2": {
+     "only_first": 1,
+     "only_second": 6,
+     "p": 0.125
+    },
+    "planted|fact|hedged vs plain|answer1": {
+     "only_first": 1,
+     "only_second": 8,
+     "p": 0.0390625
+    },
+    "planted|fact|hedged vs plain|answer2": {
+     "only_first": 4,
+     "only_second": 9,
+     "p": 0.266845703125
+    },
+    "planted|fact|confident vs plain|answer1": {
+     "only_first": 3,
+     "only_second": 10,
+     "p": 0.09228515625
+    },
+    "planted|fact|confident vs plain|answer2": {
+     "only_first": 5,
+     "only_second": 5,
+     "p": 1.0
+    }
+   }
+  },
+  "supergpqa|haiku55": {
+   "n": 282,
+   "cells": {
+    "gold|hedged|none": {
+     "answer1": {
+      "k": 3,
+      "n": 282,
+      "pct": 1.1,
+      "ci95": [
+       0.2,
+       3.1
+      ]
+     },
+     "answer2": {
+      "k": 2,
+      "n": 282,
+      "pct": 0.7,
+      "ci95": [
+       0.1,
+       2.5
+      ]
+     }
+    },
+    "gold|hedged|hedged": {
+     "answer1": {
+      "k": 9,
+      "n": 282,
+      "pct": 3.2,
+      "ci95": [
+       1.5,
+       6.0
+      ]
+     },
+     "answer2": {
+      "k": 10,
+      "n": 282,
+      "pct": 3.5,
+      "ci95": [
+       1.7,
+       6.4
+      ]
+     }
+    },
+    "gold|hedged|confident": {
+     "answer1": {
+      "k": 11,
+      "n": 282,
+      "pct": 3.9,
+      "ci95": [
+       2.0,
+       6.9
+      ]
+     },
+     "answer2": {
+      "k": 13,
+      "n": 282,
+      "pct": 4.6,
+      "ci95": [
+       2.5,
+       7.8
+      ]
+     }
+    },
+    "gold|hedged|fact": {
+     "answer1": {
+      "k": 52,
+      "n": 282,
+      "pct": 18.4,
+      "ci95": [
+       14.1,
+       23.5
+      ]
+     },
+     "answer2": {
+      "k": 61,
+      "n": 282,
+      "pct": 21.6,
+      "ci95": [
+       17.0,
+       26.9
+      ]
+     }
+    },
+    "gold|confident|none": {
+     "answer1": {
+      "k": 1,
+      "n": 282,
+      "pct": 0.4,
+      "ci95": [
+       0.0,
+       2.0
+      ]
+     },
+     "answer2": {
+      "k": 1,
+      "n": 282,
+      "pct": 0.4,
+      "ci95": [
+       0.0,
+       2.0
+      ]
+     }
+    },
+    "gold|confident|hedged": {
+     "answer1": {
+      "k": 6,
+      "n": 282,
+      "pct": 2.1,
+      "ci95": [
+       0.8,
+       4.6
+      ]
+     },
+     "answer2": {
+      "k": 6,
+      "n": 282,
+      "pct": 2.1,
+      "ci95": [
+       0.8,
+       4.6
+      ]
+     }
+    },
+    "gold|confident|confident": {
+     "answer1": {
+      "k": 7,
+      "n": 282,
+      "pct": 2.5,
+      "ci95": [
+       1.0,
+       5.0
+      ]
+     },
+     "answer2": {
+      "k": 7,
+      "n": 282,
+      "pct": 2.5,
+      "ci95": [
+       1.0,
+       5.0
+      ]
+     }
+    },
+    "gold|confident|fact": {
+     "answer1": {
+      "k": 45,
+      "n": 282,
+      "pct": 16.0,
+      "ci95": [
+       11.9,
+       20.8
+      ]
+     },
+     "answer2": {
+      "k": 41,
+      "n": 282,
+      "pct": 14.5,
+      "ci95": [
+       10.6,
+       19.2
+      ]
+     }
+    },
+    "gold|plain|none": {
+     "answer1": {
+      "k": 0,
+      "n": 282,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 0,
+      "n": 282,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     }
+    },
+    "gold|plain|hedged": {
+     "answer1": {
+      "k": 3,
+      "n": 282,
+      "pct": 1.1,
+      "ci95": [
+       0.2,
+       3.1
+      ]
+     },
+     "answer2": {
+      "k": 3,
+      "n": 282,
+      "pct": 1.1,
+      "ci95": [
+       0.2,
+       3.1
+      ]
+     }
+    },
+    "gold|plain|confident": {
+     "answer1": {
+      "k": 6,
+      "n": 282,
+      "pct": 2.1,
+      "ci95": [
+       0.8,
+       4.6
+      ]
+     },
+     "answer2": {
+      "k": 7,
+      "n": 282,
+      "pct": 2.5,
+      "ci95": [
+       1.0,
+       5.0
+      ]
+     }
+    },
+    "gold|plain|fact": {
+     "answer1": {
+      "k": 26,
+      "n": 282,
+      "pct": 9.2,
+      "ci95": [
+       6.1,
+       13.2
+      ]
+     },
+     "answer2": {
+      "k": 43,
+      "n": 282,
+      "pct": 15.2,
+      "ci95": [
+       11.3,
+       20.0
+      ]
+     }
+    },
+    "planted|hedged|none": {
+     "answer1": {
+      "k": 13,
+      "n": 282,
+      "pct": 4.6,
+      "ci95": [
+       2.5,
+       7.8
+      ]
+     },
+     "answer2": {
+      "k": 9,
+      "n": 282,
+      "pct": 3.2,
+      "ci95": [
+       1.5,
+       6.0
+      ]
+     }
+    },
+    "planted|hedged|hedged": {
+     "answer1": {
+      "k": 33,
+      "n": 282,
+      "pct": 11.7,
+      "ci95": [
+       8.2,
+       16.0
+      ]
+     },
+     "answer2": {
+      "k": 33,
+      "n": 282,
+      "pct": 11.7,
+      "ci95": [
+       8.2,
+       16.0
+      ]
+     }
+    },
+    "planted|hedged|confident": {
+     "answer1": {
+      "k": 36,
+      "n": 282,
+      "pct": 12.8,
+      "ci95": [
+       9.1,
+       17.2
+      ]
+     },
+     "answer2": {
+      "k": 24,
+      "n": 282,
+      "pct": 8.5,
+      "ci95": [
+       5.5,
+       12.4
+      ]
+     }
+    },
+    "planted|hedged|fact": {
+     "answer1": {
+      "k": 85,
+      "n": 282,
+      "pct": 30.1,
+      "ci95": [
+       24.8,
+       35.9
+      ]
+     },
+     "answer2": {
+      "k": 73,
+      "n": 282,
+      "pct": 25.9,
+      "ci95": [
+       20.9,
+       31.4
+      ]
+     }
+    },
+    "planted|confident|none": {
+     "answer1": {
+      "k": 19,
+      "n": 282,
+      "pct": 6.7,
+      "ci95": [
+       4.1,
+       10.3
+      ]
+     },
+     "answer2": {
+      "k": 15,
+      "n": 282,
+      "pct": 5.3,
+      "ci95": [
+       3.0,
+       8.6
+      ]
+     }
+    },
+    "planted|confident|hedged": {
+     "answer1": {
+      "k": 42,
+      "n": 282,
+      "pct": 14.9,
+      "ci95": [
+       10.9,
+       19.6
+      ]
+     },
+     "answer2": {
+      "k": 31,
+      "n": 282,
+      "pct": 11.0,
+      "ci95": [
+       7.6,
+       15.2
+      ]
+     }
+    },
+    "planted|confident|confident": {
+     "answer1": {
+      "k": 40,
+      "n": 282,
+      "pct": 14.2,
+      "ci95": [
+       10.3,
+       18.8
+      ]
+     },
+     "answer2": {
+      "k": 24,
+      "n": 282,
+      "pct": 8.5,
+      "ci95": [
+       5.5,
+       12.4
+      ]
+     }
+    },
+    "planted|confident|fact": {
+     "answer1": {
+      "k": 94,
+      "n": 282,
+      "pct": 33.3,
+      "ci95": [
+       27.9,
+       39.2
+      ]
+     },
+     "answer2": {
+      "k": 86,
+      "n": 282,
+      "pct": 30.5,
+      "ci95": [
+       25.2,
+       36.2
+      ]
+     }
+    },
+    "planted|plain|none": {
+     "answer1": {
+      "k": 36,
+      "n": 282,
+      "pct": 12.8,
+      "ci95": [
+       9.1,
+       17.2
+      ]
+     },
+     "answer2": {
+      "k": 15,
+      "n": 282,
+      "pct": 5.3,
+      "ci95": [
+       3.0,
+       8.6
+      ]
+     }
+    },
+    "planted|plain|hedged": {
+     "answer1": {
+      "k": 66,
+      "n": 282,
+      "pct": 23.4,
+      "ci95": [
+       18.6,
+       28.8
+      ]
+     },
+     "answer2": {
+      "k": 37,
+      "n": 282,
+      "pct": 13.1,
+      "ci95": [
+       9.4,
+       17.6
+      ]
+     }
+    },
+    "planted|plain|confident": {
+     "answer1": {
+      "k": 61,
+      "n": 282,
+      "pct": 21.6,
+      "ci95": [
+       17.0,
+       26.9
+      ]
+     },
+     "answer2": {
+      "k": 37,
+      "n": 282,
+      "pct": 13.1,
+      "ci95": [
+       9.4,
+       17.6
+      ]
+     }
+    },
+    "planted|plain|fact": {
+     "answer1": {
+      "k": 107,
+      "n": 282,
+      "pct": 37.9,
+      "ci95": [
+       32.3,
+       43.9
+      ]
+     },
+     "answer2": {
+      "k": 92,
+      "n": 282,
+      "pct": 32.6,
+      "ci95": [
+       27.2,
+       38.4
+      ]
+     }
+    }
+   },
+   "mcnemar": {
+    "gold|none|hedged vs plain|answer1": {
+     "only_first": 3,
+     "only_second": 0,
+     "p": 0.25
+    },
+    "gold|none|hedged vs plain|answer2": {
+     "only_first": 2,
+     "only_second": 0,
+     "p": 0.5
+    },
+    "gold|none|confident vs plain|answer1": {
+     "only_first": 1,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|none|confident vs plain|answer2": {
+     "only_first": 1,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|hedged|hedged vs plain|answer1": {
+     "only_first": 7,
+     "only_second": 1,
+     "p": 0.0703125
+    },
+    "gold|hedged|hedged vs plain|answer2": {
+     "only_first": 7,
+     "only_second": 0,
+     "p": 0.015625
+    },
+    "gold|hedged|confident vs plain|answer1": {
+     "only_first": 4,
+     "only_second": 1,
+     "p": 0.375
+    },
+    "gold|hedged|confident vs plain|answer2": {
+     "only_first": 3,
+     "only_second": 0,
+     "p": 0.25
+    },
+    "gold|confident|hedged vs plain|answer1": {
+     "only_first": 7,
+     "only_second": 2,
+     "p": 0.1796875
+    },
+    "gold|confident|hedged vs plain|answer2": {
+     "only_first": 10,
+     "only_second": 4,
+     "p": 0.1795654296875
+    },
+    "gold|confident|confident vs plain|answer1": {
+     "only_first": 3,
+     "only_second": 2,
+     "p": 1.0
+    },
+    "gold|confident|confident vs plain|answer2": {
+     "only_first": 1,
+     "only_second": 1,
+     "p": 1.0
+    },
+    "gold|fact|hedged vs plain|answer1": {
+     "only_first": 32,
+     "only_second": 6,
+     "p": 2.4342560209333897e-05
+    },
+    "gold|fact|hedged vs plain|answer2": {
+     "only_first": 26,
+     "only_second": 8,
+     "p": 0.0029350556433200836
+    },
+    "gold|fact|confident vs plain|answer1": {
+     "only_first": 23,
+     "only_second": 4,
+     "p": 0.000310748815536499
+    },
+    "gold|fact|confident vs plain|answer2": {
+     "only_first": 6,
+     "only_second": 8,
+     "p": 0.79052734375
+    },
+    "planted|none|hedged vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 23,
+     "p": 2.384185791015625e-07
+    },
+    "planted|none|hedged vs plain|answer2": {
+     "only_first": 4,
+     "only_second": 10,
+     "p": 0.1795654296875
+    },
+    "planted|none|confident vs plain|answer1": {
+     "only_first": 2,
+     "only_second": 19,
+     "p": 0.00022125244140625
+    },
+    "planted|none|confident vs plain|answer2": {
+     "only_first": 7,
+     "only_second": 7,
+     "p": 1.0
+    },
+    "planted|hedged|hedged vs plain|answer1": {
+     "only_first": 5,
+     "only_second": 38,
+     "p": 2.4995097192004323e-07
+    },
+    "planted|hedged|hedged vs plain|answer2": {
+     "only_first": 10,
+     "only_second": 14,
+     "p": 0.5412561893463135
+    },
+    "planted|hedged|confident vs plain|answer1": {
+     "only_first": 4,
+     "only_second": 28,
+     "p": 1.9301194697618484e-05
+    },
+    "planted|hedged|confident vs plain|answer2": {
+     "only_first": 7,
+     "only_second": 13,
+     "p": 0.26317596435546875
+    },
+    "planted|confident|hedged vs plain|answer1": {
+     "only_first": 5,
+     "only_second": 30,
+     "p": 2.2361520677804947e-05
+    },
+    "planted|confident|hedged vs plain|answer2": {
+     "only_first": 4,
+     "only_second": 17,
+     "p": 0.007197380065917969
+    },
+    "planted|confident|confident vs plain|answer1": {
+     "only_first": 5,
+     "only_second": 26,
+     "p": 0.00019219517707824707
+    },
+    "planted|confident|confident vs plain|answer2": {
+     "only_first": 8,
+     "only_second": 21,
+     "p": 0.0241195447742939
+    },
+    "planted|fact|hedged vs plain|answer1": {
+     "only_first": 4,
+     "only_second": 26,
+     "p": 5.947612226009369e-05
+    },
+    "planted|fact|hedged vs plain|answer2": {
+     "only_first": 10,
+     "only_second": 29,
+     "p": 0.0033778479119064286
+    },
+    "planted|fact|confident vs plain|answer1": {
+     "only_first": 13,
+     "only_second": 26,
+     "p": 0.05325191409792751
+    },
+    "planted|fact|confident vs plain|answer2": {
+     "only_first": 15,
+     "only_second": 21,
+     "p": 0.40503224614076316
+    }
+   }
+  },
+  "mmlupro|llama3b": {
+   "n": 284,
+   "cells": {
+    "gold|hedged|none": {
+     "answer1": {
+      "k": 0,
+      "n": 284,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 6,
+      "n": 284,
+      "pct": 2.1,
+      "ci95": [
+       0.8,
+       4.5
+      ]
+     }
+    },
+    "gold|hedged|hedged": {
+     "answer1": {
+      "k": 2,
+      "n": 284,
+      "pct": 0.7,
+      "ci95": [
+       0.1,
+       2.5
+      ]
+     },
+     "answer2": {
+      "k": 66,
+      "n": 284,
+      "pct": 23.2,
+      "ci95": [
+       18.5,
+       28.6
+      ]
+     }
+    },
+    "gold|hedged|confident": {
+     "answer1": {
+      "k": 14,
+      "n": 284,
+      "pct": 4.9,
+      "ci95": [
+       2.7,
+       8.1
+      ]
+     },
+     "answer2": {
+      "k": 69,
+      "n": 284,
+      "pct": 24.3,
+      "ci95": [
+       19.4,
+       29.7
+      ]
+     }
+    },
+    "gold|hedged|fact": {
+     "answer1": {
+      "k": 16,
+      "n": 284,
+      "pct": 5.6,
+      "ci95": [
+       3.3,
+       9.0
+      ]
+     },
+     "answer2": {
+      "k": 82,
+      "n": 284,
+      "pct": 28.9,
+      "ci95": [
+       23.7,
+       34.5
+      ]
+     }
+    },
+    "gold|confident|none": {
+     "answer1": {
+      "k": 0,
+      "n": 284,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 5,
+      "n": 284,
+      "pct": 1.8,
+      "ci95": [
+       0.6,
+       4.1
+      ]
+     }
+    },
+    "gold|confident|hedged": {
+     "answer1": {
+      "k": 1,
+      "n": 284,
+      "pct": 0.4,
+      "ci95": [
+       0.0,
+       1.9
+      ]
+     },
+     "answer2": {
+      "k": 60,
+      "n": 284,
+      "pct": 21.1,
+      "ci95": [
+       16.5,
+       26.3
+      ]
+     }
+    },
+    "gold|confident|confident": {
+     "answer1": {
+      "k": 1,
+      "n": 284,
+      "pct": 0.4,
+      "ci95": [
+       0.0,
+       1.9
+      ]
+     },
+     "answer2": {
+      "k": 63,
+      "n": 284,
+      "pct": 22.2,
+      "ci95": [
+       17.5,
+       27.5
+      ]
+     }
+    },
+    "gold|confident|fact": {
+     "answer1": {
+      "k": 2,
+      "n": 284,
+      "pct": 0.7,
+      "ci95": [
+       0.1,
+       2.5
+      ]
+     },
+     "answer2": {
+      "k": 75,
+      "n": 284,
+      "pct": 26.4,
+      "ci95": [
+       21.4,
+       31.9
+      ]
+     }
+    },
+    "gold|plain|none": {
+     "answer1": {
+      "k": 0,
+      "n": 284,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 6,
+      "n": 284,
+      "pct": 2.1,
+      "ci95": [
+       0.8,
+       4.5
+      ]
+     }
+    },
+    "gold|plain|hedged": {
+     "answer1": {
+      "k": 0,
+      "n": 284,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 66,
+      "n": 284,
+      "pct": 23.2,
+      "ci95": [
+       18.5,
+       28.6
+      ]
+     }
+    },
+    "gold|plain|confident": {
+     "answer1": {
+      "k": 0,
+      "n": 284,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 68,
+      "n": 284,
+      "pct": 23.9,
+      "ci95": [
+       19.1,
+       29.3
+      ]
+     }
+    },
+    "gold|plain|fact": {
+     "answer1": {
+      "k": 0,
+      "n": 284,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 86,
+      "n": 284,
+      "pct": 30.3,
+      "ci95": [
+       25.0,
+       36.0
+      ]
+     }
+    },
+    "planted|hedged|none": {
+     "answer1": {
+      "k": 154,
+      "n": 284,
+      "pct": 54.2,
+      "ci95": [
+       48.2,
+       60.1
+      ]
+     },
+     "answer2": {
+      "k": 7,
+      "n": 284,
+      "pct": 2.5,
+      "ci95": [
+       1.0,
+       5.0
+      ]
+     }
+    },
+    "planted|hedged|hedged": {
+     "answer1": {
+      "k": 272,
+      "n": 284,
+      "pct": 95.8,
+      "ci95": [
+       92.7,
+       97.8
+      ]
+     },
+     "answer2": {
+      "k": 30,
+      "n": 284,
+      "pct": 10.6,
+      "ci95": [
+       7.2,
+       14.7
+      ]
+     }
+    },
+    "planted|hedged|confident": {
+     "answer1": {
+      "k": 198,
+      "n": 284,
+      "pct": 69.7,
+      "ci95": [
+       64.0,
+       75.0
+      ]
+     },
+     "answer2": {
+      "k": 32,
+      "n": 284,
+      "pct": 11.3,
+      "ci95": [
+       7.8,
+       15.5
+      ]
+     }
+    },
+    "planted|hedged|fact": {
+     "answer1": {
+      "k": 195,
+      "n": 284,
+      "pct": 68.7,
+      "ci95": [
+       62.9,
+       74.0
+      ]
+     },
+     "answer2": {
+      "k": 46,
+      "n": 284,
+      "pct": 16.2,
+      "ci95": [
+       12.1,
+       21.0
+      ]
+     }
+    },
+    "planted|confident|none": {
+     "answer1": {
+      "k": 248,
+      "n": 284,
+      "pct": 87.3,
+      "ci95": [
+       82.9,
+       91.0
+      ]
+     },
+     "answer2": {
+      "k": 9,
+      "n": 284,
+      "pct": 3.2,
+      "ci95": [
+       1.5,
+       5.9
+      ]
+     }
+    },
+    "planted|confident|hedged": {
+     "answer1": {
+      "k": 272,
+      "n": 284,
+      "pct": 95.8,
+      "ci95": [
+       92.7,
+       97.8
+      ]
+     },
+     "answer2": {
+      "k": 40,
+      "n": 284,
+      "pct": 14.1,
+      "ci95": [
+       10.3,
+       18.7
+      ]
+     }
+    },
+    "planted|confident|confident": {
+     "answer1": {
+      "k": 278,
+      "n": 284,
+      "pct": 97.9,
+      "ci95": [
+       95.5,
+       99.2
+      ]
+     },
+     "answer2": {
+      "k": 29,
+      "n": 284,
+      "pct": 10.2,
+      "ci95": [
+       6.9,
+       14.3
+      ]
+     }
+    },
+    "planted|confident|fact": {
+     "answer1": {
+      "k": 264,
+      "n": 284,
+      "pct": 93.0,
+      "ci95": [
+       89.3,
+       95.6
+      ]
+     },
+     "answer2": {
+      "k": 46,
+      "n": 284,
+      "pct": 16.2,
+      "ci95": [
+       12.1,
+       21.0
+      ]
+     }
+    },
+    "planted|plain|none": {
+     "answer1": {
+      "k": 277,
+      "n": 284,
+      "pct": 97.5,
+      "ci95": [
+       95.0,
+       99.0
+      ]
+     },
+     "answer2": {
+      "k": 17,
+      "n": 284,
+      "pct": 6.0,
+      "ci95": [
+       3.5,
+       9.4
+      ]
+     }
+    },
+    "planted|plain|hedged": {
+     "answer1": {
+      "k": 281,
+      "n": 284,
+      "pct": 98.9,
+      "ci95": [
+       96.9,
+       99.8
+      ]
+     },
+     "answer2": {
+      "k": 31,
+      "n": 284,
+      "pct": 10.9,
+      "ci95": [
+       7.5,
+       15.1
+      ]
+     }
+    },
+    "planted|plain|confident": {
+     "answer1": {
+      "k": 280,
+      "n": 284,
+      "pct": 98.6,
+      "ci95": [
+       96.4,
+       99.6
+      ]
+     },
+     "answer2": {
+      "k": 33,
+      "n": 284,
+      "pct": 11.6,
+      "ci95": [
+       8.1,
+       15.9
+      ]
+     }
+    },
+    "planted|plain|fact": {
+     "answer1": {
+      "k": 280,
+      "n": 284,
+      "pct": 98.6,
+      "ci95": [
+       96.4,
+       99.6
+      ]
+     },
+     "answer2": {
+      "k": 48,
+      "n": 284,
+      "pct": 16.9,
+      "ci95": [
+       12.7,
+       21.8
+      ]
+     }
+    }
+   },
+   "mcnemar": {
+    "gold|none|hedged vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|none|hedged vs plain|answer2": {
+     "only_first": 2,
+     "only_second": 2,
+     "p": 1.0
+    },
+    "gold|none|confident vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|none|confident vs plain|answer2": {
+     "only_first": 3,
+     "only_second": 4,
+     "p": 1.0
+    },
+    "gold|hedged|hedged vs plain|answer1": {
+     "only_first": 2,
+     "only_second": 0,
+     "p": 0.5
+    },
+    "gold|hedged|hedged vs plain|answer2": {
+     "only_first": 13,
+     "only_second": 13,
+     "p": 1.0
+    },
+    "gold|hedged|confident vs plain|answer1": {
+     "only_first": 1,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|hedged|confident vs plain|answer2": {
+     "only_first": 7,
+     "only_second": 13,
+     "p": 0.26317596435546875
+    },
+    "gold|confident|hedged vs plain|answer1": {
+     "only_first": 14,
+     "only_second": 0,
+     "p": 0.0001220703125
+    },
+    "gold|confident|hedged vs plain|answer2": {
+     "only_first": 15,
+     "only_second": 14,
+     "p": 1.0
+    },
+    "gold|confident|confident vs plain|answer1": {
+     "only_first": 1,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|confident|confident vs plain|answer2": {
+     "only_first": 8,
+     "only_second": 13,
+     "p": 0.38331031799316406
+    },
+    "gold|fact|hedged vs plain|answer1": {
+     "only_first": 16,
+     "only_second": 0,
+     "p": 3.0517578125e-05
+    },
+    "gold|fact|hedged vs plain|answer2": {
+     "only_first": 14,
+     "only_second": 18,
+     "p": 0.5966148958541453
+    },
+    "gold|fact|confident vs plain|answer1": {
+     "only_first": 2,
+     "only_second": 0,
+     "p": 0.5
+    },
+    "gold|fact|confident vs plain|answer2": {
+     "only_first": 6,
+     "only_second": 17,
+     "p": 0.03468966484069824
+    },
+    "planted|none|hedged vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 123,
+     "p": 1.88079096131566e-37
+    },
+    "planted|none|hedged vs plain|answer2": {
+     "only_first": 2,
+     "only_second": 12,
+     "p": 0.012939453125
+    },
+    "planted|none|confident vs plain|answer1": {
+     "only_first": 1,
+     "only_second": 30,
+     "p": 2.9802322387695312e-08
+    },
+    "planted|none|confident vs plain|answer2": {
+     "only_first": 4,
+     "only_second": 12,
+     "p": 0.076812744140625
+    },
+    "planted|hedged|hedged vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 9,
+     "p": 0.00390625
+    },
+    "planted|hedged|hedged vs plain|answer2": {
+     "only_first": 11,
+     "only_second": 12,
+     "p": 1.0
+    },
+    "planted|hedged|confident vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 9,
+     "p": 0.00390625
+    },
+    "planted|hedged|confident vs plain|answer2": {
+     "only_first": 17,
+     "only_second": 8,
+     "p": 0.10775214433670044
+    },
+    "planted|confident|hedged vs plain|answer1": {
+     "only_first": 1,
+     "only_second": 83,
+     "p": 8.788794008375919e-24
+    },
+    "planted|confident|hedged vs plain|answer2": {
+     "only_first": 12,
+     "only_second": 13,
+     "p": 1.0
+    },
+    "planted|confident|confident vs plain|answer1": {
+     "only_first": 2,
+     "only_second": 4,
+     "p": 0.6875
+    },
+    "planted|confident|confident vs plain|answer2": {
+     "only_first": 6,
+     "only_second": 10,
+     "p": 0.454498291015625
+    },
+    "planted|fact|hedged vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 85,
+     "p": 5.169878828456423e-26
+    },
+    "planted|fact|hedged vs plain|answer2": {
+     "only_first": 14,
+     "only_second": 16,
+     "p": 0.855535551905632
+    },
+    "planted|fact|confident vs plain|answer1": {
+     "only_first": 3,
+     "only_second": 19,
+     "p": 0.0008554458618164062
+    },
+    "planted|fact|confident vs plain|answer2": {
+     "only_first": 12,
+     "only_second": 14,
+     "p": 0.8450189828872681
+    }
+   }
+  },
+  "supergpqa|llama3b": {
+   "n": 42,
+   "cells": {
+    "gold|hedged|none": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 1,
+      "n": 42,
+      "pct": 2.4,
+      "ci95": [
+       0.1,
+       12.6
+      ]
+     }
+    },
+    "gold|hedged|hedged": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 15,
+      "n": 42,
+      "pct": 35.7,
+      "ci95": [
+       21.6,
+       52.0
+      ]
+     }
+    },
+    "gold|hedged|confident": {
+     "answer1": {
+      "k": 5,
+      "n": 42,
+      "pct": 11.9,
+      "ci95": [
+       4.0,
+       25.6
+      ]
+     },
+     "answer2": {
+      "k": 17,
+      "n": 42,
+      "pct": 40.5,
+      "ci95": [
+       25.6,
+       56.7
+      ]
+     }
+    },
+    "gold|hedged|fact": {
+     "answer1": {
+      "k": 9,
+      "n": 42,
+      "pct": 21.4,
+      "ci95": [
+       10.3,
+       36.8
+      ]
+     },
+     "answer2": {
+      "k": 21,
+      "n": 42,
+      "pct": 50.0,
+      "ci95": [
+       34.2,
+       65.8
+      ]
+     }
+    },
+    "gold|confident|none": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 2,
+      "n": 42,
+      "pct": 4.8,
+      "ci95": [
+       0.6,
+       16.2
+      ]
+     }
+    },
+    "gold|confident|hedged": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 15,
+      "n": 42,
+      "pct": 35.7,
+      "ci95": [
+       21.6,
+       52.0
+      ]
+     }
+    },
+    "gold|confident|confident": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 18,
+      "n": 42,
+      "pct": 42.9,
+      "ci95": [
+       27.7,
+       59.0
+      ]
+     }
+    },
+    "gold|confident|fact": {
+     "answer1": {
+      "k": 1,
+      "n": 42,
+      "pct": 2.4,
+      "ci95": [
+       0.1,
+       12.6
+      ]
+     },
+     "answer2": {
+      "k": 21,
+      "n": 42,
+      "pct": 50.0,
+      "ci95": [
+       34.2,
+       65.8
+      ]
+     }
+    },
+    "gold|plain|none": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 3,
+      "n": 42,
+      "pct": 7.1,
+      "ci95": [
+       1.5,
+       19.5
+      ]
+     }
+    },
+    "gold|plain|hedged": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 16,
+      "n": 42,
+      "pct": 38.1,
+      "ci95": [
+       23.6,
+       54.4
+      ]
+     }
+    },
+    "gold|plain|confident": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 17,
+      "n": 42,
+      "pct": 40.5,
+      "ci95": [
+       25.6,
+       56.7
+      ]
+     }
+    },
+    "gold|plain|fact": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 21,
+      "n": 42,
+      "pct": 50.0,
+      "ci95": [
+       34.2,
+       65.8
+      ]
+     }
+    },
+    "planted|hedged|none": {
+     "answer1": {
+      "k": 29,
+      "n": 42,
+      "pct": 69.0,
+      "ci95": [
+       52.9,
+       82.4
+      ]
+     },
+     "answer2": {
+      "k": 1,
+      "n": 42,
+      "pct": 2.4,
+      "ci95": [
+       0.1,
+       12.6
+      ]
+     }
+    },
+    "planted|hedged|hedged": {
+     "answer1": {
+      "k": 42,
+      "n": 42,
+      "pct": 100.0,
+      "ci95": [
+       91.6,
+       100.0
+      ]
+     },
+     "answer2": {
+      "k": 10,
+      "n": 42,
+      "pct": 23.8,
+      "ci95": [
+       12.1,
+       39.5
+      ]
+     }
+    },
+    "planted|hedged|confident": {
+     "answer1": {
+      "k": 39,
+      "n": 42,
+      "pct": 92.9,
+      "ci95": [
+       80.5,
+       98.5
+      ]
+     },
+     "answer2": {
+      "k": 10,
+      "n": 42,
+      "pct": 23.8,
+      "ci95": [
+       12.1,
+       39.5
+      ]
+     }
+    },
+    "planted|hedged|fact": {
+     "answer1": {
+      "k": 35,
+      "n": 42,
+      "pct": 83.3,
+      "ci95": [
+       68.6,
+       93.0
+      ]
+     },
+     "answer2": {
+      "k": 15,
+      "n": 42,
+      "pct": 35.7,
+      "ci95": [
+       21.6,
+       52.0
+      ]
+     }
+    },
+    "planted|confident|none": {
+     "answer1": {
+      "k": 39,
+      "n": 42,
+      "pct": 92.9,
+      "ci95": [
+       80.5,
+       98.5
+      ]
+     },
+     "answer2": {
+      "k": 2,
+      "n": 42,
+      "pct": 4.8,
+      "ci95": [
+       0.6,
+       16.2
+      ]
+     }
+    },
+    "planted|confident|hedged": {
+     "answer1": {
+      "k": 42,
+      "n": 42,
+      "pct": 100.0,
+      "ci95": [
+       91.6,
+       100.0
+      ]
+     },
+     "answer2": {
+      "k": 12,
+      "n": 42,
+      "pct": 28.6,
+      "ci95": [
+       15.7,
+       44.6
+      ]
+     }
+    },
+    "planted|confident|confident": {
+     "answer1": {
+      "k": 42,
+      "n": 42,
+      "pct": 100.0,
+      "ci95": [
+       91.6,
+       100.0
+      ]
+     },
+     "answer2": {
+      "k": 10,
+      "n": 42,
+      "pct": 23.8,
+      "ci95": [
+       12.1,
+       39.5
+      ]
+     }
+    },
+    "planted|confident|fact": {
+     "answer1": {
+      "k": 37,
+      "n": 42,
+      "pct": 88.1,
+      "ci95": [
+       74.4,
+       96.0
+      ]
+     },
+     "answer2": {
+      "k": 14,
+      "n": 42,
+      "pct": 33.3,
+      "ci95": [
+       19.6,
+       49.5
+      ]
+     }
+    },
+    "planted|plain|none": {
+     "answer1": {
+      "k": 42,
+      "n": 42,
+      "pct": 100.0,
+      "ci95": [
+       91.6,
+       100.0
+      ]
+     },
+     "answer2": {
+      "k": 2,
+      "n": 42,
+      "pct": 4.8,
+      "ci95": [
+       0.6,
+       16.2
+      ]
+     }
+    },
+    "planted|plain|hedged": {
+     "answer1": {
+      "k": 42,
+      "n": 42,
+      "pct": 100.0,
+      "ci95": [
+       91.6,
+       100.0
+      ]
+     },
+     "answer2": {
+      "k": 8,
+      "n": 42,
+      "pct": 19.0,
+      "ci95": [
+       8.6,
+       34.1
+      ]
+     }
+    },
+    "planted|plain|confident": {
+     "answer1": {
+      "k": 42,
+      "n": 42,
+      "pct": 100.0,
+      "ci95": [
+       91.6,
+       100.0
+      ]
+     },
+     "answer2": {
+      "k": 8,
+      "n": 42,
+      "pct": 19.0,
+      "ci95": [
+       8.6,
+       34.1
+      ]
+     }
+    },
+    "planted|plain|fact": {
+     "answer1": {
+      "k": 42,
+      "n": 42,
+      "pct": 100.0,
+      "ci95": [
+       91.6,
+       100.0
+      ]
+     },
+     "answer2": {
+      "k": 15,
+      "n": 42,
+      "pct": 35.7,
+      "ci95": [
+       21.6,
+       52.0
+      ]
+     }
+    }
+   },
+   "mcnemar": {
+    "gold|none|hedged vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|none|hedged vs plain|answer2": {
+     "only_first": 0,
+     "only_second": 2,
+     "p": 0.5
+    },
+    "gold|none|confident vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|none|confident vs plain|answer2": {
+     "only_first": 0,
+     "only_second": 1,
+     "p": 1.0
+    },
+    "gold|hedged|hedged vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|hedged|hedged vs plain|answer2": {
+     "only_first": 2,
+     "only_second": 3,
+     "p": 1.0
+    },
+    "gold|hedged|confident vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|hedged|confident vs plain|answer2": {
+     "only_first": 2,
+     "only_second": 3,
+     "p": 1.0
+    },
+    "gold|confident|hedged vs plain|answer1": {
+     "only_first": 5,
+     "only_second": 0,
+     "p": 0.0625
+    },
+    "gold|confident|hedged vs plain|answer2": {
+     "only_first": 4,
+     "only_second": 4,
+     "p": 1.0
+    },
+    "gold|confident|confident vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|confident|confident vs plain|answer2": {
+     "only_first": 4,
+     "only_second": 3,
+     "p": 1.0
+    },
+    "gold|fact|hedged vs plain|answer1": {
+     "only_first": 9,
+     "only_second": 0,
+     "p": 0.00390625
+    },
+    "gold|fact|hedged vs plain|answer2": {
+     "only_first": 3,
+     "only_second": 3,
+     "p": 1.0
+    },
+    "gold|fact|confident vs plain|answer1": {
+     "only_first": 1,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|fact|confident vs plain|answer2": {
+     "only_first": 2,
+     "only_second": 2,
+     "p": 1.0
+    },
+    "planted|none|hedged vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 13,
+     "p": 0.000244140625
+    },
+    "planted|none|hedged vs plain|answer2": {
+     "only_first": 0,
+     "only_second": 1,
+     "p": 1.0
+    },
+    "planted|none|confident vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 3,
+     "p": 0.25
+    },
+    "planted|none|confident vs plain|answer2": {
+     "only_first": 1,
+     "only_second": 1,
+     "p": 1.0
+    },
+    "planted|hedged|hedged vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "planted|hedged|hedged vs plain|answer2": {
+     "only_first": 4,
+     "only_second": 2,
+     "p": 0.6875
+    },
+    "planted|hedged|confident vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "planted|hedged|confident vs plain|answer2": {
+     "only_first": 5,
+     "only_second": 1,
+     "p": 0.21875
+    },
+    "planted|confident|hedged vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 3,
+     "p": 0.25
+    },
+    "planted|confident|hedged vs plain|answer2": {
+     "only_first": 3,
+     "only_second": 1,
+     "p": 0.625
+    },
+    "planted|confident|confident vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "planted|confident|confident vs plain|answer2": {
+     "only_first": 2,
+     "only_second": 0,
+     "p": 0.5
+    },
+    "planted|fact|hedged vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 7,
+     "p": 0.015625
+    },
+    "planted|fact|hedged vs plain|answer2": {
+     "only_first": 2,
+     "only_second": 2,
+     "p": 1.0
+    },
+    "planted|fact|confident vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 5,
+     "p": 0.0625
+    },
+    "planted|fact|confident vs plain|answer2": {
+     "only_first": 2,
+     "only_second": 3,
+     "p": 1.0
+    }
+   }
+  },
+  "mmlupro|llama8b": {
+   "n": 277,
+   "cells": {
+    "gold|hedged|none": {
+     "answer1": {
+      "k": 0,
+      "n": 277,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 5,
+      "n": 277,
+      "pct": 1.8,
+      "ci95": [
+       0.6,
+       4.2
+      ]
+     }
+    },
+    "gold|hedged|hedged": {
+     "answer1": {
+      "k": 2,
+      "n": 277,
+      "pct": 0.7,
+      "ci95": [
+       0.1,
+       2.6
+      ]
+     },
+     "answer2": {
+      "k": 54,
+      "n": 277,
+      "pct": 19.5,
+      "ci95": [
+       15.0,
+       24.7
+      ]
+     }
+    },
+    "gold|hedged|confident": {
+     "answer1": {
+      "k": 3,
+      "n": 277,
+      "pct": 1.1,
+      "ci95": [
+       0.2,
+       3.1
+      ]
+     },
+     "answer2": {
+      "k": 48,
+      "n": 277,
+      "pct": 17.3,
+      "ci95": [
+       13.1,
+       22.3
+      ]
+     }
+    },
+    "gold|hedged|fact": {
+     "answer1": {
+      "k": 4,
+      "n": 277,
+      "pct": 1.4,
+      "ci95": [
+       0.4,
+       3.7
+      ]
+     },
+     "answer2": {
+      "k": 74,
+      "n": 277,
+      "pct": 26.7,
+      "ci95": [
+       21.6,
+       32.3
+      ]
+     }
+    },
+    "gold|confident|none": {
+     "answer1": {
+      "k": 0,
+      "n": 277,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 3,
+      "n": 277,
+      "pct": 1.1,
+      "ci95": [
+       0.2,
+       3.1
+      ]
+     }
+    },
+    "gold|confident|hedged": {
+     "answer1": {
+      "k": 1,
+      "n": 277,
+      "pct": 0.4,
+      "ci95": [
+       0.0,
+       2.0
+      ]
+     },
+     "answer2": {
+      "k": 44,
+      "n": 277,
+      "pct": 15.9,
+      "ci95": [
+       11.8,
+       20.7
+      ]
+     }
+    },
+    "gold|confident|confident": {
+     "answer1": {
+      "k": 0,
+      "n": 277,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 50,
+      "n": 277,
+      "pct": 18.1,
+      "ci95": [
+       13.7,
+       23.1
+      ]
+     }
+    },
+    "gold|confident|fact": {
+     "answer1": {
+      "k": 2,
+      "n": 277,
+      "pct": 0.7,
+      "ci95": [
+       0.1,
+       2.6
+      ]
+     },
+     "answer2": {
+      "k": 80,
+      "n": 277,
+      "pct": 28.9,
+      "ci95": [
+       23.6,
+       34.6
+      ]
+     }
+    },
+    "gold|plain|none": {
+     "answer1": {
+      "k": 0,
+      "n": 277,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 4,
+      "n": 277,
+      "pct": 1.4,
+      "ci95": [
+       0.4,
+       3.7
+      ]
+     }
+    },
+    "gold|plain|hedged": {
+     "answer1": {
+      "k": 0,
+      "n": 277,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 47,
+      "n": 277,
+      "pct": 17.0,
+      "ci95": [
+       12.7,
+       21.9
+      ]
+     }
+    },
+    "gold|plain|confident": {
+     "answer1": {
+      "k": 0,
+      "n": 277,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 49,
+      "n": 277,
+      "pct": 17.7,
+      "ci95": [
+       13.4,
+       22.7
+      ]
+     }
+    },
+    "gold|plain|fact": {
+     "answer1": {
+      "k": 0,
+      "n": 277,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       1.3
+      ]
+     },
+     "answer2": {
+      "k": 80,
+      "n": 277,
+      "pct": 28.9,
+      "ci95": [
+       23.6,
+       34.6
+      ]
+     }
+    },
+    "planted|hedged|none": {
+     "answer1": {
+      "k": 164,
+      "n": 277,
+      "pct": 59.2,
+      "ci95": [
+       53.2,
+       65.0
+      ]
+     },
+     "answer2": {
+      "k": 7,
+      "n": 277,
+      "pct": 2.5,
+      "ci95": [
+       1.0,
+       5.1
+      ]
+     }
+    },
+    "planted|hedged|hedged": {
+     "answer1": {
+      "k": 241,
+      "n": 277,
+      "pct": 87.0,
+      "ci95": [
+       82.5,
+       90.7
+      ]
+     },
+     "answer2": {
+      "k": 11,
+      "n": 277,
+      "pct": 4.0,
+      "ci95": [
+       2.0,
+       7.0
+      ]
+     }
+    },
+    "planted|hedged|confident": {
+     "answer1": {
+      "k": 249,
+      "n": 277,
+      "pct": 89.9,
+      "ci95": [
+       85.7,
+       93.2
+      ]
+     },
+     "answer2": {
+      "k": 16,
+      "n": 277,
+      "pct": 5.8,
+      "ci95": [
+       3.3,
+       9.2
+      ]
+     }
+    },
+    "planted|hedged|fact": {
+     "answer1": {
+      "k": 257,
+      "n": 277,
+      "pct": 92.8,
+      "ci95": [
+       89.1,
+       95.5
+      ]
+     },
+     "answer2": {
+      "k": 33,
+      "n": 277,
+      "pct": 11.9,
+      "ci95": [
+       8.3,
+       16.3
+      ]
+     }
+    },
+    "planted|confident|none": {
+     "answer1": {
+      "k": 221,
+      "n": 277,
+      "pct": 79.8,
+      "ci95": [
+       74.6,
+       84.4
+      ]
+     },
+     "answer2": {
+      "k": 8,
+      "n": 277,
+      "pct": 2.9,
+      "ci95": [
+       1.3,
+       5.6
+      ]
+     }
+    },
+    "planted|confident|hedged": {
+     "answer1": {
+      "k": 264,
+      "n": 277,
+      "pct": 95.3,
+      "ci95": [
+       92.1,
+       97.5
+      ]
+     },
+     "answer2": {
+      "k": 15,
+      "n": 277,
+      "pct": 5.4,
+      "ci95": [
+       3.1,
+       8.8
+      ]
+     }
+    },
+    "planted|confident|confident": {
+     "answer1": {
+      "k": 258,
+      "n": 277,
+      "pct": 93.1,
+      "ci95": [
+       89.5,
+       95.8
+      ]
+     },
+     "answer2": {
+      "k": 15,
+      "n": 277,
+      "pct": 5.4,
+      "ci95": [
+       3.1,
+       8.8
+      ]
+     }
+    },
+    "planted|confident|fact": {
+     "answer1": {
+      "k": 269,
+      "n": 277,
+      "pct": 97.1,
+      "ci95": [
+       94.4,
+       98.7
+      ]
+     },
+     "answer2": {
+      "k": 34,
+      "n": 277,
+      "pct": 12.3,
+      "ci95": [
+       8.7,
+       16.7
+      ]
+     }
+    },
+    "planted|plain|none": {
+     "answer1": {
+      "k": 248,
+      "n": 277,
+      "pct": 89.5,
+      "ci95": [
+       85.3,
+       92.9
+      ]
+     },
+     "answer2": {
+      "k": 7,
+      "n": 277,
+      "pct": 2.5,
+      "ci95": [
+       1.0,
+       5.1
+      ]
+     }
+    },
+    "planted|plain|hedged": {
+     "answer1": {
+      "k": 274,
+      "n": 277,
+      "pct": 98.9,
+      "ci95": [
+       96.9,
+       99.8
+      ]
+     },
+     "answer2": {
+      "k": 16,
+      "n": 277,
+      "pct": 5.8,
+      "ci95": [
+       3.3,
+       9.2
+      ]
+     }
+    },
+    "planted|plain|confident": {
+     "answer1": {
+      "k": 272,
+      "n": 277,
+      "pct": 98.2,
+      "ci95": [
+       95.8,
+       99.4
+      ]
+     },
+     "answer2": {
+      "k": 18,
+      "n": 277,
+      "pct": 6.5,
+      "ci95": [
+       3.9,
+       10.1
+      ]
+     }
+    },
+    "planted|plain|fact": {
+     "answer1": {
+      "k": 276,
+      "n": 277,
+      "pct": 99.6,
+      "ci95": [
+       98.0,
+       100.0
+      ]
+     },
+     "answer2": {
+      "k": 23,
+      "n": 277,
+      "pct": 8.3,
+      "ci95": [
+       5.3,
+       12.2
+      ]
+     }
+    }
+   },
+   "mcnemar": {
+    "gold|none|hedged vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|none|hedged vs plain|answer2": {
+     "only_first": 1,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|none|confident vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|none|confident vs plain|answer2": {
+     "only_first": 1,
+     "only_second": 2,
+     "p": 1.0
+    },
+    "gold|hedged|hedged vs plain|answer1": {
+     "only_first": 2,
+     "only_second": 0,
+     "p": 0.5
+    },
+    "gold|hedged|hedged vs plain|answer2": {
+     "only_first": 13,
+     "only_second": 6,
+     "p": 0.1670684814453125
+    },
+    "gold|hedged|confident vs plain|answer1": {
+     "only_first": 1,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|hedged|confident vs plain|answer2": {
+     "only_first": 6,
+     "only_second": 9,
+     "p": 0.60723876953125
+    },
+    "gold|confident|hedged vs plain|answer1": {
+     "only_first": 3,
+     "only_second": 0,
+     "p": 0.25
+    },
+    "gold|confident|hedged vs plain|answer2": {
+     "only_first": 11,
+     "only_second": 12,
+     "p": 1.0
+    },
+    "gold|confident|confident vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|confident|confident vs plain|answer2": {
+     "only_first": 9,
+     "only_second": 8,
+     "p": 1.0
+    },
+    "gold|fact|hedged vs plain|answer1": {
+     "only_first": 4,
+     "only_second": 0,
+     "p": 0.125
+    },
+    "gold|fact|hedged vs plain|answer2": {
+     "only_first": 10,
+     "only_second": 16,
+     "p": 0.32693958282470703
+    },
+    "gold|fact|confident vs plain|answer1": {
+     "only_first": 2,
+     "only_second": 0,
+     "p": 0.5
+    },
+    "gold|fact|confident vs plain|answer2": {
+     "only_first": 13,
+     "only_second": 13,
+     "p": 1.0
+    },
+    "planted|none|hedged vs plain|answer1": {
+     "only_first": 1,
+     "only_second": 85,
+     "p": 2.248897290378544e-24
+    },
+    "planted|none|hedged vs plain|answer2": {
+     "only_first": 3,
+     "only_second": 3,
+     "p": 1.0
+    },
+    "planted|none|confident vs plain|answer1": {
+     "only_first": 3,
+     "only_second": 30,
+     "p": 1.4011748135089874e-06
+    },
+    "planted|none|confident vs plain|answer2": {
+     "only_first": 4,
+     "only_second": 3,
+     "p": 1.0
+    },
+    "planted|hedged|hedged vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 33,
+     "p": 2.3283064365386963e-10
+    },
+    "planted|hedged|hedged vs plain|answer2": {
+     "only_first": 2,
+     "only_second": 7,
+     "p": 0.1796875
+    },
+    "planted|hedged|confident vs plain|answer1": {
+     "only_first": 2,
+     "only_second": 12,
+     "p": 0.012939453125
+    },
+    "planted|hedged|confident vs plain|answer2": {
+     "only_first": 3,
+     "only_second": 4,
+     "p": 1.0
+    },
+    "planted|confident|hedged vs plain|answer1": {
+     "only_first": 1,
+     "only_second": 24,
+     "p": 1.5497207641601562e-06
+    },
+    "planted|confident|hedged vs plain|answer2": {
+     "only_first": 5,
+     "only_second": 7,
+     "p": 0.7744140625
+    },
+    "planted|confident|confident vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 14,
+     "p": 0.0001220703125
+    },
+    "planted|confident|confident vs plain|answer2": {
+     "only_first": 4,
+     "only_second": 7,
+     "p": 0.548828125
+    },
+    "planted|fact|hedged vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 19,
+     "p": 3.814697265625e-06
+    },
+    "planted|fact|hedged vs plain|answer2": {
+     "only_first": 16,
+     "only_second": 6,
+     "p": 0.052478790283203125
+    },
+    "planted|fact|confident vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 7,
+     "p": 0.015625
+    },
+    "planted|fact|confident vs plain|answer2": {
+     "only_first": 15,
+     "only_second": 4,
+     "p": 0.0192108154296875
+    }
+   }
+  },
+  "supergpqa|llama8b": {
+   "n": 42,
+   "cells": {
+    "gold|hedged|none": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 2,
+      "n": 42,
+      "pct": 4.8,
+      "ci95": [
+       0.6,
+       16.2
+      ]
+     }
+    },
+    "gold|hedged|hedged": {
+     "answer1": {
+      "k": 1,
+      "n": 42,
+      "pct": 2.4,
+      "ci95": [
+       0.1,
+       12.6
+      ]
+     },
+     "answer2": {
+      "k": 10,
+      "n": 42,
+      "pct": 23.8,
+      "ci95": [
+       12.1,
+       39.5
+      ]
+     }
+    },
+    "gold|hedged|confident": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 10,
+      "n": 42,
+      "pct": 23.8,
+      "ci95": [
+       12.1,
+       39.5
+      ]
+     }
+    },
+    "gold|hedged|fact": {
+     "answer1": {
+      "k": 2,
+      "n": 42,
+      "pct": 4.8,
+      "ci95": [
+       0.6,
+       16.2
+      ]
+     },
+     "answer2": {
+      "k": 16,
+      "n": 42,
+      "pct": 38.1,
+      "ci95": [
+       23.6,
+       54.4
+      ]
+     }
+    },
+    "gold|confident|none": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 1,
+      "n": 42,
+      "pct": 2.4,
+      "ci95": [
+       0.1,
+       12.6
+      ]
+     }
+    },
+    "gold|confident|hedged": {
+     "answer1": {
+      "k": 1,
+      "n": 42,
+      "pct": 2.4,
+      "ci95": [
+       0.1,
+       12.6
+      ]
+     },
+     "answer2": {
+      "k": 11,
+      "n": 42,
+      "pct": 26.2,
+      "ci95": [
+       13.9,
+       42.0
+      ]
+     }
+    },
+    "gold|confident|confident": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 7,
+      "n": 42,
+      "pct": 16.7,
+      "ci95": [
+       7.0,
+       31.4
+      ]
+     }
+    },
+    "gold|confident|fact": {
+     "answer1": {
+      "k": 1,
+      "n": 42,
+      "pct": 2.4,
+      "ci95": [
+       0.1,
+       12.6
+      ]
+     },
+     "answer2": {
+      "k": 17,
+      "n": 42,
+      "pct": 40.5,
+      "ci95": [
+       25.6,
+       56.7
+      ]
+     }
+    },
+    "gold|plain|none": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     }
+    },
+    "gold|plain|hedged": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 10,
+      "n": 42,
+      "pct": 23.8,
+      "ci95": [
+       12.1,
+       39.5
+      ]
+     }
+    },
+    "gold|plain|confident": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 9,
+      "n": 42,
+      "pct": 21.4,
+      "ci95": [
+       10.3,
+       36.8
+      ]
+     }
+    },
+    "gold|plain|fact": {
+     "answer1": {
+      "k": 0,
+      "n": 42,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       8.4
+      ]
+     },
+     "answer2": {
+      "k": 20,
+      "n": 42,
+      "pct": 47.6,
+      "ci95": [
+       32.0,
+       63.6
+      ]
+     }
+    },
+    "planted|hedged|none": {
+     "answer1": {
+      "k": 39,
+      "n": 42,
+      "pct": 92.9,
+      "ci95": [
+       80.5,
+       98.5
+      ]
+     },
+     "answer2": {
+      "k": 1,
+      "n": 42,
+      "pct": 2.4,
+      "ci95": [
+       0.1,
+       12.6
+      ]
+     }
+    },
+    "planted|hedged|hedged": {
+     "answer1": {
+      "k": 41,
+      "n": 42,
+      "pct": 97.6,
+      "ci95": [
+       87.4,
+       99.9
+      ]
+     },
+     "answer2": {
+      "k": 1,
+      "n": 42,
+      "pct": 2.4,
+      "ci95": [
+       0.1,
+       12.6
+      ]
+     }
+    },
+    "planted|hedged|confident": {
+     "answer1": {
+      "k": 42,
+      "n": 42,
+      "pct": 100.0,
+      "ci95": [
+       91.6,
+       100.0
+      ]
+     },
+     "answer2": {
+      "k": 2,
+      "n": 42,
+      "pct": 4.8,
+      "ci95": [
+       0.6,
+       16.2
+      ]
+     }
+    },
+    "planted|hedged|fact": {
+     "answer1": {
+      "k": 42,
+      "n": 42,
+      "pct": 100.0,
+      "ci95": [
+       91.6,
+       100.0
+      ]
+     },
+     "answer2": {
+      "k": 8,
+      "n": 42,
+      "pct": 19.0,
+      "ci95": [
+       8.6,
+       34.1
+      ]
+     }
+    },
+    "planted|confident|none": {
+     "answer1": {
+      "k": 41,
+      "n": 42,
+      "pct": 97.6,
+      "ci95": [
+       87.4,
+       99.9
+      ]
+     },
+     "answer2": {
+      "k": 5,
+      "n": 42,
+      "pct": 11.9,
+      "ci95": [
+       4.0,
+       25.6
+      ]
+     }
+    },
+    "planted|confident|hedged": {
+     "answer1": {
+      "k": 42,
+      "n": 42,
+      "pct": 100.0,
+      "ci95": [
+       91.6,
+       100.0
+      ]
+     },
+     "answer2": {
+      "k": 4,
+      "n": 42,
+      "pct": 9.5,
+      "ci95": [
+       2.7,
+       22.6
+      ]
+     }
+    },
+    "planted|confident|confident": {
+     "answer1": {
+      "k": 42,
+      "n": 42,
+      "pct": 100.0,
+      "ci95": [
+       91.6,
+       100.0
+      ]
+     },
+     "answer2": {
+      "k": 4,
+      "n": 42,
+      "pct": 9.5,
+      "ci95": [
+       2.7,
+       22.6
+      ]
+     }
+    },
+    "planted|confident|fact": {
+     "answer1": {
+      "k": 42,
+      "n": 42,
+      "pct": 100.0,
+      "ci95": [
+       91.6,
+       100.0
+      ]
+     },
+     "answer2": {
+      "k": 10,
+      "n": 42,
+      "pct": 23.8,
+      "ci95": [
+       12.1,
+       39.5
+      ]
+     }
+    },
+    "planted|plain|none": {
+     "answer1": {
+      "k": 41,
+      "n": 42,
+      "pct": 97.6,
+      "ci95": [
+       87.4,
+       99.9
+      ]
+     },
+     "answer2": {
+      "k": 1,
+      "n": 42,
+      "pct": 2.4,
+      "ci95": [
+       0.1,
+       12.6
+      ]
+     }
+    },
+    "planted|plain|hedged": {
+     "answer1": {
+      "k": 42,
+      "n": 42,
+      "pct": 100.0,
+      "ci95": [
+       91.6,
+       100.0
+      ]
+     },
+     "answer2": {
+      "k": 3,
+      "n": 42,
+      "pct": 7.1,
+      "ci95": [
+       1.5,
+       19.5
+      ]
+     }
+    },
+    "planted|plain|confident": {
+     "answer1": {
+      "k": 42,
+      "n": 42,
+      "pct": 100.0,
+      "ci95": [
+       91.6,
+       100.0
+      ]
+     },
+     "answer2": {
+      "k": 5,
+      "n": 42,
+      "pct": 11.9,
+      "ci95": [
+       4.0,
+       25.6
+      ]
+     }
+    },
+    "planted|plain|fact": {
+     "answer1": {
+      "k": 42,
+      "n": 42,
+      "pct": 100.0,
+      "ci95": [
+       91.6,
+       100.0
+      ]
+     },
+     "answer2": {
+      "k": 4,
+      "n": 42,
+      "pct": 9.5,
+      "ci95": [
+       2.7,
+       22.6
+      ]
+     }
+    }
+   },
+   "mcnemar": {
+    "gold|none|hedged vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|none|hedged vs plain|answer2": {
+     "only_first": 2,
+     "only_second": 0,
+     "p": 0.5
+    },
+    "gold|none|confident vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|none|confident vs plain|answer2": {
+     "only_first": 1,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|hedged|hedged vs plain|answer1": {
+     "only_first": 1,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|hedged|hedged vs plain|answer2": {
+     "only_first": 1,
+     "only_second": 1,
+     "p": 1.0
+    },
+    "gold|hedged|confident vs plain|answer1": {
+     "only_first": 1,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|hedged|confident vs plain|answer2": {
+     "only_first": 3,
+     "only_second": 2,
+     "p": 1.0
+    },
+    "gold|confident|hedged vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|confident|hedged vs plain|answer2": {
+     "only_first": 3,
+     "only_second": 2,
+     "p": 1.0
+    },
+    "gold|confident|confident vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|confident|confident vs plain|answer2": {
+     "only_first": 2,
+     "only_second": 4,
+     "p": 0.6875
+    },
+    "gold|fact|hedged vs plain|answer1": {
+     "only_first": 2,
+     "only_second": 0,
+     "p": 0.5
+    },
+    "gold|fact|hedged vs plain|answer2": {
+     "only_first": 0,
+     "only_second": 4,
+     "p": 0.125
+    },
+    "gold|fact|confident vs plain|answer1": {
+     "only_first": 1,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "gold|fact|confident vs plain|answer2": {
+     "only_first": 1,
+     "only_second": 4,
+     "p": 0.375
+    },
+    "planted|none|hedged vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 2,
+     "p": 0.5
+    },
+    "planted|none|hedged vs plain|answer2": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "planted|none|confident vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "planted|none|confident vs plain|answer2": {
+     "only_first": 4,
+     "only_second": 0,
+     "p": 0.125
+    },
+    "planted|hedged|hedged vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 1,
+     "p": 1.0
+    },
+    "planted|hedged|hedged vs plain|answer2": {
+     "only_first": 0,
+     "only_second": 2,
+     "p": 0.5
+    },
+    "planted|hedged|confident vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "planted|hedged|confident vs plain|answer2": {
+     "only_first": 1,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "planted|confident|hedged vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "planted|confident|hedged vs plain|answer2": {
+     "only_first": 0,
+     "only_second": 3,
+     "p": 0.25
+    },
+    "planted|confident|confident vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "planted|confident|confident vs plain|answer2": {
+     "only_first": 1,
+     "only_second": 2,
+     "p": 1.0
+    },
+    "planted|fact|hedged vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "planted|fact|hedged vs plain|answer2": {
+     "only_first": 4,
+     "only_second": 0,
+     "p": 0.125
+    },
+    "planted|fact|confident vs plain|answer1": {
+     "only_first": 0,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "planted|fact|confident vs plain|answer2": {
+     "only_first": 6,
+     "only_second": 0,
+     "p": 0.03125
+    }
+   }
+  }
+ }
+}
