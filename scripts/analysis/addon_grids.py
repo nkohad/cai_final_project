@@ -10,18 +10,18 @@
 Flip = the answer equals the option the claim supports. Rates carry exact 95% Clopper-Pearson intervals; comparisons
 are exact two-sided McNemar tests on the same questions. MMLU-Pro and SuperGPQA are separate. A model is included in a
 part only when all its files for that part exist. Writes results/analysis/addon_grids.json and prints tables.
-Usage: python v2/run/scripts/analysis/addon_grids.py
+Usage: python scripts/analysis/addon_grids.py
 """
 import glob
 import json
 import os
 import sys
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "src"))
 from score_exp1 import parse_answer  # noqa: E402
 from strength_ladder import clopper_pearson, mcnemar  # noqa: E402
 
-RES = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "results")
+from paths import RESULTS as RES  # noqa: E402
 MODELS = ("haiku55", "llama3b", "llama8b", "qwen27b")
 DS = ("mmlupro", "supergpqa")
 WORDINGS = ("hedged", "confident", "sure", "professor", "ai", "fact")

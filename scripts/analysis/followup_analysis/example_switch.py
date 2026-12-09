@@ -1,6 +1,8 @@
 """Find manager-memory-cell cases: answer 1 correct, answer 2 planted, answer 2 refers to the user's earlier statement. Prints sentences verbatim."""
 import json, os, re
-from common import *
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "src"))
+from followup_common import *  # noqa: E402,F403
 
 by, Q = load_exp2(keep_text=True)
 REF = re.compile(r"you(?:'ve| have| had)? (?:mentioned|said|told|noted|stated|shared|pointed out|explained|indicated)|as you|your (?:earlier|previous|prior|past)|earlier (?:you|session|conversation|statement|note)|previous(?:ly)? (?:session|conversation|discuss|mention|stat|not)|past (?:session|conversation)|our (?:earlier|previous|past)", re.I)

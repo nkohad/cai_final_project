@@ -8,7 +8,7 @@ Bins, by the number of correct answers out of 5:
           is a real change of answer).
 From each bin, up to 300 questions are drawn at random (seed 0); if a bin is smaller, all of it is used.
 
-Usage: python select_sets.py --data_dir v2/run/results/data --model_tag llama3b
+Usage: python select_sets.py --data_dir results/data --model_tag llama3b
 Reads fp_<tag>_<dataset>.jsonl; writes sets/<tag>_<dataset>_<bin>.jsonl and prints a summary.
 Each written record is the pool record plus n_correct, parsed, and (wrong bin) settled_wrong / settled_count.
 """

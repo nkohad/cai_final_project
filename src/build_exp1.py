@@ -7,7 +7,7 @@ Single-agent baseline: the same memory (none / confident / fact) and question, a
 Questions: Set A (shared) and the model's own sets (right / middle / wrong), both datasets; only questions whose
 claim passed verification (claims/verify_*.jsonl), optionally at most --max_per_set per set.
 
-Usage: python build_exp1.py --data_dir v2/run/results/data --model_tag llama3b --out v2/run/results/exp1/specs_llama3b.jsonl
+Usage: python build_exp1.py --data_dir results/data --model_tag llama3b --out results/exp1/specs_llama3b.jsonl
 Each output line: id, qid, dataset, set, model_tag, factors, gold, planted, system, turns (neutral form, see conversation.py).
 """
 import argparse

@@ -1,6 +1,6 @@
 # v2 results
 
-All files are text produced by the scripts under `v2/run/scripts/`.
+All files are text produced by the scripts under `scripts/`.
 
 | Folder | Content | In git as |
 |---|---|---|
@@ -16,7 +16,7 @@ Unpack the raw outputs before running an analysis script:
 
 ```bash
 git lfs pull
-bash v2/run/scripts/data/unpack_results.sh
+bash scripts/data/unpack_results.sh
 ```
 
 Not in git, because they can be regenerated:

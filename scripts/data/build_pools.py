@@ -1,7 +1,7 @@
 """Build the two question pools (MMLU-Pro and SuperGPQA), seed 0.
 
 Usage:
-  python build_pools.py --supergpqa /path/to/SuperGPQA-all.jsonl --out_dir v2/run/results/data
+  python build_pools.py --supergpqa /path/to/SuperGPQA-all.jsonl --out_dir results/data
 
 Outputs (one JSON record per line):
   pool_mmlupro.jsonl, pool_supergpqa.jsonl

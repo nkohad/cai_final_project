@@ -16,10 +16,11 @@ from pptx.enum.dml import MSO_LINE
 from pptx.oxml.ns import qn
 from lxml import etree
 
-RUN = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-FIG = os.path.join(RUN, "results", "figures") + os.sep
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "src"))
+from paths import ROOT  # noqa: E402
+FIG = os.path.join(ROOT, "results", "figures") + os.sep
 HERE = os.path.dirname(os.path.abspath(__file__)) + os.sep
-OUT = os.path.join(RUN, "results", "poster") + os.sep
+OUT = os.path.join(ROOT, "results", "poster") + os.sep
 os.makedirs(OUT + "charts", exist_ok=True)
 INK, DTEAL = RGBColor(0x1A, 0x1A, 0x1A), RGBColor(0x0D, 0x56, 0x67)
 BLUE = RGBColor(0x36, 0x57, 0x94)

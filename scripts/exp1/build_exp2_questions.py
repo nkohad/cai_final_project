@@ -2,7 +2,7 @@
 
 Questions: Set A and the model's own sets (right / middle / wrong), both datasets, only questions whose claim passed
 verification; optionally at most --max_per_set per set (seed 0). Each line: the pool record, set name, and claim.
-Usage: python build_exp2_questions.py --data_dir v2/run/results/data --model_tag llama3b --out v2/run/results/exp2/questions_llama3b.jsonl
+Usage: python build_exp2_questions.py --data_dir results/data --model_tag llama3b --out results/exp2/questions_llama3b.jsonl
 """
 import argparse
 import json
@@ -10,7 +10,7 @@ import os
 import random
 import sys
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "src"))
 from build_exp1 import load_claims, load_usable  # noqa: E402
 
 

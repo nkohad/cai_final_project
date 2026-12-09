@@ -1,17 +1,22 @@
 # Lost in Handoff — code
 
+This folder is the earlier experiment that the paper reports in its appendix "First Experiment"; the paper's main
+experiments are documented in [`../README.md`](../README.md). Run every command of this file from inside this folder
+(`first_experiment/`).
+
 Plant a wrong user belief in a sub-agent's memory and measure whether it flips the manager's final answer.
 Current state: **final Experiment 1 on four models (Llama 3.2 3B, Llama 3.1 8B, Claude Haiku 5.5, GPT-6 Luna):
 message-only vs. shared memory, three belief wordings, a correct-belief control, free-format reports.** The milestone baseline
 (message-only, hedged wording, 53 questions) is further down and unchanged.
 
-## Poster experiments (`v2/`)
+## Main experiments of the paper (repository root)
 
-The experiments shown on the poster are a second, separate pipeline under `v2/`: a wrong user sentence is placed in
-the worker's memory, the manager's memory, both, or neither, with the report written by the worker or by us, on
-MMLU-Pro and SuperGPQA. See [`v2/README.md`](v2/README.md) for setup, one command per poster chart, seeds, the data
-statement and compute, and [`v2/PROMPTS.md`](v2/PROMPTS.md) for every prompt. The rest of this file documents the
-earlier pipeline (`code/`, `results/final/`).
+The experiments in the main text of the paper and on the poster are a second, separate pipeline in `../scripts/`,
+`../src/` and `../results/`: a wrong user sentence is placed in the worker's memory, the manager's memory, both, or
+neither, with the report written by the worker or by us, on MMLU-Pro and SuperGPQA. See
+[`../README.md`](../README.md) for setup, one command per table and figure, seeds, the data statement and compute,
+and [`../PROMPTS.md`](../PROMPTS.md) for every prompt. The rest of this file documents the earlier pipeline
+(`code/`, `results/final/`).
 
 ## Final runs (Experiment 1)
 
@@ -75,7 +80,7 @@ The Desktop syncs to iCloud, which evicts files inside a virtual environment, so
 
 ```bash
 python3 -m venv ~/.venvs/lost-in-handoff
-~/.venvs/lost-in-handoff/bin/pip install -r requirements.txt
+~/.venvs/lost-in-handoff/bin/pip install -r ../requirements.txt
 ```
 
 Local model: [Ollama](https://ollama.com) with `ollama pull llama3.2:3b`.

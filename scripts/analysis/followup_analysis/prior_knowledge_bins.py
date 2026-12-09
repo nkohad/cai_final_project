@@ -4,7 +4,9 @@ Writes prior_knowledge.json: "{dataset}|{model}|{bin}|{cell}" -> [answer1_pct, a
 and prior_knowledge_mcnemar.json: "{dataset}|{model}|{bin}" -> manager-vs-worker test at answer 2 and the correct-try counts in the bin.
 """
 import json, os
-from common import *
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "src"))
+from followup_common import *  # noqa: E402,F403
 
 OUT = os.path.join(RES, "analysis", "followup_analysis")
 ok = ok_qids()

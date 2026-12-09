@@ -8,10 +8,12 @@ import csv
 import glob
 import json
 import os
+import sys
 import random
 
 LETTERS = "ABCDEFGHIJ"
-RES = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "results")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "src"))
+from paths import RESULTS as RES  # noqa: E402
 
 
 def main():

@@ -1,6 +1,6 @@
 """Split each pool into 4 shards of 500 questions for the knowledge screen (one screening agent per shard).
 
-Usage: python make_shards.py --data_dir v2/run/results/data
+Usage: python make_shards.py --data_dir results/data
 Writes <data_dir>/screen/shards/<dataset>_<k>.txt. Each question starts with a line "### qid: <qid>".
 Answers are not shown to the screeners.
 """

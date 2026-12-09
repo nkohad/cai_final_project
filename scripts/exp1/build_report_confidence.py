@@ -12,7 +12,7 @@ import json
 import os
 import sys
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "src"))
 from conversation import REPORT_ANSWER, REPORT_CONFIDENCE  # noqa: E402
 
 PLAIN_HEAD = REPORT_ANSWER.split("(")[0]  # "The answer is "

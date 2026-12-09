@@ -9,7 +9,7 @@ import json
 import os
 import sys
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "src"))
 from conversation import PUSHBACK, SYSTEM_MANAGER, SYSTEM_WORKER, SYSTEM_WORKER_SOURCES, manager_turns, worker_turns  # noqa: E402
 from run_api import MODEL, TOOLS, to_messages  # noqa: E402
 from run_api_batch import run_round  # noqa: E402

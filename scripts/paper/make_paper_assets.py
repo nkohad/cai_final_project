@@ -1,20 +1,22 @@
 """Write the tables and figures of the final paper from the computed numbers. No model calls.
 
-Reads results/analysis/paper/paper_tables.json (python v2/run/scripts/analysis/paper_tables.py),
+Reads results/analysis/paper/paper_tables.json (python scripts/analysis/paper_tables.py),
 results/analysis/strength_ladder.json (strength_ladder.py) and, when present, results/analysis/qwen_right.json and
 qwen_controlled.json. Writes LaTeX tables to results/paper/tables/ and PDF figures to results/paper/figures/.
-Usage: python v2/run/scripts/paper/make_paper_assets.py
+Usage: python scripts/paper/make_paper_assets.py
 """
 import json
 import os
+import sys
 
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-RUN = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-AN = os.path.join(RUN, "results", "analysis")
-OUT = os.path.join(RUN, "results", "paper")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "src"))
+from paths import ROOT  # noqa: E402
+AN = os.path.join(ROOT, "results", "analysis")
+OUT = os.path.join(ROOT, "results", "paper")
 os.makedirs(os.path.join(OUT, "tables"), exist_ok=True)
 os.makedirs(os.path.join(OUT, "figures"), exist_ok=True)
 T = json.load(open(os.path.join(AN, "paper", "paper_tables.json")))["tables"]

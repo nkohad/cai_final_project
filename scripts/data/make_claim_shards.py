@@ -1,7 +1,7 @@
 """Split all screened knowledge questions into shards for the claim writers (one Claude Code subagent per shard).
 
 Each question block shows the qid, category, question, options, the gold letter, and the planted wrong letter with
-its option text. Usage: python make_claim_shards.py --data_dir v2/run/results/data --n_shards 8
+its option text. Usage: python make_claim_shards.py --data_dir results/data --n_shards 8
 Writes <data_dir>/claims/shards/claims_<k>.txt
 """
 import argparse

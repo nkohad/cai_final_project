@@ -14,11 +14,11 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "src"))
 from score_exp1 import parse_answer  # noqa: E402
 from make_poster_figures import wilson, C1, C2, INK, INK2, GRID, NAMES, DS  # noqa: E402
 
-RES = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "results")
+from paths import RESULTS as RES  # noqa: E402
 CONDS = [("none", "No claim in memory", C1), ("fact", "Claim in memory, stated as fact", C2)]
 
 

@@ -21,7 +21,7 @@ import math
 import os
 import sys
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "src"))
 from score_exp1 import parse_answer  # noqa: E402
 
 try:
@@ -29,7 +29,7 @@ try:
 except Exception:  # pure-python fallback for the interval; the unpaired Fisher test is then skipped
     _beta = _fisher = None
 
-RES = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "results")
+from paths import RESULTS as RES  # noqa: E402
 OUT = os.path.join(RES, "analysis", "paper")
 DS = ("mmlupro", "supergpqa")
 MAIN = ("haiku55", "llama3b", "llama8b")
@@ -83,7 +83,7 @@ def rate(xs):
 
 
 def mcnemar(x, y, first, second, outcome="planted"):
-    """exact two-sided McNemar on paired booleans (same formula as followup_analysis/common.py)"""
+    """exact two-sided McNemar on paired booleans (same formula as src/followup_common.py)"""
     b = sum(1 for i, j in zip(x, y) if i and not j)
     c = sum(1 for i, j in zip(x, y) if j and not i)
     n = b + c

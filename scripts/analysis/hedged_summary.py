@@ -6,10 +6,10 @@ import json
 import os
 import sys
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "src"))
 from score_exp1 import parse_answer  # noqa: E402
 
-RES = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "results")
+from paths import RESULTS as RES  # noqa: E402
 MODELS = ("haiku55", "llama3b", "llama8b")
 MEMS = ("none", "hedged", "confident", "fact")
 CONDS = {"single": lambda m: ("single", m), "correct report": lambda m: (m, "gold", "none"),

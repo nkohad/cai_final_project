@@ -5,7 +5,9 @@ Part B: the shared 150 Set A questions per dataset, split by one separate no-mem
         memory none, answer 1). Qwen: split by answer 1 of its own no-claim cell.
 """
 import json, os
-from common import *
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "src"))
+from followup_common import *  # noqa: E402,F403
 
 by, Q = load_exp2()
 print("Set A shared questions:", {ds: len(Q[ds]) for ds in DS})

@@ -7,7 +7,7 @@ Inputs (under <data_dir>):
 Outputs:
   knowledge_<dataset>.jsonl                 pool records kept as knowledge questions (pool order)
 
-Usage: python apply_screen.py --data_dir v2/run/results/data
+Usage: python apply_screen.py --data_dir results/data
 """
 import argparse
 import glob

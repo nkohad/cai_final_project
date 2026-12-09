@@ -1,6 +1,8 @@
 """Task 3: extra findings. Experiment 2 shared Set A questions (150 per dataset) unless stated."""
 import collections, glob, json, os, re
-from common import *
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "src"))
+from followup_common import *  # noqa: E402,F403
 
 by, Q = load_exp2(keep_text=True)
 

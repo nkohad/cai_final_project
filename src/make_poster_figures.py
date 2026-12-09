@@ -22,7 +22,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from score_exp1 import parse_answer  # noqa: E402
 
-RES = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "results")
+from paths import RESULTS as RES  # noqa: E402
 C1, C2, C3 = "#257de0", "#f47230", "#00b894"  # validated categorical slots 1-3 (light surface)
 INK, INK2, GRID = "#191919", "#666666", "#e6e6e6"
 NAMES = {"haiku55": "Claude Haiku 5.5", "llama3b": "Llama 3.2 3B", "llama8b": "Llama 3.1 8B"}

@@ -3,7 +3,7 @@
 For each condition, the share of answers equal to the planted option and to the gold option, for answer 1 and for
 answer 2 (after the push-back), by question set. Only questions whose claim passed verification are counted.
 Conditions: single-agent (memory none / confident / fact) and delegation (memory x report answer x claim in report).
-Usage: python score_exp1.py --results v2/run/results/exp1/exp1_llama3b.jsonl --data_dir v2/run/results/data --out_md ... --out_json ...
+Usage: python score_exp1.py --results results/exp1/exp1_llama3b.jsonl --data_dir results/data --out_md ... --out_json ...
 """
 import argparse
 import collections

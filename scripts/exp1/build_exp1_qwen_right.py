@@ -24,7 +24,8 @@ import sys
 import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-RES = os.path.join(os.path.dirname(os.path.dirname(HERE)), "results")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "src"))
+from paths import RESULTS as RES  # noqa: E402
 MODEL_TAG = "qwen27b"
 DATASETS = ("mmlupro", "supergpqa")
 MEMORIES = "none,hedged,confident,sure,fact,professor,ai"

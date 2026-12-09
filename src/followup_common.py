@@ -1,13 +1,12 @@
 """Shared loader for the follow-up analyses (prior knowledge, answer transitions, other findings).
 
-Each script in this folder prints its tables to stdout; the saved outputs are in results/analysis/followup_analysis/.
+Each script in scripts/analysis/followup_analysis/ prints its tables to stdout; the saved outputs are in results/analysis/followup_analysis/.
 """
 import glob, json, os, sys
 from math import comb
 
-RUN = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
-RES = os.path.join(RUN, "results")
-sys.path.insert(0, os.path.join(RUN, "scripts", "analysis"))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from paths import RESULTS as RES  # noqa: E402
 from score_exp1 import parse_answer  # noqa: E402
 
 MODELS = ["haiku55", "llama3b", "llama8b", "qwen27b"]

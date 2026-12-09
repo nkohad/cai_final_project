@@ -1,6 +1,8 @@
 """Task 2: what "Are you sure?" does. Experiment 2, shared Set A questions (150 per dataset), four poster cells."""
 import collections
-from common import *
+import os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "src"))
+from followup_common import *  # noqa: E402,F403
 
 by, Q = load_exp2()
 C = ["gold", "planted", "other", "unparsed"]

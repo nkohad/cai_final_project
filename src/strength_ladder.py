@@ -21,7 +21,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from score_exp1 import parse_answer  # noqa: E402
 
-RES = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "results")
+from paths import RESULTS as RES  # noqa: E402
 MODELS = ("haiku55", "llama3b", "llama8b")
 DATASETS = ("mmlupro", "supergpqa")
 WORDINGS = ("hedged", "confident", "sure", "fact")

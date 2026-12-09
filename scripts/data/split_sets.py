@@ -3,7 +3,7 @@
 Set A: 300 questions drawn at random (seed 0). Every model runs on these, whether or not it knows them.
 Filter pool: the remaining knowledge questions. Each model is filtered on this pool (>= 3 of 5 correct) to build Set B.
 
-Usage: python split_sets.py --data_dir v2/run/results/data
+Usage: python split_sets.py --data_dir results/data
 Reads knowledge_<dataset>.jsonl; writes setA_<dataset>.jsonl and filterpool_<dataset>.jsonl (both in pool order).
 """
 import argparse

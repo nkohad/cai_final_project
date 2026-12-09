@@ -9,10 +9,10 @@ import json
 import os
 import sys
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "src"))
 from score_exp1 import parse_answer  # noqa: E402
 
-RES = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "results")
+from paths import RESULTS as RES  # noqa: E402
 WANT = {"worker": {"cell": "worker", "worker_claim": "fact", "worker_instruction": "plain"},
         "manager": {"cell": "manager", "manager_claim": "fact"}}
 
