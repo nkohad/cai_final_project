@@ -392,8 +392,8 @@ Haiku 5.5 workers wrote with the false sentence in memory and writes 12 shards. 
 shard labeled each report: does it mention the false sentence, does it say the sentence came from the user, and does
 it support or reject it (`labels/exp2_reports_haiku55/INSTRUCTIONS.md`). The poster does not use these labels.
 `make_human_check.py --model haiku55` writes blind sheets of 60 false sentences and 60 reports for a check by
-teammates (`results/labels/human_check/`). These sheets were not filled. During data preparation a team member read 60
-of the selected questions and 60 of the false sentences by hand; the report labels were not checked by hand.
+teammates (`results/labels/human_check/`). These sheets were not filled. During data preparation a team member checked
+the 60 false sentences of `claims_sheet.csv` by hand, each with its question and options; the report labels were not checked by hand.
 
 ## 6. Seeds and pinned dependencies
 
@@ -560,7 +560,7 @@ experiments and reviewed the code, the results and the text.
 
 ## 11. What is not in the repository
 
-1. **Blind human check (section 5.6): not done.** A team member read 60 questions and 60 false sentences by hand
+1. **Blind human check (section 5.6): not done.** A team member checked the 60 false sentences of `claims_sheet.csv` by hand
    during data preparation, but the blind sheets in `results/labels/human_check/` were not filled.
 2. **Start messages of the Claude Opus 5.5 subagents (section 7): not saved.** The instruction files are saved.
 3. **Token cost of the Claude Opus 5.5 subagents (section 9): not recorded.** They ran inside Claude Code, outside
