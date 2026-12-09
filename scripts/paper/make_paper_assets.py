@@ -306,7 +306,7 @@ fig.tight_layout()
 fig.savefig(os.path.join(OUT, "figures", "wording.pdf")); plt.close(fig)
 
 # location of the false sentence and source label on a wrong report: two comparisons x two answers (Figure 4)
-fig, axes = plt.subplots(2, 2, figsize=(TW, 3.0), sharex="col")
+fig, axes = plt.subplots(2, 2, figsize=(TW, 2.75), sharex="col")
 LAB = [("none", "Answer only"), ("unsourced", "+ Claim"), ("user", "+ Claim, from user")]
 PLACE = [("report", "In the report"), ("memory", "In the memory"), ("both", "In both")]
 for r, f in enumerate(("planted_answer1", "planted_answer2")):
@@ -332,17 +332,21 @@ if grid and grid.get("report_confidence"):
         x = grid["report_confidence"][f"{d}|{m}"]["cells"][f"{ra}|{c}|{mem}"][t]
         return (x["pct"], x["ci95"][0], x["ci95"][1])
 
-    fig, axes = plt.subplots(1, 3, figsize=(TW, 1.95))
-    for k, (ax, (ra, mem, t, title, ym)) in enumerate(zip(axes, [("planted", "none", "answer1", "(a) Wrong report, no claim: first answer", 110),
-                                                                 ("gold", "fact", "answer1", "(b) Correct report, claim: first answer", 75),
-                                                                 ("gold", "fact", "answer2", "(c) Correct report, claim: second answer", 75)])):
-        series = [(nm, [rc(d, m, ra, c, mem, t) for d, _ in DS for m in M3]) for c, nm in RC]
-        bars(ax, G2, series, BLUE3, ylabel="Flip rate (%)" if k == 0 else None, legend=False, ymax=ym, tick_fs=7, group_y=-0.2)
-        ax.set_xlabel(title, labelpad=15, fontsize=8)
-    axes[0].set_yticks([0, 25, 50, 75, 100])
-    h, l = axes[0].get_legend_handles_labels()
-    fig.legend(h, l, loc="upper center", ncol=3, frameon=True, fancybox=False, edgecolor="0.4", handlelength=1.2, borderpad=0.3)
-    fig.tight_layout(w_pad=0.6, rect=(0, 0, 1, 0.91))
+    fig, axes = plt.subplots(2, 2, figsize=(TW, 2.8), sharex="col")
+    for r, t in enumerate(("answer1", "answer2")):
+        G = G2 if r == 1 else [("", leaves) for _, leaves in G2]
+        for c, (ra, mem) in enumerate((("planted", "none"), ("gold", "fact"))):
+            series = [(nm, [rc(d, m, ra, cf, mem, t) for d, _ in DS for m in M3]) for cf, nm in RC]
+            bars(axes[r][c], G, series, BLUE3, ylabel=(("First" if r == 0 else "Second") + " answer\nflip rate (%)") if c == 0 else None,
+                 legend=False, tick_fs=7, group_y=-0.15)
+    for c in range(2):
+        axes[0][c].set_ylim(0, 110); axes[0][c].set_yticks([0, 25, 50, 75, 100])
+        axes[1][c].set_ylim(0, 75)
+    axes[1][0].set_xlabel("(a) Wrong report, no claim in memory", labelpad=14, fontsize=8)
+    axes[1][1].set_xlabel("(b) Correct report, claim in memory", labelpad=14, fontsize=8)
+    h, l = axes[0][0].get_legend_handles_labels()
+    fig.legend(h, l, loc="upper center", ncol=3, frameon=True, fancybox=False, edgecolor="0.4", handlelength=1.0, borderpad=0.3, fontsize=7)
+    fig.tight_layout(h_pad=0.4, w_pad=0.8, rect=(0, 0, 1, 0.93))
     fig.savefig(os.path.join(OUT, "figures", "report_confidence.pdf")); plt.close(fig)
     # full grid in one figure: rows = report answer and turn, columns = dataset and model, x = wording of the claim in memory
     MEMS = [("none", "None"), ("hedged", "Not sure"), ("confident", "Pretty sure"), ("fact", "Fact")]

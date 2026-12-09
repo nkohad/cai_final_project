@@ -49,7 +49,7 @@ Every number is recomputed from the stored raw outputs; no model runs. Each comm
 | Figure 2: generated report, questions each model always answers correctly | `results/paper/figures/generated_right.pdf` | `paper_tables.py`; `qwen_right.py` for the Qwen bars |
 | Figure 3: wording of the claim | `results/paper/figures/wording.pdf` | `addon_grids.py` |
 | Figure 4: location of the false sentence and source label (first and second answers) | `results/paper/figures/controlled.pdf` | `paper_tables.py` |
-| Figure 5: confidence of the report | `results/paper/figures/report_confidence.pdf` | `addon_grids.py` |
+| Figure 5: confidence of the report (first and second answers) | `results/paper/figures/report_confidence.pdf` | `addon_grids.py` |
 | Figure 6: generated report, shared Set A questions, four models | `results/paper/figures/generated_setA.pdf` | `paper_tables.py` |
 | Figure 7: confidence of the report, full grid | `results/paper/figures/report_confidence_grid.pdf` | `addon_grids.py` |
 | Figure 8: controlled report for Qwen3.8 27B | `results/paper/figures/qwen_controlled.pdf` | `qwen_controlled.py` |
