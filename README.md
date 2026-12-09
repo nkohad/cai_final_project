@@ -111,14 +111,15 @@ after the setup.
 
 ### 4.1 Tables and figures of the paper
 
-Five commands write every table and figure of the main experiments. The first four compute numbers from the raw
-outputs (each takes under one minute); the fifth draws the tables and figures from those numbers.
+Six commands write every table and figure of the main experiments. The first five compute numbers from the raw
+outputs (each takes under one minute); the sixth draws the tables and figures from those numbers.
 
 ```bash
 .venv/bin/python scripts/analysis/paper_tables.py       # -> results/analysis/paper/paper_tables.json and .md
 .venv/bin/python scripts/analysis/strength_ladder.py    # -> results/analysis/strength_ladder.json
 .venv/bin/python scripts/analysis/addon_grids.py        # -> results/analysis/addon_grids.json
 .venv/bin/python scripts/analysis/qwen_right.py         # -> results/analysis/qwen_right.json
+.venv/bin/python scripts/analysis/qwen_controlled.py    # -> results/analysis/qwen_controlled.json
 .venv/bin/python scripts/paper/make_paper_assets.py     # -> results/paper/tables/*.tex and results/paper/figures/*.pdf
 ```
 
@@ -138,15 +139,19 @@ Details:
 
 - `make_paper_assets.py` also writes `generated_right.tex`, `generated_setA.tex`, `generated_right_ci.tex`,
   `report_confidence.tex` and `wordings.tex` into `results/paper/tables/`.
+- `make_paper_assets.py` also writes the figure `results/paper/figures/qwen_controlled.pdf` (controlled report for
+  Qwen3.8 27B) from `qwen_controlled.json`, which `qwen_controlled.py` writes from `results/exp1/exp1_qwen27b.jsonl`.
 - `strength_ladder.py` writes the four-wording comparison with its tests and checks it against the poster numbers.
-  `make_paper_assets.py` loads `strength_ladder.json` and `qwen_controlled.json` but draws nothing from them.
+  `make_paper_assets.py` loads `strength_ladder.json` but draws nothing from it.
 - `addon_grids.py` imports its interval and test functions from `src/strength_ladder.py` and reads the raw outputs
   of the Dec 8 add-on runs (section 5.4).
-- `.venv/bin/python scripts/analysis/qwen_controlled.py` computes the controlled-report numbers of Qwen3.8 27B
-  from `results/exp1/exp1_qwen27b.jsonl` and writes `results/analysis/qwen_controlled.json` (section 5.4).
-- Checked on Dec 8, 2026 in this layout: the four analysis scripts wrote numbers files identical to the committed
-  ones, `make_paper_assets.py` wrote `.tex` files identical to the committed ones, and each of its PDF figures
-  differs from the committed one only in the creation date stored in the file.
+- Checked on Dec 8, 2026 in this layout: `paper_tables.py`, `strength_ladder.py`, `qwen_right.py` and
+  `qwen_controlled.py` wrote numbers files identical to the committed ones, and each PDF figure of
+  `make_paper_assets.py` differs from the committed one only in the creation date stored in the file.
+- One difference: `addon_grids.py` reads `exp1_qwen27b.jsonl` when that file is present. A run today adds entries
+  for Qwen3.8 27B to `addon_grids.json`, and `make_paper_assets.py` then adds two Qwen rows to
+  `results/paper/tables/wordings.tex`. No other number changes. The two files in git are from before the Qwen
+  output was added and do not hold these entries.
 
 ### 4.2 Charts of the poster
 
@@ -384,7 +389,8 @@ llama-server -m <gguf> --host 127.0.0.1 --port 8090 --jinja -ngl 99 -np 12 -c 98
 
 `<gguf>` is the file `Qwen3.8-27B-Q8_0.gguf` from the Hugging Face repository `ggml-org/Qwen3.8-27B-GGUF`
 (snapshot `efbb3b1f70a21d97fd4495240648405f7228554f`). The controlled-report run of Qwen on Dec 8 used
-`scripts/exp1/serve_qwen_addon.sh` with 46 slots of 3,584 tokens each.
+`scripts/exp1/serve_qwen_addon.sh` with 46 slots of 3,584 tokens each (the log
+`results/exp1/logs/qwen_addon_chain_mercury.log` shows `np=46 ctx=163760`).
 
 ### 5.6 Labels of the worker reports
 
@@ -544,7 +550,7 @@ wrote to their logs: 18,421 seconds for the runs behind the poster and 1,124 sec
 |---|---|
 | Generated report, Dec 3: 1,200 manager conversations on Set A, both follow-ups (12 parallel slots of 8,192 tokens) | 2 h 52 min |
 | 5-try accuracy check on the 300 Set A questions, Dec 8: 847 generations, because a question is not asked again after its first wrong try | 2,309 s |
-| Controlled report, Dec 8 (`scripts/exp1/serve_qwen_addon.sh`, 46 slots of 3,584 tokens) | run time not recorded in this file |
+| Controlled report, Dec 8: 1,428 conversations (`scripts/exp1/serve_qwen_addon.sh`, 46 slots of 3,584 tokens) | 52 min from start to end, 7:09 PM to 8:01 PM, with one server restart 3 minutes after the start (`results/exp1/logs/qwen_addon_chain_mercury.log`); the second attempt ran 2,827 s for the last 1,423 conversations (`results/exp1/exp1_qwen27b.log`) |
 
 Limits of these records:
 
