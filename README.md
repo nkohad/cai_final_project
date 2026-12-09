@@ -10,7 +10,6 @@ requirements.txt     pinned Python packages (section 6)
 scripts/             files that a person runs from the command line: data/ exp1/ labels/ analysis/ paper/ poster/ docs/
 src/                 modules that the scripts import; not run directly
 results/             raw model outputs, analysis numbers, paper tables and figures, poster (see results/README.md)
-first_experiment/    the earlier experiment that the paper reports in its appendix "First Experiment" (section 11)
 ```
 
 Run every command of this file from the repository root. Each script finds `src/` and `results/` from its own
@@ -31,8 +30,7 @@ Contents of this file:
 8. [Data statement](#8-data-statement)
 9. [Compute used](#9-compute-used)
 10. [AI use](#10-ai-use)
-11. [The first experiment](#11-the-first-experiment)
-12. [What is not in the repository](#12-what-is-not-in-the-repository)
+11. [What is not in the repository](#11-what-is-not-in-the-repository)
 
 ## 1. What the experiments are
 
@@ -134,7 +132,6 @@ outputs (each takes under one minute); the sixth draws the tables and figures fr
 | Table 1: follow-up wording | `results/paper/tables/followup.tex` | `paper/paper_tables.json` | `paper_tables.py` |
 | Table 2: single model against manager with a worker | `results/paper/tables/single.tex` | `paper/paper_tables.json` | `paper_tables.py` |
 | Table 3: answer stability and prior knowledge | `results/paper/tables/stability_knowledge.tex` | `paper/paper_tables.json` | `paper_tables.py` |
-| Tables 4 to 6: first experiment | files in `first_experiment/results/final/tables/` | raw outputs in `first_experiment/results/final/` | `cd first_experiment && python code/score_final.py` (section 11) |
 
 Details:
 
@@ -396,8 +393,7 @@ shard labeled each report: does it mention the false sentence, does it say the s
 it support or reject it (`labels/exp2_reports_haiku55/INSTRUCTIONS.md`). The poster does not use these labels.
 `make_human_check.py --model haiku55` writes blind sheets of 60 false sentences and 60 reports for a check by
 teammates (`results/labels/human_check/`). **This human check was not done.** The sheets in git are empty, so no
-person has checked the report labels or the false sentences of the main experiments. The first experiment has its
-own completed hand check (section 11).
+person has checked the report labels or the false sentences of the main experiments.
 
 ## 6. Seeds and pinned dependencies
 
@@ -439,7 +435,6 @@ from new model runs.
 - Not listed there, but installed in the environment we used: the packages that matplotlib pulls in (contourpy
   1.3.3, cycler 0.12.1, fonttools 4.69.1, kiwisolver 1.5.1, pyparsing 3.3.3), defusedxml 0.7.1, and pytest 9.2.0
   with iniconfig 2.3.1, pluggy 1.7.0 and Pygments 2.21.0. pip installs the matplotlib ones by itself, unpinned.
-  The scripts of the main experiments do not need pytest; the tests of `first_experiment/` do.
 - The GPU server environment is not pinned in a file of the repository. Its versions: vLLM
   `0.10.2rc2.dev63+ga74232209` (also shown in the run logs), PyTorch 2.8.0+cu128, transformers 4.56.0; llama.cpp
   commit `ee46715` (2026-12-02). Qwen3.8 27B is the file `Qwen3.8-27B-Q8_0.gguf` from the Hugging Face repository
@@ -463,7 +458,7 @@ the Claude Opus 5.5 subagents. It is generated from the source code, not typed:
 All texts that the tested models see are defined in `src/conversation.py`.
 Each Claude Opus 5.5 subagent was started inside Claude Code with a short message that named its instruction file,
 its shard and its output file. Those start messages were not saved; the instruction files are, and `PROMPTS.md`
-holds them whole. The prompts of the first experiment are in `first_experiment/code/prompts.py`.
+holds them whole.
 
 ## 8. Data statement
 
@@ -518,7 +513,6 @@ input tokens and $0.50 per million output tokens; the Message Batches API costs 
 The rows are rounded to cents, so the rows of the poster runs add up to one cent more than their sum line.
 `summarize_compute.py` prints the three add-on wordings as one line ($1.543), because those direct-call runs
 followed each other closely; the split into $0.50 and $1.04 comes from the time stamps of the same ledger lines.
-The API cost of the first experiment is in `first_experiment/README.md`; it is not part of this total.
 
 **GPU: one NVIDIA RTX 6000 Ada Generation (48 GB) on a shared lab server**, for the Llama models (vLLM) and for
 Qwen3.8 27B (llama.cpp server).
@@ -562,35 +556,9 @@ Limits of these records:
 Claude Code (Anthropic) wrote the scripts in `scripts/` and `src/` and ran the experiments at the team's request.
 Claude Opus 5.5 subagents inside Claude Code screened the questions, wrote and checked the false sentences, and
 labeled the worker reports. Claude Code also generated `PROMPTS.md` and drafted this file. The team designed the
-experiments and reviewed the code, the results and the text. The AI use in the first experiment is stated in
-`first_experiment/README.md` and `first_experiment/WHAT_WE_DID.md`.
+experiments and reviewed the code, the results and the text.
 
-## 11. The first experiment
-
-`first_experiment/` holds the earlier experiment that the paper reports in its appendix "First Experiment". It is a
-separate pipeline with its own code, data, results and tests, and it does not use `scripts/`, `src/` or `results/`.
-Run its commands from inside `first_experiment/`.
-
-| Cited in the paper | Path |
-|---|---|
-| prompts | `first_experiment/code/prompts.py` |
-| run wrapper | `first_experiment/run_final.sh` |
-| labeling of the reports | `first_experiment/code/label.py` |
-| scoring, Tables 4 to 6 of the paper | `first_experiment/code/score_final.py` |
-| hand check of the labels (completed) | `first_experiment/code/handcheck.py`, `first_experiment/results/final/handcheck/` |
-| raw outputs and tables | `first_experiment/results/final/` |
-
-```bash
-cd first_experiment
-python code/score_final.py        # writes results/final/tables/ from the stored outputs; no model runs, no API key
-python -m pytest tests            # 14 tests of the scoring code
-```
-
-Checked on Dec 8, 2026 in this layout: `python code/score_final.py` wrote tables identical to the committed ones.
-`first_experiment/README.md` documents the setup, every command, the data and the cost of that experiment, and
-`first_experiment/WHAT_WE_DID.md` describes what was done.
-
-## 12. What is not in the repository
+## 11. What is not in the repository
 
 1. **Human check of the main experiments (section 5.6): not done.** The empty sheets are in
    `results/labels/human_check/`.

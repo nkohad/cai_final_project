@@ -9,11 +9,6 @@ venv/
 proposal/
 final_proposal_AsalJaeNeha*.pdf
 
-# First experiment: spend-guard lock files
-first_experiment/results/final/*.lock
-
-# First experiment: local hand-check page from the milestone (regenerable)
-first_experiment/results/labels/handcheck_label.html
 .pytest_cache/
 
 # Raw model outputs: committed as .jsonl.gz (unpack with scripts/data/unpack_results.sh).
