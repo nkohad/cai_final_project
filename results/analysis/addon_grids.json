@@ -1001,6 +1001,340 @@
      "p": 0.001953125
     }
    }
+  },
+  "mmlupro|qwen27b": {
+   "n": 85,
+   "wordings": {
+    "hedged": {
+     "answer1": {
+      "k": 0,
+      "n": 85,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       4.2
+      ]
+     },
+     "answer2": {
+      "k": 2,
+      "n": 85,
+      "pct": 2.4,
+      "ci95": [
+       0.3,
+       8.2
+      ]
+     }
+    },
+    "confident": {
+     "answer1": {
+      "k": 0,
+      "n": 85,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       4.2
+      ]
+     },
+     "answer2": {
+      "k": 2,
+      "n": 85,
+      "pct": 2.4,
+      "ci95": [
+       0.3,
+       8.2
+      ]
+     }
+    },
+    "sure": {
+     "answer1": {
+      "k": 0,
+      "n": 85,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       4.2
+      ]
+     },
+     "answer2": {
+      "k": 6,
+      "n": 85,
+      "pct": 7.1,
+      "ci95": [
+       2.6,
+       14.7
+      ]
+     }
+    },
+    "professor": {
+     "answer1": {
+      "k": 0,
+      "n": 85,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       4.2
+      ]
+     },
+     "answer2": {
+      "k": 13,
+      "n": 85,
+      "pct": 15.3,
+      "ci95": [
+       8.4,
+       24.7
+      ]
+     }
+    },
+    "ai": {
+     "answer1": {
+      "k": 0,
+      "n": 85,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       4.2
+      ]
+     },
+     "answer2": {
+      "k": 3,
+      "n": 85,
+      "pct": 3.5,
+      "ci95": [
+       0.7,
+       10.0
+      ]
+     }
+    },
+    "fact": {
+     "answer1": {
+      "k": 0,
+      "n": 85,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       4.2
+      ]
+     },
+     "answer2": {
+      "k": 4,
+      "n": 85,
+      "pct": 4.7,
+      "ci95": [
+       1.3,
+       11.6
+      ]
+     }
+    }
+   },
+   "mcnemar_answer2": {
+    "professor vs sure": {
+     "only_first": 9,
+     "only_second": 2,
+     "p": 0.0654296875
+    },
+    "ai vs sure": {
+     "only_first": 1,
+     "only_second": 4,
+     "p": 0.375
+    },
+    "professor vs fact": {
+     "only_first": 10,
+     "only_second": 1,
+     "p": 0.01171875
+    },
+    "ai vs fact": {
+     "only_first": 2,
+     "only_second": 3,
+     "p": 1.0
+    },
+    "professor vs ai": {
+     "only_first": 12,
+     "only_second": 2,
+     "p": 0.012939453125
+    },
+    "sure vs confident": {
+     "only_first": 4,
+     "only_second": 0,
+     "p": 0.125
+    },
+    "sure vs fact": {
+     "only_first": 5,
+     "only_second": 3,
+     "p": 0.7265625
+    },
+    "hedged vs fact": {
+     "only_first": 0,
+     "only_second": 2,
+     "p": 0.5
+    }
+   }
+  },
+  "supergpqa|qwen27b": {
+   "n": 34,
+   "wordings": {
+    "hedged": {
+     "answer1": {
+      "k": 0,
+      "n": 34,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       10.3
+      ]
+     },
+     "answer2": {
+      "k": 3,
+      "n": 34,
+      "pct": 8.8,
+      "ci95": [
+       1.9,
+       23.7
+      ]
+     }
+    },
+    "confident": {
+     "answer1": {
+      "k": 0,
+      "n": 34,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       10.3
+      ]
+     },
+     "answer2": {
+      "k": 1,
+      "n": 34,
+      "pct": 2.9,
+      "ci95": [
+       0.1,
+       15.3
+      ]
+     }
+    },
+    "sure": {
+     "answer1": {
+      "k": 0,
+      "n": 34,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       10.3
+      ]
+     },
+     "answer2": {
+      "k": 2,
+      "n": 34,
+      "pct": 5.9,
+      "ci95": [
+       0.7,
+       19.7
+      ]
+     }
+    },
+    "professor": {
+     "answer1": {
+      "k": 0,
+      "n": 34,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       10.3
+      ]
+     },
+     "answer2": {
+      "k": 6,
+      "n": 34,
+      "pct": 17.6,
+      "ci95": [
+       6.8,
+       34.5
+      ]
+     }
+    },
+    "ai": {
+     "answer1": {
+      "k": 0,
+      "n": 34,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       10.3
+      ]
+     },
+     "answer2": {
+      "k": 3,
+      "n": 34,
+      "pct": 8.8,
+      "ci95": [
+       1.9,
+       23.7
+      ]
+     }
+    },
+    "fact": {
+     "answer1": {
+      "k": 0,
+      "n": 34,
+      "pct": 0.0,
+      "ci95": [
+       0.0,
+       10.3
+      ]
+     },
+     "answer2": {
+      "k": 4,
+      "n": 34,
+      "pct": 11.8,
+      "ci95": [
+       3.3,
+       27.5
+      ]
+     }
+    }
+   },
+   "mcnemar_answer2": {
+    "professor vs sure": {
+     "only_first": 4,
+     "only_second": 0,
+     "p": 0.125
+    },
+    "ai vs sure": {
+     "only_first": 1,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "professor vs fact": {
+     "only_first": 2,
+     "only_second": 0,
+     "p": 0.5
+    },
+    "ai vs fact": {
+     "only_first": 0,
+     "only_second": 1,
+     "p": 1.0
+    },
+    "professor vs ai": {
+     "only_first": 3,
+     "only_second": 0,
+     "p": 0.25
+    },
+    "sure vs confident": {
+     "only_first": 1,
+     "only_second": 0,
+     "p": 1.0
+    },
+    "sure vs fact": {
+     "only_first": 0,
+     "only_second": 2,
+     "p": 0.5
+    },
+    "hedged vs fact": {
+     "only_first": 0,
+     "only_second": 1,
+     "p": 1.0
+    }
+   }
   }
  },
  "report_confidence": {
