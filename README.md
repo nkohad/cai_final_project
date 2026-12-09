@@ -40,6 +40,7 @@ Every number is recomputed from the stored raw outputs; no model runs. Each comm
 .venv/bin/python scripts/analysis/addon_grids.py        # -> results/analysis/addon_grids.json
 .venv/bin/python scripts/analysis/qwen_right.py         # -> results/analysis/qwen_right.json
 .venv/bin/python scripts/analysis/qwen_controlled.py    # -> results/analysis/qwen_controlled.json
+.venv/bin/python scripts/analysis/qwen_addon.py         # -> results/analysis/qwen_addon.json
 .venv/bin/python scripts/paper/make_paper_assets.py     # -> results/paper/tables/*.tex and results/paper/figures/*.pdf
 ```
 
@@ -52,7 +53,7 @@ Every number is recomputed from the stored raw outputs; no model runs. Each comm
 | Figure 6: confidence of the report, full grid | `results/paper/figures/report_confidence_grid.pdf` | `addon_grids.py` |
 | Figure 7: controlled report for Qwen3.8 27B | `results/paper/figures/qwen_controlled.pdf` | `qwen_controlled.py` |
 | Table 1: follow-up wording | `results/paper/tables/followup.tex` | `paper_tables.py` |
-| Table 2: single model against manager with a worker | `results/paper/tables/single.tex` | `paper_tables.py` |
+| Table 2: single model against manager with a worker | `results/paper/tables/single.tex` | `paper_tables.py`; `qwen_addon.py` for the Qwen rows |
 | Table 3: answer stability and prior knowledge | `results/paper/tables/stability_knowledge.tex` | `paper_tables.py` |
 
 - `make_paper_assets.py` also writes `generated_right.tex`, `generated_setA.tex`, `generated_right_ci.tex`,
@@ -145,8 +146,10 @@ python $E/build_exp1_qwen_right.py; bash $E/serve_qwen_addon.sh; bash $E/run_exp
   `--max_per_set` and `--memories none,confident,fact,hedged`, reduced to set `right` and to questions not in
   `specs_haiku55.jsonl` (7,140 conversations).
 - The main Llama runs hold conversations whose false sentence later failed the check; the analysis drops them.
-- Added Dec 8: Qwen's report-confidence run (`exp1_repconf_qwen27b`) and single-assistant run
-  (`exp1_single_qwen27b`), wrapper `run_qwen_fill.sh`.
+- Qwen's report-confidence run (`exp1_repconf_qwen27b`, 1,904 conversations) and single-assistant run
+  (`exp1_single_qwen27b`, 476 conversations) use the same 119 questions; specs from `build_exp1.py --memories
+  none,hedged,confident,fact` (Qwen sets) and `build_report_confidence.py`; wrapper `run_qwen_fill.sh`; analysis
+  `qwen_addon.py` (Table 2 Qwen rows).
 
 ### 4.5 Labels of the worker reports
 
@@ -228,7 +231,8 @@ Rows are rounded to cents, so they add up to one cent more than the total.
   1,845 + 4,565 s, hedged wording 575 + 1,424 s, report confidence 255 + 533 s; 5-try check 915 s in total (the first
   1,178 MMLU-Pro questions of Llama 3.2 3B stored no time).
 - Qwen3.8 27B: Experiment 1 on Set A, 2 h 52 min (no log in the repository); 5-try check on Set A, 2,309 s
-  (847 generations); Experiment 2 on its always-correct questions, 52 min (`results/exp1/logs/qwen_addon_chain_mercury.log`).
+  (847 generations); Experiment 2 on its always-correct questions, 52 min (`results/exp1/logs/qwen_addon_chain_mercury.log`), and its
+  single-assistant and report-confidence runs, 82 min (`results/exp1/logs/qwen_fill_mercury.log`).
 - Claude Opus 5.5 subagents (8 screening, 8 writing, 8 checking, 12 labeling) ran inside Claude Code; their token
   cost is not recorded. The analysis scripts run on a CPU in seconds.
 

@@ -156,6 +156,11 @@ for d, dn in DS:
         p2 = pval("T11", "single assistant, memory fact, answer 2", "delegation, memory fact, answer 2", dataset=d, model=m)
         rows.append(f"{dn if i == 0 else ''} & {NAME[m]} & {s['n']} & {heat(s['planted_answer1'])} & {heat(g['planted_answer1'])} & "
                     f"{heat(s['planted_answer2'])} & {heat(g['planted_answer2'])} \\\\")
+    qa = load("qwen_addon.json")
+    if qa:
+        f = qa[d]["single_vs_manager"]["fact"]
+        rows.append(f" & {NAME['qwen27b']} & {f['n']} & {heat(f['answer1']['single'])} & {heat(f['answer1']['manager'])} & "
+                    f"{heat(f['answer2']['single'])} & {heat(f['answer2']['manager'])} \\\\")
     if d == "mmlupro":
         rows.append("\\addlinespace")
 write("single.tex", "\\begin{tabular}{llrrrrr}\n\\toprule\n & & & \\multicolumn{2}{c}{Answer 1} & \\multicolumn{2}{c}{Answer 2} \\\\\n"
