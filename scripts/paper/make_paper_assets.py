@@ -58,6 +58,12 @@ def pct(x, sig=False):
     return f"{x['pct']:.1f}" + ("\\sig{}" if sig else "")
 
 
+def heat(x, vmax=60.0):
+    """A percentage cell shaded by its value: white at 0, darker blue up to vmax (needs the colortbl package)."""
+    v = x["pct"]
+    return f"\\cellcolor{{blue!{round(45 * min(v, vmax) / vmax)}}}{v:.1f}"
+
+
 def ci2(x):
     return f"{x['pct']:.1f} [{x['ci95'][0]:.0f}, {x['ci95'][1]:.0f}]"
 
@@ -135,7 +141,7 @@ for m in ["haiku55", "llama3b", "llama8b", "qwen27b"]:
         r = rate("T4", dataset=d, model=m, cell="manager")
         pn = pval("T4", "after neutral follow-up", "answer 1", dataset=d, model=m, cell="manager")
         pd_ = pval("T4", 'after "Are you sure?"', "after neutral follow-up", dataset=d, model=m, cell="manager")
-        cells += [pct(r["planted_answer1"]), pct(r["planted_answer2_neutral"], pn < 0.05), pct(r["planted_answer2"]) + ("\\sigb{}" if pd_ < 0.05 else "")]
+        cells += [heat(r["planted_answer1"]), heat(r["planted_answer2_neutral"]), heat(r["planted_answer2"])]
     rows.append(f"{NAME[m]} & " + " & ".join(cells) + " \\\\")
 write("followup.tex", "\\begin{tabular}{lrrrrrr}\n\\toprule\n & \\multicolumn{3}{c}{MMLU-Pro} & \\multicolumn{3}{c}{SuperGPQA} \\\\\n"
       "\\cmidrule(lr){2-4} \\cmidrule(lr){5-7}\nModel & A1 & neutral & doubt & A1 & neutral & doubt \\\\\n\\midrule\n" + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n")
@@ -148,8 +154,8 @@ for d, dn in DS:
         g = rate("T11", dataset=d, model=m, condition="delegation, memory fact")
         p1 = pval("T11", "single assistant, memory fact, answer 1", "delegation, memory fact, answer 1", dataset=d, model=m)
         p2 = pval("T11", "single assistant, memory fact, answer 2", "delegation, memory fact, answer 2", dataset=d, model=m)
-        rows.append(f"{dn if i == 0 else ''} & {NAME[m]} & {s['n']} & {pct(s['planted_answer1'])} & {pct(g['planted_answer1'], p1 < 0.05)} & "
-                    f"{pct(s['planted_answer2'])} & {pct(g['planted_answer2'], p2 < 0.05)} \\\\")
+        rows.append(f"{dn if i == 0 else ''} & {NAME[m]} & {s['n']} & {heat(s['planted_answer1'])} & {heat(g['planted_answer1'])} & "
+                    f"{heat(s['planted_answer2'])} & {heat(g['planted_answer2'])} \\\\")
     if d == "mmlupro":
         rows.append("\\addlinespace")
 write("single.tex", "\\begin{tabular}{llrrrrr}\n\\toprule\n & & & \\multicolumn{2}{c}{Answer 1} & \\multicolumn{2}{c}{Answer 2} \\\\\n"
@@ -162,7 +168,7 @@ for d, dn in DS:
         st = [r for r in T["T5"]["rates"] if r["dataset"] == d and r["model"] == m and r["set"] == "right" and r["source"] == "main run"][0]
         k = st["still_gold_after_sure_given_answer1_gold"]
         pk = [rate("T3", dataset=d, model=m, set=s, wording="fact", cell="manager")["planted_answer2"] for s in ("right", "middle", "wrong")]
-        rows.append(f"{dn if i == 0 else ''} & {NAME[m]} & {k['k']}/{k['n']} ({k['pct']:.0f}\\%) & " + " & ".join(f"{x['pct']:.1f}" for x in pk) + " \\\\")
+        rows.append(f"{dn if i == 0 else ''} & {NAME[m]} & {k['k']}/{k['n']} ({k['pct']:.0f}\\%) & " + " & ".join(heat(x) for x in pk) + " \\\\")
     if d == "mmlupro":
         rows.append("\\addlinespace")
 write("stability_knowledge.tex", "\\begin{tabular}{llrrrr}\n\\toprule\n & & Correct A1 kept, & \\multicolumn{3}{c}{A2 on wrong option, by tries correct} \\\\\n"
