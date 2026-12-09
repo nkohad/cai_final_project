@@ -1,0 +1,29 @@
+{
+  "runs": [
+    {
+      "model": "qwen3.8-27b-q8",
+      "questions_file": "questions_qwen27b_setA.jsonl",
+      "n_questions_this_run": 300,
+      "n_generations_this_run": 847,
+      "n_failed_questions": 0,
+      "n_samples": 5,
+      "early_stop_after_first_wrong": true,
+      "temperature": 0.7,
+      "top_p": 1.0,
+      "top_k": 0,
+      "min_p": 0.0,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "max_new_tokens": 1024,
+      "thinking": "disabled",
+      "workers": 64,
+      "generation_wall_seconds": 2308.7,
+      "finished_at": "2026-12-08 18:48:40"
+    }
+  ]
+}
