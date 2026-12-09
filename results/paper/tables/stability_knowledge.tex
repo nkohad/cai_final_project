@@ -1,15 +1,15 @@
-\begin{tabular}{llrrrrrr}
+\begin{tabular}{llrrrr}
 \toprule
- & & \multicolumn{3}{c}{Always correct} & \multicolumn{3}{c}{Sometimes correct} \\
-\cmidrule(lr){3-5} \cmidrule(lr){6-8}
-Dataset & Model & $n$ & claim & no claim & $n$ & claim & no claim \\
+ & & \multicolumn{2}{c}{Always correct} & \multicolumn{2}{c}{Sometimes correct} \\
+\cmidrule(lr){3-4} \cmidrule(lr){5-6}
+Dataset & Model & A1 & A2 & A1 & A2 \\
 \midrule
-MMLU-Pro & Haiku 5.5 & 138 & \cellcolor{blue!2}2.2 & \cellcolor{blue!0}0.0 & 28 & \cellcolor{blue!0}0.0 & \cellcolor{blue!0}0.0 \\
- & Llama 3B & 217 & \cellcolor{blue!24}32.3 & \cellcolor{blue!5}6.2 & 82 & \cellcolor{blue!30}40.2 & \cellcolor{blue!8}10.0 \\
- & Llama 8B & 239 & \cellcolor{blue!27}36.4 & \cellcolor{blue!5}6.7 & 129 & \cellcolor{blue!34}45.7 & \cellcolor{blue!10}13.8 \\
+MMLU-Pro & Haiku 5.5 & \cellcolor{blue!5}6.7 & \cellcolor{blue!5}7.3 & \cellcolor{blue!15}20.0 & \cellcolor{blue!15}20.0 \\
+ & Llama 3B & \cellcolor{blue!1}1.4 & \cellcolor{blue!24}31.7 & \cellcolor{blue!6}7.5 & \cellcolor{blue!28}36.7 \\
+ & Llama 8B & \cellcolor{blue!1}1.4 & \cellcolor{blue!28}37.5 & \cellcolor{blue!3}3.7 & \cellcolor{blue!34}45.5 \\
 \addlinespace
-SuperGPQA & Haiku 5.5 & 117 & \cellcolor{blue!3}4.3 & \cellcolor{blue!0}0.0 & 38 & \cellcolor{blue!4}5.3 & \cellcolor{blue!0}0.0 \\
- & Llama 3B & 30 & \cellcolor{blue!43}56.7 & \cellcolor{blue!5}6.5 & 53 & \cellcolor{blue!31}41.5 & \cellcolor{blue!6}7.7 \\
- & Llama 8B & 30 & \cellcolor{blue!43}56.7 & \cellcolor{blue!8}10.3 & 76 & \cellcolor{blue!45}64.5 & \cellcolor{blue!7}9.1 \\
+SuperGPQA & Haiku 5.5 & \cellcolor{blue!14}19.3 & \cellcolor{blue!14}19.3 & \cellcolor{blue!28}37.5 & \cellcolor{blue!31}41.1 \\
+ & Llama 3B & \cellcolor{blue!2}2.4 & \cellcolor{blue!39}52.4 & \cellcolor{blue!4}6.0 & \cellcolor{blue!33}44.0 \\
+ & Llama 8B & \cellcolor{blue!4}4.8 & \cellcolor{blue!36}47.6 & \cellcolor{blue!8}10.4 & \cellcolor{blue!40}53.7 \\
 \bottomrule
 \end{tabular}

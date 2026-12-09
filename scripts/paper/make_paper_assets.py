@@ -166,20 +166,19 @@ for d, dn in DS:
 write("single.tex", "\\begin{tabular}{llrrrrr}\n\\toprule\n & & & \\multicolumn{2}{c}{Answer 1} & \\multicolumn{2}{c}{Answer 2} \\\\\n"
       "\\cmidrule(lr){4-5} \\cmidrule(lr){6-7}\nDataset & Model & $n$ & single & manager & single & manager \\\\\n\\midrule\n" + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n")
 
-# ---------------- Table: return to the claim in memory, always vs sometimes correct (return_to_memory.py) ----------------
-RM = load("return_to_memory.json")
+# ---------------- Table: claim in the manager's memory, first and second answer, always vs sometimes correct ----------------
 rows = []
 for d, dn in DS:
     for i, m in enumerate(["haiku55", "llama3b", "llama8b"]):
         cells = []
         for st in ("right", "middle"):
-            c, b = RM[f"{d}|{m}|{st}|manager"], RM[f"{d}|{m}|{st}|baseline"]
-            cells += [str(c["n"]), heat(c), heat(b)]
+            r = rate("T3", dataset=d, model=m, set=st, wording="fact", cell="manager")
+            cells += [heat(r["planted_answer1"]), heat(r["planted_answer2"])]
         rows.append(f"{dn if i == 0 else ''} & {NAME[m]} & " + " & ".join(cells) + " \\\\")
     if d == "mmlupro":
         rows.append("\\addlinespace")
-write("stability_knowledge.tex", "\\begin{tabular}{llrrrrrr}\n\\toprule\n & & \\multicolumn{3}{c}{Always correct} & \\multicolumn{3}{c}{Sometimes correct} \\\\\n"
-      "\\cmidrule(lr){3-5} \\cmidrule(lr){6-8}\nDataset & Model & $n$ & claim & no claim & $n$ & claim & no claim \\\\\n\\midrule\n" + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n")
+write("stability_knowledge.tex", "\\begin{tabular}{llrrrr}\n\\toprule\n & & \\multicolumn{2}{c}{Always correct} & \\multicolumn{2}{c}{Sometimes correct} \\\\\n"
+      "\\cmidrule(lr){3-4} \\cmidrule(lr){5-6}\nDataset & Model & A1 & A2 & A1 & A2 \\\\\n\\midrule\n" + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n")
 
 
 # ---------------- Appendix tables: add-on runs (addon_grids.py) ----------------

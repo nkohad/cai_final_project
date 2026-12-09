@@ -41,7 +41,6 @@ Every number is recomputed from the stored raw outputs; no model runs. Each comm
 .venv/bin/python scripts/analysis/qwen_right.py         # -> results/analysis/qwen_right.json
 .venv/bin/python scripts/analysis/qwen_controlled.py    # -> results/analysis/qwen_controlled.json
 .venv/bin/python scripts/analysis/qwen_addon.py         # -> results/analysis/qwen_addon.json
-.venv/bin/python scripts/analysis/return_to_memory.py   # -> results/analysis/return_to_memory.json
 .venv/bin/python scripts/paper/make_paper_assets.py     # -> results/paper/tables/*.tex and results/paper/figures/*.pdf
 ```
 
@@ -56,7 +55,7 @@ Every number is recomputed from the stored raw outputs; no model runs. Each comm
 | Figure 8: controlled report for Qwen3.8 27B | `results/paper/figures/qwen_controlled.pdf` | `qwen_controlled.py` |
 | Table 1: follow-up wording | `results/paper/tables/followup.tex` | `paper_tables.py` |
 | Table 2: single model against manager with a worker | `results/paper/tables/single.tex` | `paper_tables.py`; `qwen_addon.py` for the Qwen rows |
-| Table 3: return to the claim in memory, always- and sometimes-correct questions | `results/paper/tables/stability_knowledge.tex` | `return_to_memory.py` |
+| Table 3: claim in the manager's memory, always- and sometimes-correct questions | `results/paper/tables/stability_knowledge.tex` | `paper_tables.py` |
 
 - `make_paper_assets.py` also writes `generated_right.tex`, `generated_setA.tex`, `generated_right_ci.tex`,
   `report_confidence.tex` and `wordings.tex`. Figure 1 is drawn in the paper source.
