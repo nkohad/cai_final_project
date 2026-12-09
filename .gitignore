@@ -9,20 +9,22 @@ venv/
 proposal/
 final_proposal_AsalJaeNeha*.pdf
 
-# Spend-guard lock files
-results/final/*.lock
+# First experiment: spend-guard lock files
+first_experiment/results/final/*.lock
 
-# Local hand-check page from the milestone (regenerable)
-results/labels/handcheck_label.html
+# First experiment: local hand-check page from the milestone (regenerable)
+first_experiment/results/labels/handcheck_label.html
 .pytest_cache/
 
-# v2 raw model outputs: committed as .jsonl.gz (unpack with v2/run/scripts/data/unpack_results.sh)
-v2/run/results/exp1/*.jsonl
-v2/run/results/exp2/*.jsonl
-v2/run/results/data/api_spend_v2.jsonl
-# v2 batch API state (duplicates the outputs) and regenerable files
-v2/run/results/exp1/batch_state_*/
-v2/run/results/exp2/batch_state_*/
-v2/run/results/poster/charts/
-v2/run/results/figures/*.png
-v2/run/results/figures/*.pdf
+# Raw model outputs: committed as .jsonl.gz (unpack with scripts/data/unpack_results.sh).
+# The same rules cover the spec files (results/exp1/specs_*.jsonl), which are not in git.
+results/exp1/*.jsonl
+results/exp2/*.jsonl
+results/data/api_spend_v2.jsonl
+results/data/fp_qwen27b_setA.jsonl
+# Batch API state (duplicates the outputs) and regenerable files
+results/exp1/batch_state_*/
+results/exp2/batch_state_*/
+results/poster/charts/
+results/figures/*.png
+results/figures/*.pdf
