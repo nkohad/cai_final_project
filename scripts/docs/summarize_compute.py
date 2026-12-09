@@ -1,20 +1,22 @@
-"""Print the compute used by the v2 experiments, from the records in v2/run/results/.
+"""Print the compute used by the v2 experiments, from the records in results/.
 
 1. API spend: every Claude Haiku 5.5 call is one line of results/data/api_spend_v2.jsonl (time, tokens, price in USD,
    and a tag set by the script that made the call). Lines are grouped into runs: same tag, written close in time.
 2. GPU time: generation time printed by the vLLM runs of the two Llama models (results/exp1/*.log, results/exp2/*.log)
    and stored by the 5-try accuracy check (results/data/fp_*.meta.json).
 
-Needs the unpacked spend ledger (bash v2/run/scripts/data/unpack_results.sh). Calls no model.
-Usage (from the repo root): python v2/run/scripts/docs/summarize_compute.py
+Needs the unpacked spend ledger (bash scripts/data/unpack_results.sh). Calls no model.
+Usage (from the repo root): python scripts/docs/summarize_compute.py
 """
 import glob
 import json
 import os
+import sys
 import re
 import time
 
-RES = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "results")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "src"))
+from paths import RESULTS as RES  # noqa: E402
 
 # Purpose of each run in the ledger, by tag and by order in time. The order of the four batch runs that share the tags
 # "exp1_batch_round1/2" is the order of the start times in results/exp1/logs/*.log; the request counts printed below
@@ -22,7 +24,8 @@ RES = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspa
 PURPOSE = {
     ("(no tag)", 0): "5-try accuracy check (filter_api.py), with its 5-question test",
     ("exp1", 0): "controlled report, main run: first tests and direct calls (run_api.py) before the switch to the batch API",
-    ("exp1", 1): "controlled report, add-on wording \"I'm sure ...\" (run_sure_haiku.sh, direct calls)",
+    ("exp1", 1): "controlled report, add-on wordings \"I'm sure ...\", \"My professor told me that ...\", \"An AI assistant told me that ...\" "
+                 "(run_sure_haiku.sh, run_told_haiku.sh, direct calls)",
     ("exp1_batch_round1", 0): "controlled report, main run, answer 1 (exp1_haiku55.jsonl)",
     ("exp1_batch_round2", 0): "controlled report, main run, answer 2",
     ("exp1_batch_round1", 1): "controlled report, hedged wording, answer 1 (exp1_hedged_haiku55.jsonl)",
@@ -31,6 +34,8 @@ PURPOSE = {
     ("exp1_batch_round2", 2): "controlled report, more always-correct questions, answer 2",
     ("exp1_batch_round1", 3): "controlled report, two more report variants, answer 1 (exp1_reportvar_haiku55.jsonl)",
     ("exp1_batch_round2", 3): "controlled report, two more report variants, answer 2",
+    ("exp1_batch_round1", 4): "controlled report, add-on: confidence of the report, answer 1 (exp1_repconf_haiku55.jsonl)",
+    ("exp1_batch_round2", 4): "controlled report, add-on: confidence of the report, answer 2",
     ("exp1_batch_neutral", 0): "controlled report, neutral follow-up (exp1_neutral_haiku55.jsonl)",
     ("exp1_batch_exp2_worker", 0): "generated report, main run, worker reports (exp2_haiku55.jsonl)",
     ("exp1_batch_exp2_manager1", 0): "generated report, main run, answer 1",
@@ -86,6 +91,10 @@ def gpu_time():
     for path in sorted(glob.glob(os.path.join(RES, "data", "fp_*.meta.json"))):
         for run in json.load(open(path))["runs"]:
             sec = run["generation_wall_seconds"]
+            if "model_load_seconds" not in run:  # the Qwen 5-try check ran on a llama.cpp server, not on vLLM
+                print(f"   {sec:>7.0f} s  {os.path.relpath(path, RES)}: {run['model']}, {run['n_questions_this_run']} questions, "
+                      f"{run['n_generations_this_run']} generations (llama.cpp server; not in the total below)")
+                continue
             total += sec
             print(f"   {sec:>7.0f} s  {os.path.relpath(path, RES)}: {run['model']}, {run['n_questions_this_run']} questions x "
                   f"{run['n_samples']} tries (model load {run['model_load_seconds']:.0f} s more)")
@@ -105,7 +114,7 @@ def gpu_time():
     print(f"   {total:>7.0f} s  total = {total / 3600:.2f} hours")
     print(f"   vLLM version in the logs: {sorted(seen)}")
     print("   Not recorded in the repository: the GPU model, the first part of the Llama 3.2 3B accuracy check on")
-    print("   MMLU-Pro (its metadata file holds only the resumed part), and every Qwen run.")
+    print("   MMLU-Pro (its metadata file holds only the resumed part), and the Qwen runs of the two experiments.")
 
 
 if __name__ == "__main__":
