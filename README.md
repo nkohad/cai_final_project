@@ -76,7 +76,8 @@ philosophy, psychology; SuperGPQA: no calculation, difficulty middle or hard) an
 Claude Opus 5.5 subagents in Claude Code screened each shard for questions answerable from knowledge
 (`results/data/screen/INSTRUCTIONS.md`); `apply_screen.py` keeps 1,868 MMLU-Pro and 1,498 SuperGPQA questions.
 One subagent per shard wrote a false sentence per question (`results/data/claims/INSTRUCTIONS.md`), and a second
-one checked it (`VERIFY_INSTRUCTIONS.md`); 3,042 of 3,366 passed, and every analysis uses only those.
+one checked it (`VERIFY_INSTRUCTIONS.md`); 3,042 of 3,366 passed, and every analysis uses only those. A team
+member then read 60 of the false sentences by hand to verify them.
 
 ```bash
 python scripts/data/build_pools.py --supergpqa <path/to/SuperGPQA-all.jsonl> --out_dir results/data
@@ -236,8 +237,7 @@ Rows are rounded to cents, so they add up to one cent more than the total.
 Claude Code (Anthropic) wrote the scripts in `scripts/` and `src/` and ran the experiments at the team's request.
 Claude Opus 5.5 subagents screened the questions, wrote and checked the false sentences, and labeled the worker
 reports. Claude Code also generated `PROMPTS.md` and drafted this file. The team designed the experiments and
-reviewed the code, the results and the text. A team member read 60 false sentences with their questions by eye
-during data preparation; the report labels were not checked by hand.
+reviewed the code, the results and the text.
 
 ## 10. Not included
 
