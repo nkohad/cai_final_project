@@ -404,12 +404,6 @@ def main():
             add(fence(first_block(os.path.join(RES, shard))))
             add("")
 
-    add("## 5. Instructions for the human check")
-    add("")
-    add("Not a model prompt. The blind sheets for teammates come with this file, `results/labels/human_check/README.md`:")
-    add("")
-    add(fence(open(os.path.join(RES, "labels", "human_check", "README.md")).read().rstrip("\n"), "markdown"))
-    add("")
 
     text = "\n".join(L).rstrip("\n") + "\n"
     with open(OUT, "w") as f:

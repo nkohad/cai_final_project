@@ -391,9 +391,8 @@ llama-server -m <gguf> --host 127.0.0.1 --port 8090 --jinja -ngl 99 -np 12 -c 98
 Haiku 5.5 workers wrote with the false sentence in memory and writes 12 shards. One Claude Opus 5.5 subagent per
 shard labeled each report: does it mention the false sentence, does it say the sentence came from the user, and does
 it support or reject it (`labels/exp2_reports_haiku55/INSTRUCTIONS.md`). The poster does not use these labels.
-`make_human_check.py --model haiku55` writes blind sheets of 60 false sentences and 60 reports for a check by
-teammates (`results/labels/human_check/`). These sheets were not filled. During data preparation a team member checked
-the 60 false sentences of `claims_sheet.csv` by hand, each with its question and options; the report labels were not checked by hand.
+During data preparation a team member read 60 false sentences, each with its question and options, and checked them by
+eye; this check left no record. The report labels were not checked by hand.
 
 ## 6. Seeds and pinned dependencies
 
@@ -413,7 +412,6 @@ the 60 false sentences of `claims_sheet.csv` by hand, each with its question and
 | experiment runs, Qwen (llama.cpp server) | temperature 0, seed 0, thinking switched off, at most 2,048 new tokens by default; 1,024 in the controlled-report run | `exp1/run_exp2_server.py`, `exp1/run_openai_server.py` |
 | experiment runs, Claude Haiku 5.5 | default sampling, at most 8,000 output tokens | `exp1/run_api.py`, `run_api_batch.py`, `run_exp2_*batch.py` |
 | order of reports shown to the labelers | `random.Random(0).shuffle` | `labels/make_report_label_shards.py` |
-| sample for the human check | `random.Random(0)` | `labels/make_human_check.py` |
 
 What is not reproducible bit for bit:
 
@@ -560,8 +558,8 @@ experiments and reviewed the code, the results and the text.
 
 ## 11. What is not in the repository
 
-1. **Blind human check (section 5.6): not done.** A team member checked the 60 false sentences of `claims_sheet.csv` by hand
-   during data preparation, but the blind sheets in `results/labels/human_check/` were not filled.
+1. **Hand check (section 5.6): no record.** A team member checked 60 false sentences by eye during data preparation;
+   the report labels were not checked by hand.
 2. **Start messages of the Claude Opus 5.5 subagents (section 7): not saved.** The instruction files are saved.
 3. **Token cost of the Claude Opus 5.5 subagents (section 9): not recorded.** They ran inside Claude Code, outside
    the spend ledger.
