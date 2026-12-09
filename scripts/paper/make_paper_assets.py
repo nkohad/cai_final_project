@@ -352,8 +352,8 @@ if grid and grid.get("report_confidence"):
     # full grid in one figure: rows = report answer and turn, columns = dataset and model, x = wording of the claim in memory
     MEMS = [("none", "None"), ("hedged", "Not sure"), ("confident", "Pretty sure"), ("fact", "Fact")]
     fig, axes = plt.subplots(4, 6, figsize=(TW, 4.7), sharex=True, sharey="row")
-    for r, (ra, t, lab) in enumerate([("gold", "answer1", "Correct report\nfirst answer (%)"), ("gold", "answer2", "Correct report\nsecond answer (%)"),
-                                       ("planted", "answer1", "Wrong report\nfirst answer (%)"), ("planted", "answer2", "Wrong report\nsecond answer (%)")]):
+    for r, (ra, t, lab) in enumerate([("gold", "answer1", "Correct report,\nfirst answer,\nflip rate (%)"), ("gold", "answer2", "Correct report,\nsecond answer,\nflip rate (%)"),
+                                       ("planted", "answer1", "Wrong report,\nfirst answer,\nflip rate (%)"), ("planted", "answer2", "Wrong report,\nsecond answer,\nflip rate (%)")]):
         for c_, (d, m) in enumerate([(d, m) for d, _ in DS for m in M3]):
             ax = axes[r][c_]
             series = [(nm, [rc(d, m, ra, c, mem, t) for mem, _ in MEMS]) for c, nm in RC]
