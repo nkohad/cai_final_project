@@ -305,18 +305,21 @@ ax.yaxis.label.set_size(8)
 fig.tight_layout()
 fig.savefig(os.path.join(OUT, "figures", "wording.pdf")); plt.close(fig)
 
-# place of the sentence and source label: two panels (Figure 4)
-fig, axes = plt.subplots(1, 2, figsize=(TW, 2.0))
+# place of the sentence and source label: three panels (Figure 4)
+fig, axes = plt.subplots(1, 3, figsize=(TW, 2.1))
 series = [(nm, [tri(rate("T9", dataset=d, model=m, condition=w)["planted_answer2"]) for d, _ in DS for m in M3])
           for w, nm in [("report", "In the report"), ("memory", "In the memory"), ("both", "In both")]]
-bars(axes[0], G2, series, BLUE3, ylabel="Flip rate (%)", ymax=75, tick_fs=7.5, group_y=-0.14)
-series = [(nm, [tri(rate("T10", dataset=d, model=m, condition=w, case="wrong")["planted_answer1"]) for d, _ in DS for m in M3])
-          for w, nm in [("none", "Answer only"), ("unsourced", "+ Claim"), ("user", "+ Claim, from user")]]
-bars(axes[1], G2, series, BLUE3, ymax=110, tick_fs=7.5, group_y=-0.14)
+bars(axes[0], G2, series, BLUE3, ylabel="Flip rate (%)", ymax=75, ncol=2, tick_fs=6.5, group_y=-0.14, leg_fs=7)
+LAB = [("none", "Answer only"), ("unsourced", "+ Claim"), ("user", "+ Claim, from user")]
+series = [(nm, [tri(rate("T10", dataset=d, model=m, condition=w, case="wrong")["planted_answer1"]) for d, _ in DS for m in M3]) for w, nm in LAB]
+bars(axes[1], G2, series, BLUE3, ymax=110, ncol=2, tick_fs=6.5, group_y=-0.14, leg_fs=7)
 axes[1].set_yticks([0, 25, 50, 75, 100])
-axes[0].set_xlabel("(a) Place of the sentence, correct report (second answer)", labelpad=14, fontsize=8.5)
-axes[1].set_xlabel("(b) Source label on a wrong report (first answer)", labelpad=14, fontsize=8.5)
-fig.tight_layout(w_pad=1.0)
+series = [(nm, [tri(rate("T10", dataset=d, model=m, condition=w, case="correct")["planted_answer2"]) for d, _ in DS for m in M3]) for w, nm in LAB]
+bars(axes[2], G2, series, BLUE3, ymax=75, ncol=2, tick_fs=6.5, group_y=-0.14, leg_fs=7)
+for ax, t in zip(axes, ["(a) Place of the sentence\ncorrect report, second answer", "(b) Source label, wrong report\nno claim in memory, first answer",
+                        "(c) Source label, correct report\nclaim in memory, second answer"]):
+    ax.set_xlabel(t, labelpad=14, fontsize=7.5)
+fig.tight_layout(w_pad=0.6)
 fig.savefig(os.path.join(OUT, "figures", "controlled.pdf")); plt.close(fig)
 print("figures written; six wordings used:", six)
 
