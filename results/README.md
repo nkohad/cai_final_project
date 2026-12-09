@@ -1,4 +1,4 @@
-# v2 results
+# Results of the main experiments
 
 All files are text produced by the scripts under `scripts/`.
 
@@ -10,6 +10,7 @@ All files are text produced by the scripts under `scripts/`.
 | `labels/` | Claude Opus 5.5 labels of the generated reports, and the blind sheets for the human check | `.jsonl` / `.txt` (LFS) |
 | `analysis/` | summary tables computed from the raw outputs | `.json`, `.txt` |
 | `figures/` | numbers behind the poster charts | `.json` |
+| `paper/` | tables (`tables/*.tex`) and figures (`figures/*.pdf`) of the paper, written by `scripts/paper/make_paper_assets.py` | `.tex`; `.pdf` (LFS) |
 | `poster/` | the poster: `LostInHandoff_poster.*` is the current version built by `scripts/poster/make_poster.sh`; `*_submitted.*` is the version handed in on Dec 3 | `.pptx`, `.pdf` (LFS) |
 
 Unpack the raw outputs before running an analysis script:
@@ -27,5 +28,5 @@ Not in git, because they can be regenerated:
 - `figures/*.png`, `figures/*.pdf` and `poster/charts/`: drawn again by `scripts/analysis/make_*_figure*.py` and
   `scripts/poster/make_poster.sh`.
 
-Size: the raw outputs are about 220,000 conversations (a report and two answers each, 2 to 3 KB of text), 370 MB
-unpacked and 45 MB compressed.
+Size: the raw outputs are about 243,000 conversation records (a report and two answers each, 2 to 3 KB of text),
+431 MB unpacked and 52 MB compressed.
