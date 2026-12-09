@@ -238,11 +238,3 @@ Claude Code (Anthropic) wrote the scripts in `scripts/` and `src/` and ran the e
 Claude Opus 5.5 subagents screened the questions, wrote and checked the false sentences, and labeled the worker
 reports. Claude Code also generated `PROMPTS.md` and drafted this file. The team designed the experiments and
 reviewed the code, the results and the text.
-
-## 10. Not included
-
-1. Spec files (the full prompt of every Experiment 2 conversation): too large; the build commands are in section 4.4.
-2. Start messages of the Claude Opus 5.5 subagents: not saved; their instruction files are in `PROMPTS.md`.
-3. Token cost of the Claude Opus 5.5 subagents: not recorded.
-4. A record of the hand check of 60 false sentences, and a log of the Qwen run of Dec 3.
-5. Message Batches API state (`batch_state_*`): the same answers are in the output files.
